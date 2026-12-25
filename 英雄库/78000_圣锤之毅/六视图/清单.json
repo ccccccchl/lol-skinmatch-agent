@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "78000",
+  "name": "波比",
+  "title": "圣锤之毅",
+  "sourceSHA256": "631943b0e5b5794bf364697980931c72364f025c844b0f2e5a5c5511b86f6e4a",
+  "visible": [
+    "Poppy_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 859169,
+      "sha256": "81e9bbd3e7e2a1db6831b05b15105edb055ebef14d95599020fe218b0d7003d5"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 810253,
+      "sha256": "c6f3dc8d78c64695139ac6d8820343dd7988b5b754741e72db5eaae1c33e0748"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 371869,
+      "sha256": "f42a541fa81146fa898ec2501e3ee28712bcd658bcdbc88c619544ba94d69a45"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 433362,
+      "sha256": "dd78d7953822dd8de69d3db5aa10d58ac81f106bb7fd8c8ff1083ff80278d60c"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 492229,
+      "sha256": "e5e733cf98e87f530b160e7420e54692114504f221995a62cc73718d5c15dc96"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 533458,
+      "sha256": "710c602d08fa060d1e1bd7a67e8e98eed6836d8d6feac46699bfbdbd73eeb9ae"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 440724,
+      "sha256": "fba55cdd8f40b92c7a261791f4c8acf6e05c8a083354b815e06c056327908401"
+    }
+  }
+}

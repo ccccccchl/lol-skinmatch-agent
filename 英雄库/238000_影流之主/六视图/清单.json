@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "238000",
+  "name": "劫",
+  "title": "影流之主",
+  "sourceSHA256": "d54ca1ada23553c4dca58e31e0305fcc31a58c0afad690c03c2662e6df44c671",
+  "visible": [
+    "lambert4"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1065025,
+      "sha256": "8d4fa2754bc51d97dac50c6a5f99eabfb1d722b4145e59085a033c7f7fc9aa3d"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1004290,
+      "sha256": "641f018f566b8f5ea868d6fa1b7bf5f297a35afa71658bbd4a27f94f5fa5de7e"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 624924,
+      "sha256": "04e1c38f81c78e7e4ba092c64731cc251adf5894452bf0c2bd852baa81358a68"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 643578,
+      "sha256": "fa08396212fa105efd3519319c2a9651b4c9a92432c7d0f36280cfa8f1d84a41"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 735795,
+      "sha256": "4abdc94c2ef2cf8284e8d9e4e5efb691481c0e2e7dac92cd23dfeba16aa9d69b"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 473575,
+      "sha256": "8e9f47c2d3c9a82c546ccb386773243a43365974cfa2272fdfb7d4b95e55a01e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 580538,
+      "sha256": "367b34940a0eb9bd6017fba6715a16903f4b4f7f06f6edacabff1c4d12c05cd5"
+    }
+  }
+}

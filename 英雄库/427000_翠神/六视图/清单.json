@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "427000",
+  "name": "艾翁",
+  "title": "翠神",
+  "sourceSHA256": "00f29294ab0082db96ad5ec04326bb9a8fb085ad72a0bd99dd6f7c720c875feb",
+  "visible": [
+    "Ivern_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 832263,
+      "sha256": "fa5bb94581d765ffca40965c2b526954497ae911c2bedb85ee7c327d5f325696"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 721657,
+      "sha256": "60d5507ee64d30502c6bcc7c1c78c172545376bec07cbd1edff2ddd206094ca6"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 481582,
+      "sha256": "1b56a60516f01119a254a2b716b2c1b6de4a5e1f784979f6412593982b46183d"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 474114,
+      "sha256": "69796f7195dd252c893a5e4e40856b917dd61d7aab9cc758e9104ac861d91088"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 348689,
+      "sha256": "ab049d7c61c336490c7aee435747e15055c481d87e444d9e19b7141fccad8a45"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 244011,
+      "sha256": "590fe3306812fd46e014cecf571bc97d1b7dbe7e38a53b8846d3272436c7bc3d"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 376260,
+      "sha256": "a42c73856551115ea65619e9dedc187f5ffbafc45fd77fb04b70e100fc96899c"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "412000",
+  "name": "锤石",
+  "title": "魂锁典狱长",
+  "sourceSHA256": "dbba515c4a3707ff7bcadcbeb4b26ea31bce5b1066dece65fbe49333e7881c56",
+  "visible": [
+    "ChainWarden_Base_Mesh_Material10"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 923601,
+      "sha256": "2a15a565abfb3149bc4260abe8222d1ef0f4b2c2d80230201d7aeb0e4b431dbe"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 933907,
+      "sha256": "004770d8035e5eb6b0ddee97bd805c81ef9c17776b54fb913ff26624c0b2173c"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 679836,
+      "sha256": "747893741288a46aefe574f3ac70a0f64f63138a4203af2eef73f33a366a6b88"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 679615,
+      "sha256": "8331d4eacc4a46926935a7db9fb8581122d2f0e158eb5f9b68c1be543f6870a9"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 516135,
+      "sha256": "7f4fe38727784361768c230ef8f21be945d0d8e1e10009dd4e026569529db9de"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 435282,
+      "sha256": "711398452b267318bd851bba68dbfcb3cd32056d9f5722539fb9d796cd3cdda0"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 449032,
+      "sha256": "1e17f5bd84efc915f53456f13dd73aab2e3e22636b4c891ae17bab1aaf743627"
+    }
+  }
+}

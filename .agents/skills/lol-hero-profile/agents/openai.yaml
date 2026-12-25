@@ -1,0 +1,4 @@
+interface:
+  display_name: "英雄开放语义档案"
+  short_description: "从端游英雄模型、动作与技能构建可溯源的 L1 和开放语义 L2 档案"
+  default_prompt: "使用 $lol-hero-profile 为指定英雄整理 1+N 档案，按十维开放语义描述，保留少量检索标签并核对证据。"

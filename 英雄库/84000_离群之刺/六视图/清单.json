@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "skinId": "84000",
+  "name": "阿卡丽",
+  "title": "离群之刺",
+  "sourceSHA256": "c89216fc47124619f2d1a8ed21092dc7f49820c0c11547bbbf65abf3341113c2",
+  "visible": [
+    "Akali_Base_Body_Mat",
+    "kama_grip",
+    "kama_left",
+    "kunai_hand",
+    "mask"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 542385,
+      "sha256": "b7a3519459c3d26254c5d54768f4ba8e837673c66ce4b0c6853788c2b4f17dfe"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 554302,
+      "sha256": "e08d996f3344c28b0ead1a6c7b284f04a892faf954336791f0a10c09be44b487"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 409290,
+      "sha256": "67712e081a4c86632e6d872618643daa6699fa3992e975962a7e2668d965a93c"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 427137,
+      "sha256": "34fe3ac9c314ffe11a8e5778655b6f0b4151646e2ebb3a9b54da94e059894810"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 416838,
+      "sha256": "75099d6cf6b36ebf8528fd41c7c5158f04e2d04959c7611cb8f7719fccefaad6"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 314141,
+      "sha256": "242af662aab088dc8e2cb1714f507c9bcfa513d865397a5588c744f6d08bba6a"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 326624,
+      "sha256": "998476be24a0f253bc31869638b3b29eb57a93edae38d8d4e4900e4cf31855d6"
+    }
+  }
+}

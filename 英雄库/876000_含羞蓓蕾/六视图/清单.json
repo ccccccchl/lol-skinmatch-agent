@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "876000",
+  "name": "莉莉娅",
+  "title": "含羞蓓蕾",
+  "sourceSHA256": "a1968a9ac0f65d01be2006ae51977e699690b020758a49205b4cd8981d739bc3",
+  "visible": [
+    "Head_Bud",
+    "Lillia_Body_Mat",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 976129,
+      "sha256": "92de06e7522c29b29c646feab51a82889ec41f42695cf13f88f1ae1037a8e803"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 889489,
+      "sha256": "72a01d6c897f0b3f6697b402a75bcfe82ce06787d793815241011d79fc63d38e"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 833142,
+      "sha256": "41e0bb52e276e4f2bf2a2b1e51764d959f63dbddcf654b8a9786adce2e009112"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 830500,
+      "sha256": "e28f2eb93e5097fa4d61d4706f8512089398c0622519ff9cb8f0a7426531953f"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 639852,
+      "sha256": "a2d8264dfdcf2a5821e3f3ee566125cd80e7af6affd7ea46255f1c091c7eda75"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 521034,
+      "sha256": "474408021e778569b2a3e4594266044f03d2128267b6096e3fde0fcb9a4683ef"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 504453,
+      "sha256": "e0ecd983373f3db0bf2cb2c107c71a6f1eabe04022d0367521a0104ca3875cd6"
+    }
+  }
+}

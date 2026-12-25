@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "102000",
+  "name": "希瓦娜",
+  "title": "龙血武姬",
+  "sourceSHA256": "329d707311623829ba950122f41088f621d6f0bbe5896744378836ed216ed159",
+  "visible": [
+    "Body",
+    "Tail"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1068382,
+      "sha256": "dd9ccc902eb923f1af62122dcc8b16d4dec0ffb32938c7ca1d84c87960db3119"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 942820,
+      "sha256": "676a059dba6219753f633d595413d33d92bb8698a2453a5a0b150b1e80d37043"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 948169,
+      "sha256": "1c2639ddabe796cd68b085869f14ca4d4e8c3275707623ca841a69532ca17844"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 984873,
+      "sha256": "e1ec821491ae26279f9597e13625f0bb42b8a54bade7249582c6ea71fde72189"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 702622,
+      "sha256": "e12213d30fcb7c6ffaeea80b92154a4970034ca16a0e0ffc28ed6136cb876515"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 547223,
+      "sha256": "0b1ca4012b0830a6b5ec4ff70f41f3a0d469602da5ce6550be04fba5508f4a5f"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 569510,
+      "sha256": "81fbc9c4c6e482b6958c5aa956cd267258e80c2d3171b55dd30971e74848362f"
+    }
+  }
+}

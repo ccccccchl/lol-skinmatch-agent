@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "skinId": "517000",
+  "name": "塞拉斯",
+  "title": "解脱者",
+  "sourceSHA256": "2c21faa25b6dfc4dae2899eb54c7fc91bc22b3d712e6872528ca1b893df7cd74",
+  "visible": [
+    "Sylas_Base_Mat",
+    "chain_left",
+    "chain_right",
+    "gauntlet_left",
+    "gauntlet_right"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1086068,
+      "sha256": "5893c62b031d8ffc49c24eefe45e04b394bf569161480181a695def9a64117e9"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 983650,
+      "sha256": "e5dec4173e1472afd2092d8d09499121649cc43686d566d8ba0dcb9d0cfae191"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 845944,
+      "sha256": "965ca7aa41fbdc60a9649eb66c7ba357e45fdd521a2fd4dbcab812ce316448e1"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 850905,
+      "sha256": "23925219252240d52826c88e71aac5bca34966d41823b711a1a35e98c739aec2"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1108834,
+      "sha256": "814a63beeafb31f497e1fe782c548c4b8e5cbbe8457e046d9fccf22b9a8e7ef4"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 983836,
+      "sha256": "d498f7173a1fa59333940451be4e5c8b2ef6d77202f7189c6ede2ae1b5fba873"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 688910,
+      "sha256": "dd7b6693e4b965fc87dabd083a177ac4f3784f7e0e341d492e0900fafa94cc3f"
+    }
+  }
+}

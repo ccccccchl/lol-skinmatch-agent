@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "34000",
+  "name": "艾尼维亚",
+  "title": "冰晶凤凰",
+  "sourceSHA256": "7c8123d8a8d890fb1a5e72e7fc1e58b6d28c8691d35a8ea69c3502767311ba3f",
+  "visible": [
+    "MAT_anivia_base"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 996256,
+      "sha256": "a2e6bc66f260d4a410dd8f2837c000ba0f04c5381ed7fe3c4982f9eb0c0cca07"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1123065,
+      "sha256": "fb2f02f47bb086b527d876d27a362090613cf83cef1b3b46b28f426844dc7542"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 558840,
+      "sha256": "4249b0eb532b169781928fb1a3de0eeedfa232ce4827307c09393b05104279d4"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 549227,
+      "sha256": "3c36b21ac4cf8ebdd45bf71c4d9f02d2d76b9b7f33c2129a2689448fe03b2c6e"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 807309,
+      "sha256": "9154efceb0f1e40f601f0c7a8827e0f23dfe1e807e646d91f55af14434a192b3"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 681706,
+      "sha256": "fa51ea656d4d42aa854267ded774da5bf432c9f64299d6c9e2cc22b5068df255"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 540811,
+      "sha256": "b8fa2fd122dc36962b6731bb87aecf04a830c3c0c0e3052912183bba7ca0d659"
+    }
+  }
+}

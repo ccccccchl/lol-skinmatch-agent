@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "59000",
+  "name": "嘉文四世",
+  "title": "德玛西亚皇子",
+  "sourceSHA256": "223ad7d970c650dadb884ff1bed9d5591c70cc2576747c17a6bb105b62745978",
+  "visible": [
+    "lambert3"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 681458,
+      "sha256": "2c22ad1c637ebfb23176ed5e8f244a306cf3a8c2c6706752dd39f74eff156f7b"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 633696,
+      "sha256": "9bee1b531fceaa669d6598ab75d4b4b7d5ef893e15255a7439728707487b32cb"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 297679,
+      "sha256": "205422b0225626597a6bc4c7cec932c5beac32f51840896765c5d6ded6932390"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 302418,
+      "sha256": "bf8d75a18d94ca561905e6fd405eb9d45aab2f9f470df6403980fcf9c31da413"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 276414,
+      "sha256": "a8f83ad09b3902229d25e7ad48a134f2ba1c732ab059478e56a6026d870231b3"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 179518,
+      "sha256": "0c5883298bea09fa0228b73e65741490e5e9fad2304da64bfe5e0cee1a629f41"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 289893,
+      "sha256": "65ff8e9f48ef27b81770da79a3b29d409ea0315f772b24b4c90d45a327b820ac"
+    }
+  }
+}

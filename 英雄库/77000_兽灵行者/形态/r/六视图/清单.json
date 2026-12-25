@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "skinId": "77000",
+  "name": "乌迪尔",
+  "title": "兽灵行者",
+  "sourceSHA256": "f29424fd2a4315761d11bd25ef0dd4dc2925ef5abcb0a01b363c657a214131e2",
+  "visible": [
+    "Body",
+    "NormalHair",
+    "PhoenixArms",
+    "Tattoo"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "r",
+  "siteLabel": "R",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1537223,
+      "sha256": "675ad1e214ea95367cf9798bcf78580e90c68798e81a131b5e1702c317ef2a0c"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1413969,
+      "sha256": "c5a8c3160398a989c3dbedb0dcf48f4c51ea85e2916c6aea391c89172a541e02"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1001819,
+      "sha256": "286daf670b378f9c4017be8835588a26a21891c2e8350e38e6c7dd286ccceecf"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1013589,
+      "sha256": "579aeea7cbf1a982018d0aef3ee433de7477bbe22480b3afd5e76796b846a71b"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1137669,
+      "sha256": "41924e528fbbf7c48fb67e101b246968f99d8782859bf1454b3d45fa59411106"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 814607,
+      "sha256": "c9191aaf3c05be35092449e17030d4b3dce495459bbc0a8379c737c9191328d6"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 825504,
+      "sha256": "7f9bfaaf0334a57fec42e4aa19c03e34bada7ae295db9b246c480b01f119eec0"
+    }
+  }
+}

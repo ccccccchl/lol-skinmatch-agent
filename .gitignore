@@ -1,0 +1,32 @@
+# Keep runtime state, local backups and temporary review batches on this machine.
+/.agents/运行/*
+!/.agents/运行/站点目录.json
+!/.agents/运行/特征缓存/
+!/.agents/运行/触边复核/
+/.agents/上次建档源文件.zip
+
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Keep local media, intermediate files and review evidence out of the public repository.
+*.glb
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.svg
+*.zip
+*.blend
+*.webm
+*.webp
+L1_基础版.json
+L2.草稿.json
+/.agents/运行/触边复核/
+/.agents/*校验副本/

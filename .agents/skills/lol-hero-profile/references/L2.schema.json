@@ -1,0 +1,1365 @@
+{
+  "type": "object",
+  "properties": {
+    "版本": {
+      "enum": [
+        "open-1.0",
+        "open-1.1"
+      ]
+    },
+    "来源": {
+      "type": "object",
+      "properties": {
+        "原皮ID": {
+          "type": "string",
+          "minLength": 1
+        },
+        "平台": {
+          "type": "string",
+          "minLength": 1
+        },
+        "补丁": {
+          "type": "string",
+          "minLength": 1
+        },
+        "文件": {
+          "type": "string",
+          "minLength": 1
+        },
+        "摘要": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "原皮ID",
+        "平台",
+        "补丁",
+        "文件",
+        "摘要"
+      ],
+      "additionalProperties": false
+    },
+    "英雄": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "名称": {
+          "type": "string",
+          "minLength": 1
+        },
+        "称号": {
+          "type": "string",
+          "minLength": 1
+        },
+        "简介": {
+          "type": "string",
+          "minLength": 1
+        },
+        "证据": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "名称",
+        "称号",
+        "简介",
+        "证据"
+      ],
+      "additionalProperties": false
+    },
+    "检索标签": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "编码": {
+            "type": "string",
+            "minLength": 1
+          },
+          "标签": {
+            "type": "string",
+            "minLength": 1
+          },
+          "关联记录": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "编码",
+          "标签",
+          "关联记录"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "形态": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "名称": {
+            "type": "string",
+            "minLength": 1
+          },
+          "普攻方式": {
+            "type": "string",
+            "minLength": 1
+          },
+          "主动入口": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "随身武器": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "部件": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "证据": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "名称",
+          "普攻方式",
+          "主动入口",
+          "随身武器",
+          "部件",
+          "证据"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "十维语义": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "prefixItems": [
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "01"
+            },
+            "维度": {
+              "const": "身份与存在形态"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "02"
+            },
+            "维度": {
+              "const": "身体与空间结构"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "03"
+            },
+            "维度": {
+              "const": "部件与功能载体"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "04"
+            },
+            "维度": {
+              "const": "形状与轮廓"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "05"
+            },
+            "维度": {
+              "const": "色彩与材质"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "06"
+            },
+            "维度": {
+              "const": "视觉元素与特效"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "07"
+            },
+            "维度": {
+              "const": "动作与运动"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "08"
+            },
+            "维度": {
+              "const": "技能与行为"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "09"
+            },
+            "维度": {
+              "const": "状态与变化"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "编号": {
+              "const": "10"
+            },
+            "维度": {
+              "const": "对象关联关系"
+            },
+            "综合描述": {
+              "type": "string",
+              "minLength": 1
+            },
+            "形态描述": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "形态": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "描述": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "形态",
+                  "描述"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "证据": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "编号",
+            "维度",
+            "综合描述",
+            "形态描述",
+            "证据"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "对象": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "类别": {
+            "type": "string",
+            "minLength": 1
+          },
+          "名称": {
+            "type": "string",
+            "minLength": 1
+          },
+          "形态描述": {
+            "type": "string",
+            "minLength": 1
+          },
+          "空间特征": {
+            "type": "string",
+            "minLength": 1
+          },
+          "运动特征": {
+            "type": "string",
+            "minLength": 1
+          },
+          "视觉识别特征": {
+            "type": "string",
+            "minLength": 1
+          },
+          "适用形态": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "证据": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "类别",
+          "名称",
+          "形态描述",
+          "空间特征",
+          "运动特征",
+          "视觉识别特征",
+          "适用形态",
+          "证据"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "状态": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "类别": {
+            "type": "string",
+            "minLength": 1
+          },
+          "名称": {
+            "type": "string",
+            "minLength": 1
+          },
+          "附着对象": {
+            "type": "string",
+            "minLength": 1
+          },
+          "进入": {
+            "type": "string",
+            "minLength": 1
+          },
+          "退出": {
+            "type": "string",
+            "minLength": 1
+          },
+          "变化": {
+            "type": "string",
+            "minLength": 1
+          },
+          "适用形态": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "证据": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "附着对象ID": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "进入事件": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "退出事件": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "可共存": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "互斥": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "类别",
+          "名称",
+          "附着对象",
+          "进入",
+          "退出",
+          "变化",
+          "适用形态",
+          "证据"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "行为事件": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "槽位": {
+            "type": "string",
+            "minLength": 1
+          },
+          "名称": {
+            "type": "string",
+            "minLength": 1
+          },
+          "执行者": {
+            "type": "string",
+            "minLength": 1
+          },
+          "触发条件": {
+            "type": "string",
+            "minLength": 1
+          },
+          "作用对象": {
+            "type": "string",
+            "minLength": 1
+          },
+          "结果": {
+            "type": "string",
+            "minLength": 1
+          },
+          "适用形态": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "要求状态": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "前置事件": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "切换至": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "证据": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "技能归属": {
+            "type": "string",
+            "minLength": 1
+          },
+          "效果起点": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "同一目标": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "条件组合": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "槽位",
+          "名称",
+          "执行者",
+          "触发条件",
+          "作用对象",
+          "结果",
+          "适用形态",
+          "要求状态",
+          "前置事件",
+          "切换至",
+          "证据"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "动作": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "形态": {
+            "type": "string",
+            "minLength": 1
+          },
+          "名称": {
+            "type": "string",
+            "minLength": 1
+          },
+          "画面描述": {
+            "type": "string",
+            "minLength": 1
+          },
+          "选中链": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          },
+          "动画候选": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "关联事件": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "参与发力": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "证据限定": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "证据": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "阶段提示": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "阶段依据": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "发力判读": {
+            "enum": [
+              "已标注",
+              "不适用",
+              "未判定"
+            ]
+          },
+          "关联依据": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "活动区域": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "形态",
+          "名称",
+          "画面描述",
+          "选中链",
+          "动画候选",
+          "关联事件",
+          "参与发力",
+          "证据限定",
+          "证据"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "关系": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "起点": {
+            "type": "string",
+            "minLength": 1
+          },
+          "关系说明": {
+            "type": "string",
+            "minLength": 1
+          },
+          "终点": {
+            "type": "string",
+            "minLength": 1
+          },
+          "成立条件": {
+            "type": "string",
+            "minLength": 1
+          },
+          "证据": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "起点",
+          "关系说明",
+          "终点",
+          "成立条件",
+          "证据"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "待核验": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "事项": {
+            "type": "string",
+            "minLength": 1
+          },
+          "说明": {
+            "type": "string",
+            "minLength": 1
+          },
+          "证据": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "事项",
+          "说明",
+          "证据"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "证据": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "名称": {
+            "type": "string",
+            "minLength": 1
+          },
+          "L1路径": {
+            "type": "string",
+            "minLength": 1
+          },
+          "链接": {
+            "type": "string",
+            "minLength": 1
+          },
+          "抽帧": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "秒": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "名称",
+          "L1路径",
+          "链接",
+          "抽帧",
+          "秒"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "规则武器": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "名称": {
+            "type": "string",
+            "minLength": 1
+          },
+          "主手事件": {
+            "type": "string",
+            "minLength": 1
+          },
+          "模型对象": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "证据": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "名称",
+          "主手事件",
+          "模型对象",
+          "证据"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "版本",
+    "来源",
+    "英雄",
+    "检索标签",
+    "形态",
+    "十维语义",
+    "对象",
+    "状态",
+    "行为事件",
+    "动作",
+    "关系",
+    "待核验",
+    "证据"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "版本": {
+            "const": "open-1.1"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "动作": {
+            "items": {
+              "required": [
+                "阶段提示",
+                "阶段依据",
+                "发力判读",
+                "关联依据",
+                "活动区域"
+              ]
+            }
+          },
+          "行为事件": {
+            "items": {
+              "required": [
+                "技能归属",
+                "效果起点",
+                "同一目标",
+                "条件组合"
+              ]
+            }
+          },
+          "状态": {
+            "items": {
+              "required": [
+                "附着对象ID",
+                "进入事件",
+                "退出事件",
+                "可共存",
+                "互斥"
+              ]
+            }
+          }
+        },
+        "required": [
+          "规则武器"
+        ]
+      }
+    }
+  ]
+}

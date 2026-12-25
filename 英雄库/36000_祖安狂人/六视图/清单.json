@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "36000",
+  "name": "蒙多医生",
+  "title": "祖安狂人",
+  "sourceSHA256": "3805affb93c665c15dcc9916ee076a111ceb28544f6894611af088da3e568450",
+  "visible": [
+    "Bag",
+    "Body",
+    "BodyNormal",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1261086,
+      "sha256": "0eb28aa0c9354455fe89b8407ff6464cb1bac08cd26ae0b6d6a25f9a3f5c90e6"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1158115,
+      "sha256": "35a4fd1e8273bc44b304cf6bd1e0382347743d3929ea119849187e6bd2c361de"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 863975,
+      "sha256": "c5e4d4c218a59be3fb38cfb2cd1bd6ebc1c8ca97b7c1c60c0704d95032dde04e"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 832281,
+      "sha256": "a4c373b9d76895dac17eb46bf058c79eee7a1cc8bf1fe1c90f06ba3e3df7c95c"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 787125,
+      "sha256": "699125f1b02d4e09a09aedc1c6d0ff01090779aa5c2b018d7bbc1678c0c41a4a"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 608746,
+      "sha256": "921f2c040e59b3ddc889775ba93eaff08890d46511ddf888624a5636b29f55ca"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 613256,
+      "sha256": "0fb83fc24eb61ce2068f3dff3039596e2aff7509b28e19b68133b2fb81d0f37c"
+    }
+  }
+}

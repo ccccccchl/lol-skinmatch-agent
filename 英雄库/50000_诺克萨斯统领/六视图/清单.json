@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "50000",
+  "name": "斯维因",
+  "title": "诺克萨斯统领",
+  "sourceSHA256": "21bba3f38c56f4160a053096666e1c73ddebc22b4f4a5afb6f5174ee17f05c4a",
+  "visible": [
+    "Swain_Arm_Mat",
+    "Swain_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1055210,
+      "sha256": "c351ad490a56a61b9acaace62959d60c9561649239e7b52948b1f364cf15b7d7"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 866068,
+      "sha256": "d7c1220d038822ae8529c032dca2035c8fe900586e6c137e999971e996a172a0"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 642855,
+      "sha256": "a4823005df1c730bdfd9abc76dab2a4ebf8d8ca2f3a57e6dab475dcddfb2c294"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 633653,
+      "sha256": "3e149666b4087056833c914d41db9ac05ea44432f27a18590bda3310321e1fa7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 741820,
+      "sha256": "99ee2989fca57f783f0d198229db12edcf21828f051c65f730392ee1fb738918"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 387217,
+      "sha256": "41cd10ae9e4ee2989af0d7c5baf6d65c428530f5dd789b74368493e1d8b9e0c5"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 579982,
+      "sha256": "d672eb4a563c8dec91cc590eb737862d94837c0da24a8354e8461116275f5b9a"
+    }
+  }
+}

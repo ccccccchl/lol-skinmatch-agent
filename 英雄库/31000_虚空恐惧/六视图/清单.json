@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "31000",
+  "name": "科加斯",
+  "title": "虚空恐惧",
+  "sourceSHA256": "6917f3e5ad6e0577f5f0d6d67cfad0c4ffa87020d0568e5fb2151eed27166c65",
+  "visible": [
+    "riotRig:lambert4"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 889900,
+      "sha256": "8884b400705a382ef8384933e15bad39127d30b486477d8b939273b6c8167428"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 859284,
+      "sha256": "b081b84e2fd39a831e2b166bda3b5bf3a20096225d14d90ee646b493dc2aafeb"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 977749,
+      "sha256": "b3cb4065def9284bc31f7441814cc822c512d6c185f588cac8fb3e8cdd11da81"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1009357,
+      "sha256": "31ade410e9712ee886aa163e932cb271d07fcd9ec269ccc320272a31e73a7a0f"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1040828,
+      "sha256": "d77be29066d7c74a856269281452efd04ea983f78a008097550a7d8bd73dd9db"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 856007,
+      "sha256": "717dc1e4ed3c07c99e4aed4e313f75ce8f4cbdc7936210973a4b122e560fae68"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 581179,
+      "sha256": "114b08f10a67b9d2109e03b570537dfcb3d00ce3a478f3df62189954c0986766"
+    }
+  }
+}

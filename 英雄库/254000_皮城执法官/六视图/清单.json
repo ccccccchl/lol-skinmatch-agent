@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "254000",
+  "name": "蔚",
+  "title": "皮城执法官",
+  "sourceSHA256": "91a6a679d4cf6c0e4e9d675618a30981d803a634c5b6b441c4c045602fb53c83",
+  "visible": [
+    "Body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1147889,
+      "sha256": "a8580c953a8fc8ea2332907f20fc87925998cfeb2408efb7699357dd99fef135"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1086814,
+      "sha256": "948498d1359a2dd6225ab987f5f23d8b10f66cdb27be9753e22f0feea1aa4622"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 682223,
+      "sha256": "ef8362ccab307ad69c39ba30e1610e04c5d2ab2d27ab0cb37f48b4b89014121b"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 684263,
+      "sha256": "aa0d6df6e6c4f2b2a98e58c93410ced0739c0ebc2632b83df5a8926c5f00355c"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 672260,
+      "sha256": "6bb228d3ab57db2dbc38165f6c3b4bad0c3b683628b77c9c42960aeb9c7c39fe"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 506672,
+      "sha256": "813f0c0077d35b8203d1a4bf12b28b1332f974bcd2a0bc31fd75c0ae472a941b"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 554883,
+      "sha256": "4eb00bb1f1c1c88a510aad90b021a719f89191e97333b5d11c8eb64289fc6efe"
+    }
+  }
+}

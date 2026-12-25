@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "8000",
+  "name": "弗拉基米尔",
+  "title": "猩红收割者",
+  "sourceSHA256": "dcd6d8e8c2ed4a31e385f3b5994aa919806bd3861f69355d69e0dfe3399dea81",
+  "visible": [
+    "MAT_Vladimir_d"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1273894,
+      "sha256": "16f8fd6879a288854cddb5edbf37d83a5161bab2534dfd556d6df1a180eb93b4"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 974125,
+      "sha256": "02c522b1b92e75e2e9105793df312adac0a8f3b98b2e86a6cb9582cb20f8b9fe"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 872796,
+      "sha256": "eaa1cacb1c8036661249ebb482d0da1ef92a40a906eb0fdbeb4f7c91e9da567a"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 849858,
+      "sha256": "8c66c6d9d36af264c2e4b72acb757dc02b7c90623901222527b276703f9d5182"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1160157,
+      "sha256": "fbda00f68fcd66bb219e88c40f6a7250a1049f615df442afdbd56dd307f4c857"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 571274,
+      "sha256": "91b8edb5bb3348efe0d45d9aac807fbe9c45e17a8dd8e8e34a12d874aa98be65"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 734281,
+      "sha256": "b625224812975849b7e5142ef9038478099548f515831c7f0ffe22693c5b7d02"
+    }
+  }
+}

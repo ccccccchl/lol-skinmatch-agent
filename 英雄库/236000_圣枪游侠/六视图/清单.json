@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "236000",
+  "name": "卢锡安",
+  "title": "圣枪游侠",
+  "sourceSHA256": "43e6b00f15c9034b2f17ade3872d86985a135b35e95c6342c7d54fb2589bebbd",
+  "visible": [
+    "Lucian_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 886287,
+      "sha256": "0fe1e06d60e0d2f4ef1f274b2e54456912cec8fe50abe5801164eed3def98a34"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 758915,
+      "sha256": "32dca3ba307c1166aa38bf86ae0e59c75de16aaedb051c493884038bd787fb08"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 736000,
+      "sha256": "51ae74a1006463b29f4e3367457fb2a7b76fee0ef2b8b74155db8ab107512049"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 727867,
+      "sha256": "79079c25b40719a62c2a0d66505e3db976f941c9e7a817827cf6d0c5db636ba1"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 573322,
+      "sha256": "6e2f87e22a44d60305bbaabdc4f53ecc5f5ff4703736795c64d6c1bf2c9d31f3"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 391304,
+      "sha256": "a0a13639e01b1dc172e4ef613cae27c09db3327d4876719c3c93528b15c6d862"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 535987,
+      "sha256": "5d6ec38ce2122146a4b1458583fdaa737db6dfe63dcd690a410cdc9b3cd9d053"
+    }
+  }
+}

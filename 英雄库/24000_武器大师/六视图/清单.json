@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "24000",
+  "name": "贾克斯",
+  "title": "武器大师",
+  "sourceSHA256": "551b3b0f906446c4269c97603651efaa0832caf0439f86cec95608f97b6efd04",
+  "visible": [
+    "Body",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1027488,
+      "sha256": "061b55983f7d8cabb6204dffebc5072bf79a04959c828d285490595c953155bc"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 951079,
+      "sha256": "ec257c6448d00a583580e4dba9d7b0cd6db7b4ec9deea7b294499451f5a78f70"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 851134,
+      "sha256": "3f8ade246403882f0a47c8fea729ffdf7979960a97a9df81e89c05137be256e2"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 845139,
+      "sha256": "e04c28f27e8b407cc719223f443e71560dfeffa86d4cc412fc5db551e403271e"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1157998,
+      "sha256": "b6b1a45a6cb74cd24cb40283d0b1522153a1697da5c72f2bc14fbfd799c481fb"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 955395,
+      "sha256": "88e1e08377a08c4e3c84fb9c799c291fa13930e8f4c9db32f83f0aa0721533d0"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 607607,
+      "sha256": "425b2a6687c4cd5dfeae1230d13ee204f56a8ff5dfd864d3d98a34450fdb8299"
+    }
+  }
+}

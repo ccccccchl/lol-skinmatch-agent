@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "99000",
+  "name": "拉克丝",
+  "title": "光辉女郎",
+  "sourceSHA256": "f74dd2140b6c9ac69da364016c24d68adcd23f55f6d0cb30137750d128a15a9b",
+  "visible": [
+    "lux_base_MD_v10_MAT_Lux1",
+    "pasted__lambert4"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 810227,
+      "sha256": "b5efc07ea81551e046a15e6dba2d36779816d2c1a10582421df142ca620d4175"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 878474,
+      "sha256": "df60371ca4b60f467ddc4ccf4966420e95cad4f78ffa9f089b7bb66e730840da"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 499620,
+      "sha256": "1d274f136b22663a5389048917a9066b9079600c9e4afabf6c3fe18116c06f33"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 513615,
+      "sha256": "53ce15aa36a961d2bac30b9a15bab63033168ad0c743007a72c65c18a78e0c79"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 378120,
+      "sha256": "7a3162b8c99e7df2cb7f8a0a9e26443b43181751c2d8fca9c0d8c3cdd234ef27"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 251134,
+      "sha256": "aafd29be13d32132d84e968f97e7a1ff26dd0f94072be837fe0cea588b3d42d2"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 406955,
+      "sha256": "b2c5f120f7514ad7c02a3045eb3328af6f2e2f056a6ed8796b5f287e5653b719"
+    }
+  }
+}

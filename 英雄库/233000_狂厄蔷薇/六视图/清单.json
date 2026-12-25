@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "skinId": "233000",
+  "name": "贝蕾亚",
+  "title": "狂厄蔷薇",
+  "sourceSHA256": "a1de0997bbc86cc7e3fc6b911f8a2b14a9de301597f910dc63191739043a5611",
+  "visible": [
+    "Body",
+    "Crystal",
+    "HeadBase",
+    "ShackleBlades",
+    "ShacklePieces"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1006720,
+      "sha256": "01cbb2c31a60e4c7d3b228653afe0c387d5322a53eda317e63aefe5d8e24c3fa"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 950705,
+      "sha256": "c97665176f1495845d1fe95f8bd139291c9af9930888f45b4903776141827375"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 646862,
+      "sha256": "0bea4189f853cc0d8a4b37b7d443b8f292507698a0e0213a7d7097c4caa37f4a"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 629010,
+      "sha256": "7bc07c710add3ec09f69e3a936c56cb8c3e7298ad703fc459e23132e50b1e6ff"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 909135,
+      "sha256": "d1ab9156ee8439b3c5e2ecf0776fac72dfe2220791f77e8ddde2a879c3bdbea8"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 752201,
+      "sha256": "cd145dbe8ba3d70f3734505e3d0d67aff18357b2a10b6aaf2d11b1fb94e6225d"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 549981,
+      "sha256": "e503054778c07fb4df11fc035a2b15727cbd1d1de016b573e6208d217968449a"
+    }
+  }
+}

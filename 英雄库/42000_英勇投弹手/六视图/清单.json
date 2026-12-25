@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "42000",
+  "name": "库奇",
+  "title": "英勇投弹手",
+  "sourceSHA256": "ac5528ee3f530d39443c86d05afb86a721b5ec1d331de4fd3e76329732263384",
+  "visible": [
+    "Corki_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 949085,
+      "sha256": "87f79517f2124250c5e3a28b0a1e89e4b742c04e01b8d7c98747c5009dc8a6d0"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 965890,
+      "sha256": "c1a7e71197973bf4ce149f1bfbf49351ad911029c39513cc068e8d187ba60667"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1097483,
+      "sha256": "dd226fd40ae777e30ffa19fc827dbd39255488b4ff9f43a788b50726b9917005"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1093451,
+      "sha256": "975f8dfbe866629f21b5a4924a77a41783acc2b8e7c4f4d040de5127ca2eefdf"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1327226,
+      "sha256": "b54efd5a47741156e8271473921b29221f38a10e4042f4fd25d2efda2d2e6be7"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 872537,
+      "sha256": "84e17d94f15d7c5d79db666b783e7dc14d9f64770f1ddf43c5909fc3bf866489"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 766232,
+      "sha256": "ec2a54eaf482819419d44d471434e9a8f71b49ab3dff5c47bd20525cced272a6"
+    }
+  }
+}

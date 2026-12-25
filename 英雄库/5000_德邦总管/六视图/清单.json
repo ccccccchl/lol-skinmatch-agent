@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "5000",
+  "name": "赵信",
+  "title": "德邦总管",
+  "sourceSHA256": "0e3c0dde042c1b76f60e33a8e17acd984cf04fcf036a6c59e044ed93601e1688",
+  "visible": [
+    "Body",
+    "Hair",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 559148,
+      "sha256": "fe8125c3f852809dee72674ae00e621f97f049c3879db45df3dc098225620997"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 489860,
+      "sha256": "59d5424844ed823a2ed21d4ba76fff5971ad91e182dc6cdbea59a144cab995de"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 494935,
+      "sha256": "8d202bcdf613829009da2acb73351e9659095092e8890b05b0bc616c5b0cbaee"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 502809,
+      "sha256": "4bb235f7c9a73911764557e05064ff0a4839f3882ecf524c85700cd0c3cd58cf"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 472312,
+      "sha256": "96fe3fa91e0f7fe8c595f8760205f7b29964eb84a28aa2ee5995a4b05f502fd1"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 401749,
+      "sha256": "fe3ce39b598823fc8afbeb688ec180167991b52096aff433e3afddd341cf78da"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 319247,
+      "sha256": "d0c1603a17c781710dbd7100dd3ddb58418851398bb4818d87d7d5174e798ebe"
+    }
+  }
+}

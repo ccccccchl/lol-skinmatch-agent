@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "40000",
+  "name": "迦娜",
+  "title": "风暴之怒",
+  "sourceSHA256": "a5d08d066a53de16458973148d89eb973cf87824574c1d6bcfee9d2508ab2037",
+  "visible": [
+    "janna_base_shader"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1015692,
+      "sha256": "82bb1c278539c124a0105ee8f14ddd5e9d75bd9d7ef0cb98a30e6b1cedcbd826"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 957215,
+      "sha256": "dbdc034cb4ab6c299d5e0f329588b1cd88bd4eb73204c87e143ba09989144371"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 540768,
+      "sha256": "60ab63087351cbeb3eb4933f2aeb214ddd8ea62253e778a676fc19746b1328a9"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 547703,
+      "sha256": "185b4651ef03195f5e9d014a266834ed3c6f0023252e0731650a14dcce1c6050"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 445430,
+      "sha256": "60f3c2c9c72f8328cfda0f877d966311364feade89f8a8d85653c6df40a3c6cf"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 395059,
+      "sha256": "c206632cb629bb01ab7b0542a85ce34c7497c0271516df86275a0d64360fb1e1"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 467000,
+      "sha256": "908715924781994211e70c08729f2251c96c666b6530bd1ba0397fbf62c12b47"
+    }
+  }
+}

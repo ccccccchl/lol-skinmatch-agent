@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "skinId": "421000",
+  "name": "雷克塞",
+  "title": "虚空遁地兽",
+  "sourceSHA256": "17833421fd9879179ee5fc347109e5edffe3927f1a8405851680a44943693439",
+  "visible": [
+    "Body"
+  ],
+  "pose": {
+    "animation": "Idle1_Burrowed",
+    "seconds": 1.0,
+    "label": "Idle1_Burrowed  ·  1.0 s",
+    "note": "遁地姿势保留地下身体，游戏地表遮挡见原片",
+    "groundY": 0
+  },
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "burrow",
+  "siteLabel": "Idle1_Burrowed",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 867242,
+      "sha256": "c13d6c21288c64b667289ff916fedccf70c0f4b88b715f8ff29bff4422e24662"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 824200,
+      "sha256": "51f8661a67dd76d46b0cc23803008d13418199c7f445b4a7bd34206c96945907"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1077423,
+      "sha256": "282809e9ec00798c1df8bdcbd10dc17aeecdc050eb32636b1ea1ed4c0b67f1a9"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1043855,
+      "sha256": "4c846a1d7f694927bfc057d6182cc166a41426c2b8fe206dedb95a665a8363c1"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 996962,
+      "sha256": "43108aeccad9e7bfd5afa07814afcef191f0bc89ceec392d79ca10a4db1cc9bf"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 882982,
+      "sha256": "8c848ac6c8e03777f807d6604958802c8bf393bb4af2db2adce700bcb61c567e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 692986,
+      "sha256": "58d68dff624f69122ea7cddf8772a51256e857ed60258c6f14758260198b80a1"
+    }
+  }
+}

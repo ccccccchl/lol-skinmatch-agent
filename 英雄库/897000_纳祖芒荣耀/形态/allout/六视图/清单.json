@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "skinId": "897000",
+  "name": "奎桑提",
+  "title": "纳祖芒荣耀",
+  "sourceSHA256": "df34e74561d2bed9db3469b02317105848ffa2d1880e39f0cef71c5ddb88f9da",
+  "visible": [
+    "Body",
+    "LWeaponBlade",
+    "RWeaponBlade",
+    "Teeth",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "allout",
+  "siteLabel": "Ult",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1351859,
+      "sha256": "974e33604941f8a605ee80d32819daba7f6088609df8618a721593f5fe05afb4"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1182912,
+      "sha256": "d02b368efadc934209a580ce85791a9362f4536ff44797860d599b7d7d19365f"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 901656,
+      "sha256": "9092542bffb39f690ca95c871a377913a6b5043fb5848b6af2cf17740f70263e"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 934162,
+      "sha256": "152e031e3205739e30931da42b6fec302d055d38e78a7a28ef8f886f058c0096"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 971877,
+      "sha256": "2c28089f407d67b7443ede0b0477fd4a37911de240a4f6dc9d9ce882d2f5dc02"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 671425,
+      "sha256": "327c1e673ef50e6d070e092ba283c97ad27a0a88b4230f3630d8c135dd96c10f"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 702033,
+      "sha256": "de90f1f09fcb4d245d80d2b09f26e2db6f1ea6579afe26d5731122cb31e717b2"
+    }
+  }
+}

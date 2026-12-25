@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "skinId": "9000",
+  "name": "费德提克",
+  "title": "远古恐惧",
+  "sourceSHA256": "f8339c1f16776a706d4f10b6b95d84928ed6147f44a99e8bc16bb25a1597f5a8",
+  "visible": [
+    "Body",
+    "Lantern",
+    "R_Demon_Arm",
+    "Tongue",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 725458,
+      "sha256": "0faa8ec9507c9e5ecdfa9c7508064d1da21abdcf6b5050021958cb0c4d97c8b6"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 702367,
+      "sha256": "3672476567e46926866a5435e16fb428d73812558531b84a942d7447bc6ce874"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 661932,
+      "sha256": "185e546b7a7099f5188072da85195da43814c68bf8e56214fd30926170806f42"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 656430,
+      "sha256": "0348298ed1508664a6a178b3a5ee7c358047f007b7ef684aa5f64067c33cbea8"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 515287,
+      "sha256": "f449c10eccfb61a6a610999d138b8e4906c27ffd99674fac43cfe29e021b5b95"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 383348,
+      "sha256": "66755c05f3e5ee2a28aaafd960999fe7baa7d11bf2584ae03399ac9ae5649aa3"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 454023,
+      "sha256": "0b3e38d768789cf19968ca30e09656ac5694e688ceacf3bfe55469e322d641fd"
+    }
+  }
+}

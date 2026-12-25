@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "103000",
+  "name": "阿狸",
+  "title": "九尾妖狐",
+  "sourceSHA256": "d12bf5c7c6dafa7acc720afdc3f1549e100775f3e2c740996e21f04662f3975e",
+  "visible": [
+    "Body",
+    "Eyes",
+    "Tails"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 687368,
+      "sha256": "312120fc9af52bdb6ca392372f2a72349733890daf009ac1abb22e503cc9c380"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 564679,
+      "sha256": "cff5a41d97c4aba4b5e16787adcf6f92809219bbbce56783ec7ea0286d38ce26"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 435580,
+      "sha256": "05397aee76e1a2dff6a5b118bca81b41144ae35a453916bd9d13cbc5cacea912"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 428927,
+      "sha256": "38603ff64daf9babebd5fe2f294330c36c70b17602839330a9f7d1dd5fda3257"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1000273,
+      "sha256": "5a4e78a980cf1737ecf1ecbd7deede34ad56b225e3dd9cd0cd8014e1241d2d5f"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 930413,
+      "sha256": "a3bb6e2dea9d8d45264ba3435b7a6dbc7bd0cc5e6efd9d183cc27f17cdb85422"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 508701,
+      "sha256": "2473e30a31b84d65713d9d2733fb340fee2d5815be39e535da4562fd310d8425"
+    }
+  }
+}

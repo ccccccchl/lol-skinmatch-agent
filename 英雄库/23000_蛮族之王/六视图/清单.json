@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "23000",
+  "name": "泰达米尔",
+  "title": "蛮族之王",
+  "sourceSHA256": "b14f21863cba05d353a11fc01dcc85e4c0b6300a0c99bb7653a9de0ca7e56a1a",
+  "visible": [
+    "lambert1",
+    "riotRig:tryndamere_base2011_MD_v05_lambert3"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 619932,
+      "sha256": "0e4743ea605999cb2cbc46569282f87aae378e94fdc6f658f077a49c7ff7ea1a"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 576155,
+      "sha256": "d1b1fdd94ca18e1b337c923cbc815940676ad41250e1ecb983db9e3fece5f98b"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 893976,
+      "sha256": "9de570c63cbc77ae02694c47a86adc7a305453db2c7db7e8b60c507621f5027d"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 878995,
+      "sha256": "7343106a8da411c2915e5525f3af43e22c93df91f8680c7780467cf3bb0b6ec1"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 500056,
+      "sha256": "310425018e2d02a523f669c29927f0af6eeec7e8fe7b6ad04b0e2c58e5fca391"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 339178,
+      "sha256": "0cc6c1aca42f1922bcd8b8e776188f4b41606c30341bdea2675b9bf35298a0d3"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 424679,
+      "sha256": "a7fd6408e04ad0c97cbcbaa7a6731bba31f54e47c387c65ba7281df4bde894c0"
+    }
+  }
+}

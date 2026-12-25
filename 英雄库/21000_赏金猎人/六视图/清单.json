@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "21000",
+  "name": "厄运小姐",
+  "title": "赏金猎人",
+  "sourceSHA256": "dfa26b4305c6b2cc0c20fe9291e7a525b90774049796c6e2bbaa8cf0c41f4171",
+  "visible": [
+    "MissFortune_Base_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1007279,
+      "sha256": "dd3b5091b7be6d209c6763159d645fec3ed7c214544a3d750497ff20ee99c8e1"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 934069,
+      "sha256": "168bf112b78c7cf39a6ba75682d213ad981e5064094297e8aa14c4fa1edb77c4"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 526057,
+      "sha256": "ba1dc441504bf2e37e51cc992541240dc7c46af34f767e5f23855e5ffe72b767"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 566176,
+      "sha256": "fb357125a1f43b33d88455094d9e2b3be4fd994ab509f0179cd16bc54d72293c"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 491310,
+      "sha256": "3817ecdf4aa0db60a45c8321e42c9ecb6fbef73fa21f1b83cf989b080786523e"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 344004,
+      "sha256": "d2d5f3e793675923aa595466e92136fd7bb29e639141ed3340dea442598dc429"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 477311,
+      "sha256": "c80252f66d5c3fbe13b234ac2f33142e702e22b9dd3dfa7fbf6942bd111b23f0"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "497000",
+  "name": "洛",
+  "title": "幻翎",
+  "sourceSHA256": "9435941bfb2f2262caddee0da328ec742bebb5d6bd892f5d06ac37d5c3ddaf58",
+  "visible": [
+    "Rakan_Base_Mat",
+    "Rakan_Base_Wing_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1071609,
+      "sha256": "37bc8b4156f0b1a30c528ad0dd9e00793abb399c905e237366d28133cd774786"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1257045,
+      "sha256": "b1e9213828f86a59d60dcd0d7bae8f0122d3661c1c4758df08543d4d0b423be7"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 464371,
+      "sha256": "29edd1d2f1fed59845dcbf7b8fbf0c5741405a4fe37ee6e96037761a017adb32"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 455089,
+      "sha256": "7e3a4386282adafc7c3266e9654dee18b9402575f7f1ee16d993afcac2f32b21"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 509449,
+      "sha256": "2ebda0359eee7ba979525a1466cdde27abee0615146e706faf68f7b026e07c73"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 406373,
+      "sha256": "e021f90ceb823dcb77e35d9ddf8efb08868fb8dca0852f6a505fcc2a09537f6e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 456767,
+      "sha256": "37323ea8851085b43ae41cc6efca4c50c2141e338bac7bc03435e3e759580299"
+    }
+  }
+}

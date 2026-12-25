@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "11000",
+  "name": "易",
+  "title": "无极剑圣",
+  "sourceSHA256": "5d48c7c0a92d83ca3ddd78e2d89c2228fba1e70b31a9747eeb757a86a8b76bf2",
+  "visible": [
+    "MasterYi_Base_MD_MasterYi"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1402918,
+      "sha256": "b820d3c3aaeb2c780e19a6c2905ac46e17277c3cd9064541cb45bb7f2e323209"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1393738,
+      "sha256": "d5a11ba626aabf118fd892aeb83e129378eea6dd969a58926eeab53ec33604c4"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 914317,
+      "sha256": "42e565441330a9baa0b6e41a7736ef39166bd09a8333b86f885b9ec15ebbb59c"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 930139,
+      "sha256": "01faf89c335e7b2f5fb40e53680801406a42276fcdd823a0b3f95a1fefe9ac3e"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 807328,
+      "sha256": "536271b719479c0f4195708623dbf5300ec6a4607ce78d5c18dc558f15aef1a2"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 432424,
+      "sha256": "4179bf990015a0dd64caeb50dec8a24c00827dcf2f6dd4c3ebe95dcaf1b69362"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 616467,
+      "sha256": "6d25e44f07f3826dc82426539dbd265ef79194256cec7fd91574dd05c95b5f75"
+    }
+  }
+}

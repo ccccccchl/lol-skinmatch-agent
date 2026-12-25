@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "887000",
+  "name": "格温",
+  "title": "灵罗娃娃",
+  "sourceSHA256": "f33ef7f8d40b26eb83ac605531f40e84b7999695108d5f7860a008d184228b06",
+  "visible": [
+    "Body",
+    "Scissors",
+    "Scissors_A_Smear"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 497635,
+      "sha256": "e0171654385c83ed2e609d43d6212d136dc83e0d5828095787795eabba0ce953"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 429803,
+      "sha256": "61c2e86c59435b9fa6b9dd05040ab44bf341776ecaa5fa85ec19d52e72dd705a"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 508150,
+      "sha256": "d15df3da8425c1056895bb1dad4a71e54d7282d079c988da08fd786336bf983a"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 493840,
+      "sha256": "c5995b4b8bf037a889c6a6bd63440839d00af782df50d514b9df6292a3464c4f"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 402869,
+      "sha256": "9a1456deb9cf87190f98cba5938b1f18a3aaf869e9a09fcb627e8864ef27d569"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 322219,
+      "sha256": "2392113d7c79f016483520de796dc7b0c1ac06b0731ab9d56c2f3e2e9e2a37c9"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 328446,
+      "sha256": "c1390647201efdaae8637e52ec7bdaedfa00cc5cc5491c80f57a2774457ee40a"
+    }
+  }
+}

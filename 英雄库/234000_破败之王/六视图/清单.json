@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "234000",
+  "name": "佛耶戈",
+  "title": "破败之王",
+  "sourceSHA256": "c1a60df3ce37244838a3ce2ec4c3a411fb40b29566a67acb9f624b1286bec484",
+  "visible": [
+    "Body",
+    "Crown",
+    "Default",
+    "Sword"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 760941,
+      "sha256": "6f4382bb63c8d99fcaf32365fefca72d45096a3e144435be1acd21ae14132d4d"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 666667,
+      "sha256": "51f98fb03e7c31628e63525c19bc554d40e2199cf73cac21cd04c51a96a0ae20"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 416685,
+      "sha256": "03380e967a84e15468fbb73facc35f93d93d5a08f443ccd5623006f4b8d9d0b3"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 420009,
+      "sha256": "c211e6042e6fac5d245b2d9981818d07068303bf6d03708029961ad8c56e73e9"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 278534,
+      "sha256": "ae92f46034019da4c33208c0a4f9a648107e8011c89c13eff237a799dffd733f"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 213368,
+      "sha256": "60be7c9c1acad281557704c620e8bf8543996509ec008af6805c8f9963aadab2"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 325284,
+      "sha256": "02f1e604b010a063e5639bb40a2605b0bc33e13e515e42f29b65d41d8e0378d0"
+    }
+  }
+}

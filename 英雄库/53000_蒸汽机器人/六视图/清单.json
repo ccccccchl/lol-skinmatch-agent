@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "53000",
+  "name": "布里茨",
+  "title": "蒸汽机器人",
+  "sourceSHA256": "0cb63b23db6f53f4f86fae1d23b5a9d58ebad46af1a60bce9634628b5c2fabe5",
+  "visible": [
+    "riotRig:MAT_blitzcrank"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1439213,
+      "sha256": "dca1cfc541c2794b2b0fd7cebfb5291fdb6b32fe3ed3011c18cfefed425bf813"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1321414,
+      "sha256": "38b2606ec4f3d0cfeb2c150a639278ed665344df72f25aab071c1442f6bc79b5"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1043477,
+      "sha256": "7143231e4273fbf2bf7c2926dfcd77e8bbd79b01d8a0fd96e8a1f12a3301df6e"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1025039,
+      "sha256": "2557b670f0e3f66335f0eda9cc127411e1127832650c58884e7df0a3b05eb779"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1460571,
+      "sha256": "9d94c819c649304012e3111ce6c5240315ca83e80e4bb22151fe54a75ab81966"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 960001,
+      "sha256": "82c2aa24220ecf40abd0aa724da9b2b5353e65f1eb14306e0feed6d602e1b933"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 875952,
+      "sha256": "66615ef99c282db380431465839321b8aa379b85f2c2ce63c34674531468b6be"
+    }
+  }
+}

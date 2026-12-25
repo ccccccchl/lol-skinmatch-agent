@@ -1,0 +1,215 @@
+{
+  "1449292a386e2bbe1615b41d4fff1503f3a872848ab671ac4a171abf3c06a0e6": {
+    "manual": true,
+    "skinId": "106000",
+    "index": 33,
+    "action": "Recall",
+    "file": "动作/033_Recall.mp4",
+    "sha256": "1449292a386e2bbe1615b41d4fff1503f3a872848ab671ac4a171abf3c06a0e6",
+    "edgeFrames": 11,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/106000-033",
+    "note": "光柱先触顶，约 8.33 秒升空，9.20 秒从上方返回，9.40 秒已着地。同一原片包含起落。",
+    "reasons": [
+      "回城升空与落地"
+    ],
+    "time": "2026-12-24T10:42:50",
+    "landing": {
+      "index": 35,
+      "name": "Recall Winddown",
+      "sha256": "21a3caf451ac0d2c5899b95cc1001482f0420e85820176097ef52c86c9db621f",
+      "file": "动作/035_Recall Winddown.mp4",
+      "evidence": ".agents/运行/复核-20261224-0954/回城判定/106000-035"
+    }
+  },
+  "8f714dba7342c3a0476028b19c50e8536d69e24aaf91b9ba3f1dff9a28f4b9e2": {
+    "manual": true,
+    "skinId": "106000",
+    "index": 34,
+    "action": "Recall Start",
+    "file": "动作/034_Recall Start.mp4",
+    "sha256": "8f714dba7342c3a0476028b19c50e8536d69e24aaf91b9ba3f1dff9a28f4b9e2",
+    "edgeFrames": 10,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/106000-034",
+    "note": "起势片段在 8.33 秒随光柱升空。035 从 0.58 秒起落回地面，033 也能看到完整起落。",
+    "reasons": [
+      "分段回城升空与落地"
+    ],
+    "time": "2026-12-24T10:42:50",
+    "landing": {
+      "index": 35,
+      "name": "Recall Winddown",
+      "sha256": "21a3caf451ac0d2c5899b95cc1001482f0420e85820176097ef52c86c9db621f",
+      "file": "动作/035_Recall Winddown.mp4",
+      "evidence": ".agents/运行/复核-20261224-0954/回城判定/106000-035"
+    }
+  },
+  "e1d459c41644392afafc687d1bdd09adcc7113f694f85728200354079e19e921": {
+    "manual": true,
+    "skinId": "25000",
+    "index": 34,
+    "action": "Recall",
+    "file": "动作/034_Recall.mp4",
+    "sha256": "e1d459c41644392afafc687d1bdd09adcc7113f694f85728200354079e19e921",
+    "edgeFrames": 112,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/25000-034",
+    "note": "下沿为回城光柱。8.22 秒展翼升空，留下羽毛。035 从上方下降，约 0.70 秒落地。",
+    "reasons": [
+      "分段回城升空与落地"
+    ],
+    "time": "2026-12-24T10:42:50",
+    "landing": {
+      "index": 35,
+      "name": "Recall Winddown",
+      "sha256": "27c1b10b0fb9502fb983e50310e7fa6fe55626989d47d3192b16ad424b8fd298",
+      "file": "动作/035_Recall Winddown.mp4",
+      "evidence": ".agents/运行/复核-20261224-0954/回城判定/25000-035"
+    }
+  },
+  "9ea1e40a812742ab4de437527cd13b15c3e3a111d650d9206dbb2e20a0386eaf": {
+    "manual": true,
+    "skinId": "888000",
+    "index": 36,
+    "action": "Recall",
+    "file": "动作/036_Recall.mp4",
+    "sha256": "9ea1e40a812742ab4de437527cd13b15c3e3a111d650d9206dbb2e20a0386eaf",
+    "edgeFrames": 1,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/888000-036",
+    "note": "约 8.28 秒随装置上升离场。037 从上方降下，约 0.57 秒到达地面。",
+    "reasons": [
+      "分段回城升空与落地"
+    ],
+    "time": "2026-12-24T10:42:50",
+    "landing": {
+      "index": 37,
+      "name": "Recall Winddown",
+      "sha256": "29fb83670d4b7abb92f2fc9e40c97211cc20bd845ebc83a0023ce53b95bf2058",
+      "file": "动作/037_Recall Winddown.mp4",
+      "evidence": ".agents/运行/复核-20261224-0954/回城判定/888000-037"
+    }
+  },
+  "5a3fa561d03b717f0bae3b25892d232937d2c15f3aa87633db0df722c34c65fe": {
+    "manual": true,
+    "skinId": "902000",
+    "index": 32,
+    "action": "Recall",
+    "file": "动作/032_Recall.mp4",
+    "sha256": "5a3fa561d03b717f0bae3b25892d232937d2c15f3aa87633db0df722c34c65fe",
+    "edgeFrames": 2,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/902000-032",
+    "note": "7.85 秒随背篓升至上沿。033 从高处下降后弹起，约 1.82 秒站稳。",
+    "reasons": [
+      "分段回城升空与落地"
+    ],
+    "time": "2026-12-24T10:42:50",
+    "landing": {
+      "index": 33,
+      "name": "Recall Winddown",
+      "sha256": "e0b6443a0d59792179d915b9d4de08bf9f1495f16135f17987461739383cb02e",
+      "file": "动作/033_Recall Winddown.mp4",
+      "evidence": ".agents/运行/复核-20261224-0954/回城判定/902000-033"
+    }
+  },
+  "628adc1e711dabd5063525c9e6815acf2b71059133bfffeb4139df24aed1e40f": {
+    "manual": true,
+    "skinId": "154000",
+    "index": 43,
+    "action": "Recall Leadout",
+    "file": "动作/043_Recall Leadout.mp4",
+    "sha256": "628adc1e711dabd5063525c9e6815acf2b71059133bfffeb4139df24aed1e40f",
+    "edgeFrames": 4,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/154000-043",
+    "note": "扎克蓄力后身体拉长，0.75 秒起向上出画。045 从 0.13 秒起回落，落地摊开。",
+    "reasons": [
+      "分段回城升空与落地"
+    ],
+    "time": "2026-12-24T10:42:50",
+    "landing": {
+      "index": 45,
+      "name": "Recall Winddown Base",
+      "sha256": "49658e941c069cab15a4e46fe93ea80f3ecd6b43e93897b46ada5b4dec077aca",
+      "file": "动作/045_Recall Winddown Base.mp4",
+      "evidence": ".agents/运行/复核-20261224-0954/回城判定/154000-045"
+    }
+  },
+  "58e53088f301a52189b87a1c88b704d25d17ab2e9cabe624ded03f4cc547a78f": {
+    "manual": true,
+    "skinId": "161000",
+    "index": 25,
+    "action": "Recall Leadout",
+    "file": "动作/025_Recall Leadout.mp4",
+    "sha256": "58e53088f301a52189b87a1c88b704d25d17ab2e9cabe624ded03f4cc547a78f",
+    "edgeFrames": 1,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/161000-025",
+    "note": "0.40 秒起触手伸直，整体向上离场。026 倒置下落，约 0.30 秒贴地翻滚，再恢复悬浮。",
+    "reasons": [
+      "分段回城升空与落地"
+    ],
+    "time": "2026-12-24T10:42:50",
+    "landing": {
+      "index": 26,
+      "name": "Recall Winddown",
+      "sha256": "3f80d2f31714d6c127e4604c9710568c67898ebb8ee5e14b9aa1fa6fcc11eb8b",
+      "file": "动作/026_Recall Winddown.mp4",
+      "evidence": ".agents/运行/复核-20261224-0954/回城判定/161000-026"
+    }
+  },
+  "a86bc02d64e177cb179d0b84895d9565c12e3e02ecac5d0b57469fef0dbfc1e0": {
+    "manual": true,
+    "skinId": "166000",
+    "index": 24,
+    "action": "Recall",
+    "file": "动作/024_Recall.mp4",
+    "sha256": "a86bc02d64e177cb179d0b84895d9565c12e3e02ecac5d0b57469fef0dbfc1e0",
+    "edgeFrames": 2,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/166000-024",
+    "note": "约 7.17 秒绳索伸出画面，7.98 秒人物被拉起。025 从上方落下，约 0.92 秒翻滚着地。",
+    "reasons": [
+      "分段回城升空与落地"
+    ],
+    "time": "2026-12-24T10:42:50",
+    "landing": {
+      "index": 25,
+      "name": "Recall Winddown",
+      "sha256": "8b3076e62853198cac48bb8c52a1369051ef45a5a8a61a833dac73c295a076ff",
+      "file": "动作/025_Recall Winddown.mp4",
+      "evidence": ".agents/运行/复核-20261224-0954/回城判定/166000-025"
+    }
+  },
+  "58779253358eedcdc9402aff97cb9cc5ce87141322d37daae4ab6930d152899d": {
+    "manual": true,
+    "skinId": "9000",
+    "index": 44,
+    "action": "Recall",
+    "file": "动作/044_Recall.mp4",
+    "sha256": "58779253358eedcdc9402aff97cb9cc5ce87141322d37daae4ab6930d152899d",
+    "edgeFrames": 75,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/9000-044",
+    "note": "暗红特效先触顶，人物在 8.20 秒升空，约 8.35 秒离场。045 从空中下落，约 0.92 秒着地。",
+    "reasons": [
+      "分段回城升空与落地"
+    ],
+    "time": "2026-12-24T10:42:50",
+    "landing": {
+      "index": 45,
+      "name": "Recall Winddown",
+      "sha256": "a13d5969f6486c9c42f819b98fe4a2710eb3aef24840333d78847441c68048d7",
+      "file": "动作/045_Recall Winddown.mp4",
+      "evidence": ".agents/运行/复核-20261224-0954/回城判定/9000-045"
+    }
+  },
+  "7898f618557ec5a4c6f15d122791de52a18055e8c99879e4ac6158984afa9b45": {
+    "manual": true,
+    "skinId": "21000",
+    "index": 26,
+    "action": "Spell3",
+    "file": "动作/026_Spell3.mp4",
+    "sha256": "7898f618557ec5a4c6f15d122791de52a18055e8c99879e4ac6158984afa9b45",
+    "edgeFrames": 3,
+    "evidence": ".agents/运行/复核-20261224-0954/回城判定/21000-026",
+    "note": "按用户确认复核。0.43 至 0.90 秒有三次弹道越过上沿，双枪和人物均留在画内。",
+    "reasons": [
+      "向上发射"
+    ],
+    "time": "2026-12-24T10:42:50"
+  }
+}

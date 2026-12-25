@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "skinId": "526000",
+  "name": "芮尔",
+  "title": "镕铁少女",
+  "sourceSHA256": "5d5b3913c47eeeb23705d2097199c3726ff1745b2ce9294cc092deed2952aec8",
+  "visible": [
+    "Armor_Chest",
+    "Armor_Foot",
+    "Armor_Gauntlet",
+    "Armor_Leg",
+    "Armor_Leg_Lower",
+    "Armor_Leg_Mid",
+    "Armor_Shoulder",
+    "Body",
+    "Lance",
+    "LanceMetal"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "armor",
+  "siteLabel": "Dismounted",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 761708,
+      "sha256": "f75a8dca6a976b6e87de27a27b86959a95f7dec4bcfed80cf3909d1a40b9b541"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 704334,
+      "sha256": "b8a5d08fa2dbf8496ceb1b1d6f360203a4be0e43a100528f2d4f9f43c2787dc0"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 563613,
+      "sha256": "20eaaf26764bae1fa43ece7d2fad900dd0e29eaccc327de8fc20a0e52490554d"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 556034,
+      "sha256": "6cea47fe97a93dafdfe849ee096ce34b4be3f5d933891b069d17cdaeaaa2539d"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 513590,
+      "sha256": "709186ff0e4744b4994a8908f0a1e0cd6a55509dbdd70eef7017b1b4d1373ee3"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 424568,
+      "sha256": "b8c4d1e5f575621a65e2429ac9ef1e3ff9ae3bd36e289c6341df0e605c0b20e5"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 413998,
+      "sha256": "949dcc379134d684d191cb98c1b9bbe8d36a7bdcdc920028419ac1cc7faf5c12"
+    }
+  }
+}

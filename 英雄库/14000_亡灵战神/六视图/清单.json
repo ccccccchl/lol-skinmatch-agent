@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "14000",
+  "name": "赛恩",
+  "title": "亡灵战神",
+  "sourceSHA256": "2323cadb0e5a0c30ccb91793b9aaa289f912e4da417b866717996ac223e45d8c",
+  "visible": [
+    "Sion",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1175349,
+      "sha256": "60e700415fb5050e33271ccd5ffded63e41536cfb1b139e6d27151be3d60ed93"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1116011,
+      "sha256": "b0054b6d67ee8a3c7b083a5704fa53d0ca7f3bf667763cd3602e69eaae8d0494"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 815870,
+      "sha256": "2b99cc7c26e62ce9bb670e138cee9f88e9cbb203c11472782b4e34acab7fd734"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 822330,
+      "sha256": "a2be9084e19538ee821d4cb91cfc7bf2c8205cbc988c4a792d08025e9b48a0d5"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 717165,
+      "sha256": "1af1377317108a48e8506a7d173ea7138b5eedbbf893e494ff7d666a10d7a78a"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 595775,
+      "sha256": "50d22c6787a8e3be642f25120ef9ca6eb26b1f08b95551785d9e19171f1eefa5"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 637921,
+      "sha256": "bdf53a4b597be44b2675fba0b5bbe398273bd0c6c5a7c1750e7381c2a48cbdd9"
+    }
+  }
+}

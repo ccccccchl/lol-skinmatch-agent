@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "skinId": "888000",
+  "name": "烈娜塔 · 戈拉斯克",
+  "title": "炼金男爵",
+  "sourceSHA256": "76c939f6bae4017edc6e8e1c4abd71591cda1ea89ebf76b94e677ddf020f264e",
+  "visible": [
+    "Arm",
+    "Body",
+    "Canister_Glass",
+    "Canisters",
+    "Gun",
+    "Jacket",
+    "Pocket",
+    "Weapon",
+    "Weapon_Glass",
+    "Wing_Folded"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 846977,
+      "sha256": "7edbdd6390869a888ed647eaf436fdec7284ad6a462d741f2a55e3ff3a3891e7"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 733974,
+      "sha256": "870b92baaf8cff0e893c5859645b0484dc2a2aac338329ad97fb9d3fb14337e0"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 687697,
+      "sha256": "2da983f11a9ab4f19e62ef66879c1995ec73368e4207e38c4f2072aab7bc4a70"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 660657,
+      "sha256": "3eca3a18bdee5862745e7a40351723528bd4906d1eb52f2a83ed9eca29d0dc83"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 610937,
+      "sha256": "807a1d4932954f00862d28718c04083b60879ef0154311b550bb5332fb5581c7"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 430080,
+      "sha256": "c9cf6751017c4cd0ccd8e45fede855e62fc416b98011d344657a3fb669ceb73c"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 460477,
+      "sha256": "0654f2692d29b52feefe548c4e500960d12ef61922844ad4e7d982bd334cb61c"
+    }
+  }
+}

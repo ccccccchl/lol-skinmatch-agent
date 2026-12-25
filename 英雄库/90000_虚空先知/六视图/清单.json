@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "90000",
+  "name": "玛尔扎哈",
+  "title": "虚空先知",
+  "sourceSHA256": "2711d5d556b505b9ece7045d120c0e09abe1bec84d7acc4f0fab9068e15391ec",
+  "visible": [
+    "lambert2SG2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 923098,
+      "sha256": "39ee8b84ea4104dd277b47ca65646a157907b211890c2779585f1c3219828cb7"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 853707,
+      "sha256": "c9c33cd647d9ba9ea0d1ff4d6516cf8812191194bc73436b84e8551a77e8ae67"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 577300,
+      "sha256": "25c87c44531a1435f5b6feefa6c48aef2ee45999d4bb710ba36c836fd7605134"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 573771,
+      "sha256": "8f87a51c66f232f4da92ee3a7d5c4e9698d51be76fd2b342c2e5f2b753dc889e"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 677208,
+      "sha256": "31ad8791c6cb2e7361081dea509fd88f47450c0b5763151c119c10cbba8611c0"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 424628,
+      "sha256": "dc04dc601f0d18fe78aa61f38d1ed5a012c0f96ee0d4122a835795b549b148c8"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 520870,
+      "sha256": "c43d605b4a8dcd3ae523264a8f8eef0b0819ba1857d5d15912da1d9fafe9db8f"
+    }
+  }
+}

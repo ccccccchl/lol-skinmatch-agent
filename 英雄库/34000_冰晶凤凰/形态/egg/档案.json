@@ -1,0 +1,137 @@
+{
+  "skinId": "34000",
+  "title": "冰晶凤凰",
+  "slug": "anivia",
+  "url": "https://3d.buguoguo.cn/model-viewer?id=34000&alias=aniviaegg",
+  "formKey": "egg",
+  "formName": "凤凰蛋",
+  "siteLabel": "Eggnivia",
+  "alias": "aniviaegg",
+  "name": "艾尼维亚",
+  "initial": [
+    "Idle1"
+  ],
+  "clips": [
+    {
+      "name": "初始姿势",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "冰晶凤凰.mp4",
+      "seconds": 0.0,
+      "selected": "初始姿势",
+      "source": "卡达录制 MP4，截取一秒",
+      "cameraWheel": 145,
+      "raw": {
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": 55.71,
+        "duration": 1.4,
+        "codec": "h264"
+      },
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.0,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 15,
+      "visibleFrames": 15,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 145,
+      "file": "动作/001_初始姿势.mp4",
+      "sha256": "93d607a839bf747114ab291517fbc30addd21d102287b863e6924458301eb6c6",
+      "bytes": 151635,
+      "time": "2026-12-24T14:59:36"
+    },
+    {
+      "name": "Death",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "冰晶凤凰.mp4",
+      "seconds": 1.07,
+      "selected": "Death",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.08,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 16,
+      "visibleFrames": 15,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 450,
+      "file": "动作/002_Death.mp4",
+      "sha256": "86ff8a8a0960eb00766b2ddd2373a1bea3413ccd81d2bedf5f4e3b9445b519d7",
+      "bytes": 580301,
+      "time": "2026-12-24T14:59:43"
+    },
+    {
+      "name": "Idle1",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "冰晶凤凰.mp4",
+      "seconds": 0.03,
+      "selected": "Idle1",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.05,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 1,
+      "visibleFrames": 1,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 270,
+      "file": "动作/003_Idle1.mp4",
+      "sha256": "b45fc353d9bf0156442837c529b058930ca9ebc09c66f5a6d98e9627d2e877bd",
+      "bytes": 11740,
+      "time": "2026-12-24T14:59:38"
+    }
+  ],
+  "model": {
+    "meshes": 1,
+    "materials": 1,
+    "images": 1,
+    "textures": 1,
+    "skins": 1,
+    "animations": 2,
+    "animationNames": [
+      "Death",
+      "Idle1"
+    ],
+    "materialNames": [
+      "RebirthEgg_"
+    ],
+    "siteParts": [
+      {
+        "name": "RebirthEgg_",
+        "visible": true
+      }
+    ],
+    "partsVerified": true,
+    "original": "冰晶凤凰.glb",
+    "source": "卡达完整文件 全部动画",
+    "removeHiddenMeshes": false,
+    "note": "GLB 不保证包含网页运行时的粒子特效，需结合视频核对",
+    "file": "完整模型.glb",
+    "sha256": "743ac8d56e9e11b75eb1fa07b94a966b6f2974fd589a24157f96c59053ecc390",
+    "bytes": 132592,
+    "time": "2026-12-24T14:19:05"
+  },
+  "unmatched": []
+}

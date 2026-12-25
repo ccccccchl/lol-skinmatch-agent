@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "skinId": "526000",
+  "name": "芮尔",
+  "title": "镕铁少女",
+  "sourceSHA256": "5d5b3913c47eeeb23705d2097199c3726ff1745b2ce9294cc092deed2952aec8",
+  "visible": [
+    "Body",
+    "Horse_Backlegs",
+    "Horse_FrontLegs",
+    "Horse_Head",
+    "Horse_Midsection",
+    "Horse_Rear",
+    "Horse_Saddle",
+    "Horse_Tail",
+    "Lance",
+    "LanceMetal"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 383695,
+      "sha256": "eb522ceb81b5d65dde12e2336977e7e70b000f02bd6160f73288d549fafea1a3"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 350643,
+      "sha256": "30f96dd694e6f81b11da704789c023ba33b7c0601a19c1bc9cad8bac65075cef"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 786016,
+      "sha256": "6c38cf718203d629bdf7b7a33491c2e725177e2b4ea3732a7b86b2bf78976fb3"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 778524,
+      "sha256": "d4b27c10d563a70ebe59fcc219400df132316913131de22bd5ec27c07f899c22"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 506426,
+      "sha256": "6305177bb889b152a4cb41edecfc74a519532946596e3a583ca240b343cf1b9a"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 416229,
+      "sha256": "219e5a3fa168220ed646255fb46a7320149592d1c4da6970bb7e88b2dfc24dc2"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 388262,
+      "sha256": "b0d08ee019672e0036de37949e958f4ff38f0efb9cdfb3c85f96376b77509e9c"
+    }
+  }
+}

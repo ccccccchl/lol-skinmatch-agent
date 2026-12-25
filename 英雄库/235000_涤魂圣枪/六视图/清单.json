@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "235000",
+  "name": "赛娜",
+  "title": "涤魂圣枪",
+  "sourceSHA256": "db317c31220f7a50d73dc624076b0e158a85ca8e4ca0fe6bf3eb16ac45d4c88f",
+  "visible": [
+    "Body",
+    "Gun_Barrel_Black",
+    "Gun_Barrel_White",
+    "Gun_Handle"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 567281,
+      "sha256": "86a97e5424b05e85fd359b55361774b407a9f654d1987f228f1b4979c073c1b6"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 564385,
+      "sha256": "2f426b703349dabbe4b425b3c753f1a9c52c314bb97c85d3f42b378beeef277b"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 827850,
+      "sha256": "ab8d8f39a50a0534ffe6c0e84fc358fce00bdc342b5075a6d5aa0aea472ac688"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 840840,
+      "sha256": "11802775698f7af1ae53912adecb7ef8f4a54c285b970eadf524205712a8357f"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 360463,
+      "sha256": "f6a3c1c9c905e2f9231980ddd0dcbd6e830b739aa70337f44c753129f616f6a6"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 327624,
+      "sha256": "e6dde0bbd26d6b1a21b3d6535d89da7c5f5fb9f46931582dc41290b21729c9ed"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 425349,
+      "sha256": "32b39d0f054d77f78bf87d49a001d302276a6e134452a7d0d0fa0b70dd7ea5a0"
+    }
+  }
+}

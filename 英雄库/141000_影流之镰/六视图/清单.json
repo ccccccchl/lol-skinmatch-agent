@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "141000",
+  "name": "凯隐",
+  "title": "影流之镰",
+  "sourceSHA256": "a4897ecf289b9236142f5357b91937694d1909a3a8afd8844bfa130ccbed1782",
+  "visible": [
+    "Kayn_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1217905,
+      "sha256": "c2e911f45c9fc0b7078805802089c45f3760e1ce782f2dad55c604e7754b62e7"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1165580,
+      "sha256": "8730b3f1c4ef7887993d4c7f78415652cb3c935bd47c27444fa91541f3160c08"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 533232,
+      "sha256": "a79d090bdd457ebf0df1753519d542226d17a765400ac3eaca6ac41a57c407b5"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 537710,
+      "sha256": "bf7001219035ed2e1eb86df858f3cdbbe5b4a66d57800e637e18754f8cdedbb1"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 531613,
+      "sha256": "7b8c8e26ac83cdd8f3a799c1fc627e88a2d36464fdb11dcda667b22b5e90b752"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 346109,
+      "sha256": "e9890d4a451d4a6b9bd4d2010c432a307d3d1522644af9e6d32b2f1a60435b82"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 506045,
+      "sha256": "644b5c7ed0292d85897e8817a9c118f995094750b020e57e870faa436a1e9d91"
+    }
+  }
+}

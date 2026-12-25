@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "360000",
+  "name": "莎弥拉",
+  "title": "沙漠玫瑰",
+  "sourceSHA256": "7b58bd13ec38a3dbac43bd374ef5efcdc3a29c4f7bb7257e5c011a0b4e56f951",
+  "visible": [
+    "Body",
+    "Pistol",
+    "Revolver",
+    "Sword"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 620220,
+      "sha256": "402a10bf114f640c28e101547734cc0dfd1dc408a7fd2264c06fd6a6f6c411b7"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 560305,
+      "sha256": "db33c899941cfd531271d3ea812d3632351618392e4f798c696d8d17fd897709"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 507864,
+      "sha256": "330ac73984a21a0344874d55512b73ab17a301aa179643475aa69e0c4fdbc9c2"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 489575,
+      "sha256": "4956ab5cdb60496dc5dec82a5e94c9b9707e01d4e2a867fb049d4f55d36cdead"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 330530,
+      "sha256": "bf97bb54c83fad21c72083494029bd6e5ec03447ea8a3840dd24532c4deacc48"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 276152,
+      "sha256": "8d304aa6c61c190d486907ca2f86199515c8ad7ddeb221a1688a8e4002e1ce7b"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 343936,
+      "sha256": "08d47ee657f6f2242556857eed7c8aa8711502e898785871f13a0160ead6dcbd"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "200000",
+  "name": "卑尔维斯",
+  "title": "虚空女皇",
+  "sourceSHA256": "7e044966ca9bc6424d3ba64f5812d9d52e68d318c0438461597405cbf7838e4d",
+  "visible": [
+    "Body",
+    "Head"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 751126,
+      "sha256": "c16325c539ff3a8bc45b7f9c2f773604bcb84e20bd78f377ee07dbd6d997fc4d"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 687820,
+      "sha256": "d62c33d18d74ae27159bdf3e9988b417f28ca7314245291ab645153b6d01b28c"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 265891,
+      "sha256": "10d271c00a5985887f431856e1bf9e00caf380d0ad3903b671fd54d725d89f0e"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 263902,
+      "sha256": "04a2f7beb0e4ca8da1c6530eeab3b626351fa4e977c706a6015a760db7deafa0"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 262858,
+      "sha256": "37602b461ab13884f93da0e9dda2283af1446f79300fe02a296338fde2659b4b"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 229361,
+      "sha256": "ca0038a9cb748aa9c4b9b9a488f625b8f29338ea771d93d90147e91ee2b50dec"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 279215,
+      "sha256": "702cdf3cddb6915b3dab302cc071cccd4f887065c1470bcfa596960cfff92a60"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "skinId": "126000",
+  "name": "杰斯",
+  "title": "未来守护者",
+  "sourceSHA256": "c417e68022cdbf1daa2820b9f37d529a99942bef40baab2a46e89f5f6b321bb3",
+  "visible": [
+    "MAT_Jayce"
+  ],
+  "pose": {
+    "animation": "raw_Jayce_ranged_idle1",
+    "seconds": 1.5,
+    "label": "raw_Jayce_ranged_idle1  ·  1.5 s",
+    "note": "远程待机，武器骨骼展开为炮"
+  },
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "cannon",
+  "siteLabel": "raw_Jayce_ranged_idle1",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 681254,
+      "sha256": "13c734a53a3f907ba22ca105eb1a343b0eef9f6cda02ed77066009e6499a9dfc"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 556765,
+      "sha256": "21e9f9bea5f85483b04c045a6a7aef3adf1ffe8519c5312e375d4dae17517b10"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 778565,
+      "sha256": "5ca067d72362098c00fb5c675b8a768199554f4c6cad9d64b87a5b07965112d2"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 844338,
+      "sha256": "b4f9a3addc1bcab82511619bc13245693bfb3c81809242e21b989bbafb02cb06"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 827000,
+      "sha256": "5ec80923296577a34c02b5700be8a78f286e914ce96cb4cac04b16fb799bd0b2"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 701076,
+      "sha256": "3ee9d3e779a298f3a52b7c3e0b192e86d2fa08d072cd002d6d0edcc4460907f6"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 552623,
+      "sha256": "984c1c177374d8ef213fc3bf6bf760c694a9db5d6f357adce68a1ff1f193829d"
+    }
+  }
+}

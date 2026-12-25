@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "55000",
+  "name": "卡特琳娜",
+  "title": "不祥之刃",
+  "sourceSHA256": "3c8fd45eb175cfd3525369f68980f6bf492141ad6941fa603947bbfac42251ce",
+  "visible": [
+    "Katarina_Base_MAT",
+    "mesh_katarina_base_2012_MD_v01_katarina_base_material1"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 786284,
+      "sha256": "a3d8293c7ee493600405aa46c7d632957eda0e932836efd983cb6bdae0b74254"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 683787,
+      "sha256": "ad2cf881cf51f1e752b170685164c3cc9a7998a8a8b8442a83ed2eea3bbbf4e0"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 644097,
+      "sha256": "5ed1280cfa067ea2154055e24e7953f12251dfe0eb690572e622483ac0cb5b67"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 615185,
+      "sha256": "70d1fbad96050c57cc8f75cb6c64df3ab35bee4b6e916d8b78aab3a6a2856975"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 472471,
+      "sha256": "05fc199a50e92f2a995791ed40e7d5f0d241380ffcffa660bf9a95f3d012377f"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 332690,
+      "sha256": "6189eeebbf75938b9b1c96abf0375731d81969299da7ec3d023baa42c8c32989"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 449325,
+      "sha256": "8085e94b2e9d7ca59335ca4a3d1c258f83f0d9f838a228d8454d8d2a7859d72c"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "75000",
+  "name": "内瑟斯",
+  "title": "沙漠死神",
+  "sourceSHA256": "edef3506458e3a2fcd83ae30ac1618040e7b098dfb8b7653f264ae154f707149",
+  "visible": [
+    "Nasus_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1309154,
+      "sha256": "1d5bccff6a9f110856e5476e338a08a3405fc5e74275d76d93c7aba3ac27b2b2"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1251694,
+      "sha256": "c347322d2c22a480f9f031c6fa410eb6a422a498ce26f63ff559bf935c9c930e"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 695886,
+      "sha256": "2eae79c07c9a4ad06ebad2f25f63c3af7aa65a2a13441e031dec182b570397bd"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 667257,
+      "sha256": "9e51497abd7a3f20ecdb2cc64dc12d66805e350181b635594e38be1d239f6980"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 584972,
+      "sha256": "ec6267be56f7c56a595efef9c12c2b9766bdfd1c3505da385b05aba7abe75101"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 397744,
+      "sha256": "4dd4e9c27b12fce47570218aa0f7f03e0f31b84b54af8099e38de35ba832554a"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 524959,
+      "sha256": "7158a49bd082ed0249047e71226e7b4d8ad907e05d9647aff523ba679c46b807"
+    }
+  }
+}

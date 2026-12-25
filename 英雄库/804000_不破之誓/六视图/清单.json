@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "skinId": "804000",
+  "name": "芸阿娜",
+  "title": "不破之誓",
+  "sourceSHA256": "c3f65dacf6574d49b1fb8214d30b9c9946c89a098879c4bc7b5338ef584a4fc0",
+  "visible": [
+    "Bead_1",
+    "Bead_2",
+    "Bead_3",
+    "Bead_4",
+    "Bead_5",
+    "Body",
+    "Pants"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1059565,
+      "sha256": "1b4c836ccb24f5e1af4d91763d83aa36e4284b2709f0380936eae86c714c4546"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1047958,
+      "sha256": "e5d7fab73e3b8d07255ee16fccd86869d8bd32e27e93deb4350d81e6947728cc"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 869785,
+      "sha256": "50004fdbe36c4dcf993c52cd6c97eb2ca5d45898d11fadbd609e0a0d6c0c9bcf"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 850504,
+      "sha256": "15c8a60576a9080c738676c82c4a5a1eee59ec754f68f4e88635a71eed67a5f4"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 745779,
+      "sha256": "8f7f96b980836892e72bfc393d0fbdec3fba45842f1d3290e3b393cd98479e41"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 635883,
+      "sha256": "15bdd78d4e28a6abead8df73ca6079d2fe2805cc5c8495c9170209a20837924d"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 522545,
+      "sha256": "109ca3adcb44eb17d648109d26b49c9561d1966ff67b4a72a88dc30c23760dd8"
+    }
+  }
+}

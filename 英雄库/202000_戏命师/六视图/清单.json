@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "202000",
+  "name": "烬",
+  "title": "戏命师",
+  "sourceSHA256": "7b77f8075a575c309c56e8cf2d08917d7024481b214698e40452e8835c1ad77d",
+  "visible": [
+    "base_mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 743391,
+      "sha256": "6076a68af5f4670423c0342b10ff77ec49bf334e451bf66f29da7b63c8a488f7"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 632632,
+      "sha256": "eac491f485dd6fa1a2b7910e780f1e2c1a2b79842db68411dfa841fff82fe6e8"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 636665,
+      "sha256": "9b1d80361ddac1ff3107e537d2b28fc7884f5f1a86dba429e327acd17bd882b5"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 625306,
+      "sha256": "f331ddff994449034194d0f427f27476d65a92013a04482e5eeaee1b053624cf"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 405465,
+      "sha256": "3f38adc5a093b2f2e7eec2dc0a2e53cf3379ebe9ff96f499f32c5b5517d55130"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 355720,
+      "sha256": "1a540fd8f8260e099a98e737c783c2e135edeb267a535ed4aab52b9f418bfc83"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 418035,
+      "sha256": "0d2b24aca4ac34ac715dadb7c83961e9bee6adb02fb015b11f15c5bb91c4fea0"
+    }
+  }
+}

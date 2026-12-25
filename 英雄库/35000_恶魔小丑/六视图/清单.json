@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "35000",
+  "name": "萨科",
+  "title": "恶魔小丑",
+  "sourceSHA256": "c6b2fa5614acf3480dc868fe58b4ab86790f406d331fd418830eb6c65d04c234",
+  "visible": [
+    "riotRig:MAT_shaco"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1172052,
+      "sha256": "5e908ee34ab13f14e8daa528711033ed350c2542027e4a57e88587a25f8c131a"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 989890,
+      "sha256": "8ef12d5909589464e968e7d87f99c167e6b6eb29b69e74555538939f9ff79a27"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 884965,
+      "sha256": "74a5b46d57227cf9f63db2610ed4bceac564ade7b7f538a7bd8418ed39a968f1"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 894720,
+      "sha256": "fc2821e3a7f657a23eb3a5ceefc67a988b3027d2a1da64f88a726bfb8bfcddb7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 575137,
+      "sha256": "86efaa3635085ead0f962ada686c0ace0bb3d710a8ba6e7218b9ff9b898c0795"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 482492,
+      "sha256": "36488abed7ea6129466002cd7d3516cbfa34e8d7bd0e5a8d546fb6a10c144822"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 589537,
+      "sha256": "25213c098eb2a70a9fbf4068fdba536622d79b4cfbfb029cc30ceec9f09605f6"
+    }
+  }
+}

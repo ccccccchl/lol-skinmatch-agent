@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "34000",
+  "name": "艾尼维亚",
+  "title": "冰晶凤凰",
+  "sourceSHA256": "743ac8d56e9e11b75eb1fa07b94a966b6f2974fd589a24157f96c59053ecc390",
+  "visible": [
+    "RebirthEgg_"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "egg",
+  "siteLabel": "Eggnivia",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 743702,
+      "sha256": "7fcbbaec5edab9d38507057b3db89c4895ebe6e524b85f1248c4263f129d5c8a"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 781317,
+      "sha256": "a0fc1c0a403310a1e5a2432498a5f0b27d2f880ff4f9cee56604d45b7a1c7808"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 778799,
+      "sha256": "9a0c6a475dc92be7b9ba4f4142c47b47ecd7a51d06a5e3870b2bb4a5154f03d2"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 766397,
+      "sha256": "ae03d60a8a0f92637c3608ccb98aaa5826e703c395a4fbd5cfc9fef2394cff06"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1464638,
+      "sha256": "cdb205b1775e904bf55633cb00a53502c25298aec2989e64c2e181f5ecb222fb"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 1395638,
+      "sha256": "84aa319b7b660f41d874136628541a50ea26e2e3cccd3e6b8f5f5fbe10a19a1f"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 793494,
+      "sha256": "4925aada02d3a345b7ede0da01c7ee0ff745a2647de07d3b73f12f34cbc9af70"
+    }
+  }
+}

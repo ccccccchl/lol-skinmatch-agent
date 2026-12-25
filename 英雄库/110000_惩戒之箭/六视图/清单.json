@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "110000",
+  "name": "韦鲁斯",
+  "title": "惩戒之箭",
+  "sourceSHA256": "1fc5e6bfc8648e5522bc31446d21ae087523e70506675324092279e335dd34da",
+  "visible": [
+    "Base_Mat",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 895096,
+      "sha256": "6b3c8d80478a0f5c6c47ca2aa6aa00461359cd248ed17c91a3388316c89b5d62"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 779746,
+      "sha256": "9aadd5c9493021bb154fa861054200c4bfcc6b8c80ba237017fb765140e22fd1"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 716873,
+      "sha256": "5b84f03e9880f9f50fb283ed9c5777a354fba1f6d67c72710b42238d12a1e550"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 723772,
+      "sha256": "5f4b649e6d929d3f03a1db61be13096e6aec07ff813ae157eef3cb1c596d42d7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 398925,
+      "sha256": "44599449074e1f420fef6b12d33bb044901c58d152340bd1ce5cede119438fc7"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 353076,
+      "sha256": "6f1a8da1cdb9ca9c7b74e03ae003d8851197fba031ac4068134fb69155a73acd"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 432921,
+      "sha256": "19a73c64aba53464788ca7f6345025e6bbe8a5a30d85880e7032cca81704f691"
+    }
+  }
+}

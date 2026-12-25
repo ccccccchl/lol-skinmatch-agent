@@ -1,0 +1,24 @@
+[
+  {
+    "skinId": "30000",
+    "hero": "卡尔萨斯",
+    "name": "Death",
+    "modelSHA256": "b9604699ca41a59591cbdb31654010450c786a62092b2a4c1dd16f10e8400299",
+    "reason": "用户确认无可见死亡动画。网页切至 Death 时三个部件均隐藏。"
+  },
+  {
+    "skinId": "143000",
+    "hero": "婕拉",
+    "name": "Under Ground",
+    "modelSHA256": "25df534666cde31c26f27a598c8dbeafde5777b279c5597322530c523bc64232",
+    "reason": "用户确认无可见动画。UnderGround 是将模型移至地下的固定姿势。"
+  },
+  {
+    "skinId": "90000",
+    "hero": "玛尔扎哈",
+    "name": "Buffbones Additive",
+    "category": "辅助骨骼动画",
+    "modelSHA256": "2711d5d556b505b9ece7045d120c0e09abe1bec84d7acc4f0fab9068e15391ec",
+    "reason": "模型内的 Buffbones_Additive 仅调整身体中心的辅助骨骼朝向，无独立可见动作。GLB 保留该片段，原待机视频已备份。"
+  }
+]

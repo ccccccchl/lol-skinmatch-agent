@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "150000",
+  "name": "纳尔",
+  "title": "迷失之牙",
+  "sourceSHA256": "6630ddd0a18879132b3b9a776bb829005e61bd0ddb7059a1e4b3a6d998d774fb",
+  "visible": [
+    "Gnar",
+    "Gnar_Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 782229,
+      "sha256": "68d98a5fce121b29f39d2da66940217a998c90de9ae38562a011362ba028a7fb"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 710911,
+      "sha256": "4be9808f61937435bbff1ea1821b0f44abc63fff28778c7f4cc7e116b3d50673"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 798186,
+      "sha256": "adb32718782625fbd4e82f91b834b5606d5933cf08aec9332df69252e5a29e45"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 814236,
+      "sha256": "e6162dfeba7f3a56741a174002fd31d76c2c0a6691391cbb5af5eb7f89a2a057"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 738776,
+      "sha256": "5cff4440fa9e5902a9ead26e4ff027e9ba8d835efcbec9f59dde21d9cab4a739"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 659766,
+      "sha256": "ea6402c759e6c3c3174a18c5e888d468144bceb70d2b71d721ce23e6267aa62d"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 559813,
+      "sha256": "38708dce1570cbca73b4b99d80b5d93405e2ba6369d209ec70b35a164cdb951b"
+    }
+  }
+}

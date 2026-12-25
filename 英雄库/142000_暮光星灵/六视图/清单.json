@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "142000",
+  "name": "佐伊",
+  "title": "暮光星灵",
+  "sourceSHA256": "4dff991c7d934282e1aece4b4710406a42605fdf98a9ffb04d7dcf00fec49345",
+  "visible": [
+    "Zoe_Base_Hair_Mat",
+    "Zoe_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 625319,
+      "sha256": "5ca6e508c87b57c12efc446692510c3a61322ca6f9233a619ef5153955fb5c13"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 577351,
+      "sha256": "31263978996a82546a025a5d6069f56e3592166eeb519f357104e6ab32dbdb35"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 653190,
+      "sha256": "9de1201b4580721121cdcedddd8e6422187f29ff35d8616495c892210d3bb95c"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 668697,
+      "sha256": "3d19fae26f56dd65b302b25ebd24262ddb9ea9ac6d0a7e9b7e56b1395a885604"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 766099,
+      "sha256": "161d1717879993cfdd41734ef89458d33fad12bb4cf0e4b8e700801cfe0dd95a"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 583680,
+      "sha256": "078f081f9668f9f8bee71f1c8089d0fb37f7682aedd386ff3c7fe35b0241a952"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 484407,
+      "sha256": "9d5ccfd4b2febaef7fd20c09a2a5433e87dcde183e142919256b7a7b7a248121"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "141000",
+  "name": "凯隐",
+  "title": "影流之镰",
+  "sourceSHA256": "a4897ecf289b9236142f5357b91937694d1909a3a8afd8844bfa130ccbed1782",
+  "visible": [
+    "Kayn_Assassin_Hair_Mat",
+    "Kayn_Base_Assassin_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "assassin",
+  "siteLabel": "Shadow Assassin",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1235988,
+      "sha256": "819aa78dd63962c3e7b991939517cfeaf6ea9b91444868f35ad46bbc193f642d"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1127473,
+      "sha256": "3bd3861b72a4b9ae331db29b5aff56b2fca5526bcc28994ec31d1c55e3a31be3"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 583338,
+      "sha256": "37504ae04dbcad108a26f36eb757df44d4f98d3d9e6ca1f3ec15ec4b740aa918"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 584491,
+      "sha256": "f407d57b5f6581fe51e6f413d1cc672570d7343025b31a5c96e39785c7f6918d"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 595573,
+      "sha256": "5e369426a53cb8c8ceb177fe2c05f031e15ee54c9850c7b60c3c0d448d902728"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 406637,
+      "sha256": "ecae30020c28a44e1ba3122d2f9f7a0e103eeb691a4d91aaabab4cf40caf4a2c"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 509143,
+      "sha256": "417b83aaf5aa8aa76d9211e8820dfcd5365059992a488b82e98cea1934c0cbde"
+    }
+  }
+}

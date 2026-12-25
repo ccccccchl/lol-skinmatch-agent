@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "60000",
+  "name": "伊莉丝",
+  "title": "蜘蛛女皇",
+  "sourceSHA256": "b61a9c907b96d6c5a18f4bd3a250dca16422d4bcd5f39642e399e62adcadc432",
+  "visible": [
+    "SpiderQueen_base_Proxy_MD_lambert2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 565715,
+      "sha256": "0fb1ff18a5c934fb18da50989f62c6f0a8cb07b2f3d8cee5e39b7d4fd470c7ce"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 523972,
+      "sha256": "009f54d514f43b53c3b238896addefcac756960a38a9750b15e1232002b1775b"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 350561,
+      "sha256": "ea03721c231229a4d2c026f3a5514d5e14f5802cdc7ba3061c27d6665ca1de75"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 353944,
+      "sha256": "6aec7fcc985fcd39da0455d24d4c5ef4fc239d51b6a0a3b30df3dadbac1ccb18"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 304871,
+      "sha256": "b4d68088225c26e7a1f1c35bfba4a3ef5c74722c78a7bc95ec1b1075a9b651ec"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 243874,
+      "sha256": "f37282a537201624bca713b1e6d7f31b81b9c51aff3054b988fd634278743ca7"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 319374,
+      "sha256": "bc21058439ffa721facde4f431b235114b93bd7b421cf1007824cc0b9ab22f2e"
+    }
+  }
+}

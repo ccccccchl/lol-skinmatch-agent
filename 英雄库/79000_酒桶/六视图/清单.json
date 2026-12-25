@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "79000",
+  "name": "古拉加斯",
+  "title": "酒桶",
+  "sourceSHA256": "9061c3250de37a999abbfddbc49b79b324d72642f54216d9bb3127ff978c4e35",
+  "visible": [
+    "MAT_gragas"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1212576,
+      "sha256": "ec68ee276e239705d9b7a0ef86b3f07ef55b2437a3aa832538787a1f3456ec7f"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1068636,
+      "sha256": "f6748f0401bf4fda81a532f974134a92d897a501826828fabefd6cfab3ad3b6b"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 803228,
+      "sha256": "7cae398b89dc42071e46b8bc18bd1919d79a045997f2f04d72795eaf25a86066"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 859454,
+      "sha256": "3b9e61df4e4e1e0a4ff77899d2fa3fec33e31d80f353b166fec4f96ac1d75c1b"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1220571,
+      "sha256": "f4be984587f3d6d9ce3937540704d92ced50ee67b5bcc269f7ebf65e5ef832dc"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 766036,
+      "sha256": "d78cd13d78f7b3e3fdd6c0060a534459b54fe4c9fe2e860fb657f6b4ccc0421b"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 661695,
+      "sha256": "610db8bc45007f9ee9ff5ecf8806f576089caac5cf7cbf7172d5f55ad9e4ed56"
+    }
+  }
+}

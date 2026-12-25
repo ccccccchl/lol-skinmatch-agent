@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "32000",
+  "name": "阿木木",
+  "title": "殇之木乃伊",
+  "sourceSHA256": "0937d36526006d6513319e9fb256819c76964a111c68332fec169171c03a890c",
+  "visible": [
+    "riotRig:SadMummy1"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1104777,
+      "sha256": "04f9f9cb3df5509f135bfbf744a6c911f6d7af3584eac96495e5da9f44245c85"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 902641,
+      "sha256": "d2f030f7ef2c3fbd9baba808e1a5fc57b5f96918b8c492b7818479237de3ccfd"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 891439,
+      "sha256": "a9d99393f67cbc83a6e680047de92fdc829afb8ef4875f2ce72ea6dc6223f4af"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 899407,
+      "sha256": "249a1f0347f2fbf1745bce16c46c92190cc403711f7e05679bcce883165b4f68"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 760467,
+      "sha256": "15ec39a02be836e6d44c779e605ce80919297d9969e5a6715056d60e9b43d398"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 516886,
+      "sha256": "f11f93c2811a30f9145a5a8de9290db32e914c8f6cf17220bfcf0309895ab907"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 658932,
+      "sha256": "e9f255ef69cc1194c4d1d124fc3f405875485aabc83436f27121b45c50af24f1"
+    }
+  }
+}

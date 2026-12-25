@@ -1,0 +1,210 @@
+{
+  "skinId": "30000",
+  "slug": "karthus",
+  "title": "死亡颂唱者",
+  "name": "卡尔萨斯",
+  "url": "https://3d.buguoguo.cn/model-viewer?id=30000",
+  "assetKind": "pose",
+  "formKey": "ghost",
+  "formName": "死后灵体",
+  "siteLabel": "Idle_Passive",
+  "pose": {
+    "animation": "Idle_Passive",
+    "seconds": 0.68,
+    "label": "Idle_Passive  ·  0.68 s",
+    "note": "被动待机隐藏法杖，Death 不作为灵体动作"
+  },
+  "model": {
+    "meshes": 1,
+    "materials": 3,
+    "images": 1,
+    "textures": 1,
+    "skins": 1,
+    "animations": 34,
+    "animationNames": [
+      "Attack1",
+      "Channel",
+      "Channel_Wndup",
+      "Crit",
+      "Dance_Loop",
+      "Death",
+      "Idle1_Base",
+      "Laugh_BASE",
+      "Run_Base",
+      "Spell2_BASE",
+      "Spell4",
+      "Spell4_Loop",
+      "Taunt_Base",
+      "idle_in_Base",
+      "Idle_Passive",
+      "Attack2",
+      "Spell1_A",
+      "Spell1_B",
+      "Spell1_C",
+      "Run_Cloth",
+      "Run_In",
+      "Recall",
+      "Recall_Leadout",
+      "Spell4_Passive",
+      "Spell1_Passive",
+      "Spell1_A_Base",
+      "Dance_In",
+      "Spell1_B_Base",
+      "Spell1_C_Base",
+      "Joke_Base",
+      "Run_Haste",
+      "Spell3",
+      "Idle2_Base",
+      "Spell2_Passive"
+    ],
+    "materialNames": [
+      "Karthus_Weapon",
+      "Karthus",
+      "Karthus_Body"
+    ],
+    "siteParts": [
+      {
+        "name": "Karthus",
+        "visible": true
+      },
+      {
+        "name": "Karthus_Body",
+        "visible": true
+      },
+      {
+        "name": "Karthus_Weapon",
+        "visible": false
+      }
+    ],
+    "partsVerified": true,
+    "original": "死亡颂唱者.glb",
+    "source": "卡达完整文件 全部动画",
+    "removeHiddenMeshes": false,
+    "note": "GLB 不保证包含网页运行时的粒子特效，需结合视频核对",
+    "file": "../../完整模型.glb",
+    "sha256": "b9604699ca41a59591cbdb31654010450c786a62092b2a4c1dd16f10e8400299",
+    "bytes": 8148420,
+    "time": "2026-12-23T17:57:59"
+  },
+  "clips": [
+    {
+      "name": "Idle Passive",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "死亡颂唱者.mp4",
+      "seconds": 1.33,
+      "selected": "Idle Passive",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.35,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 20,
+      "file": "动作/012_Idle Passive.mp4",
+      "sha256": "5fd81d2ca2075dd2fcc7a848718db8e97d59f996b38d2826124a4345826042d3",
+      "bytes": 900868,
+      "time": "2026-12-24T01:26:57",
+      "sourceIndex": 12,
+      "sourceFile": "动作/012_Idle Passive.mp4"
+    },
+    {
+      "name": "Spell1 Passive",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "死亡颂唱者.mp4",
+      "seconds": 1.33,
+      "selected": "Spell1 Passive",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.35,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 20,
+      "file": "动作/034_Spell1 Passive.mp4",
+      "sha256": "a85069e6278f43951b99a691509079e3b0f912e6b35040a815db942e6db40d43",
+      "bytes": 1022261,
+      "time": "2026-12-24T01:27:33",
+      "sourceIndex": 34,
+      "sourceFile": "动作/034_Spell1 Passive.mp4"
+    },
+    {
+      "name": "Spell2 Passive",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "死亡颂唱者.mp4",
+      "seconds": 1.33,
+      "selected": "Spell2 Passive",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.35,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 20,
+      "file": "动作/037_Spell2 Passive.mp4",
+      "sha256": "9df42c7b1fb87fc181b79373d37af50bcfbfd501a10c5eb1652c2858b0a02c11",
+      "bytes": 992942,
+      "time": "2026-12-24T01:27:37",
+      "sourceIndex": 37,
+      "sourceFile": "动作/037_Spell2 Passive.mp4"
+    },
+    {
+      "name": "Spell4 Passive",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "死亡颂唱者.mp4",
+      "seconds": 4.0,
+      "selected": "Spell4 Passive",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 4.02,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 60,
+      "file": "动作/041_Spell4 Passive.mp4",
+      "sha256": "f952b1c1a1963cf37ebd342ffd9daed6898bddf8987f190c7f749d0b59474c95",
+      "bytes": 2917018,
+      "time": "2026-12-24T01:27:49",
+      "sourceIndex": 41,
+      "sourceFile": "动作/041_Spell4 Passive.mp4"
+    }
+  ],
+  "sourceArchive": "../../档案.json",
+  "sourceSiteParts": [
+    {
+      "name": "Karthus",
+      "visible": true
+    },
+    {
+      "name": "Karthus_Body",
+      "visible": true
+    },
+    {
+      "name": "Karthus_Weapon",
+      "visible": true
+    }
+  ]
+}

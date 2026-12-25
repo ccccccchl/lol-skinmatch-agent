@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "147000",
+  "name": "萨勒芬妮",
+  "title": "星籁歌姬",
+  "sourceSHA256": "23586ee661cab1375e625b1ca9f7958b310d535f2f432004c11507d4efe5f10f",
+  "visible": [
+    "Body_Mat",
+    "Hair"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1293402,
+      "sha256": "5dd91c60467c2645880f3425637dcf8f097c3fca6b630abcb4b7912baec896e0"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1106694,
+      "sha256": "14438c0f56daf947ab9cc5e0328891c46f23fa1f3e13e1eb729b52e50d582d44"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 931462,
+      "sha256": "9f0de481372daca9daa0c6617535aacdcfa1740ace6330b2f5f201ce668fb7e0"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 969303,
+      "sha256": "d25ce24faff48c639f87be12a7009f83dec94251162b6ba51d88156460910b08"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 925795,
+      "sha256": "a7b970941461f25f7b92fd123c3011857964f83028f35a03753ffb4c4fd2ec84"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 531945,
+      "sha256": "932dc1928b0f9f979921a433bc986906d7f68a53107851b0aaaf825e5bf3dbc9"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 645388,
+      "sha256": "8faa261550844f9411defb2de36abaae91cd5a12b3e79a4274deb7d9db89c765"
+    }
+  }
+}

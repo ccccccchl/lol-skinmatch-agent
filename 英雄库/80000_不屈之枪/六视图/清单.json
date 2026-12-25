@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "skinId": "80000",
+  "name": "潘森",
+  "title": "不屈之枪",
+  "sourceSHA256": "9461a5ddf01eeb5e4c4fd79d4b4306fe87846bd3b2230071d1ff87f7429570e1",
+  "visible": [
+    "Cape",
+    "HeadHelmet",
+    "Helmet",
+    "L_Arm",
+    "L_Arm_Only",
+    "Pantheon_Base_Mat",
+    "Shield",
+    "Spear"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 695414,
+      "sha256": "e27d553b15fc9bbdbb3a497696d9949448f8245fe881b31869f0a936b0244a55"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 614301,
+      "sha256": "c08a27ffdfbe89ea83d2dce46b192d85bb95d7b484a32aee15ed45f1e5696139"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 719848,
+      "sha256": "a2ef6d6fc2124975a9c5ed0943a42a7a94b132897b44030b9047458a2b1afa33"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 799736,
+      "sha256": "1b60a5c680e2d2a269678268e304e18712d2cc6e10f71d2ad0f82a6337f7415e"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 632530,
+      "sha256": "07d45c67ca3f7937a3e71dd1ea9c567614c912a6d1f6c10443bdf1f8f3c9b67b"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 477930,
+      "sha256": "7870bb0768b54259e30dc80f48687a0fbd4521a79b7998cd3f2a72db07fc137d"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 474454,
+      "sha256": "c2c413e23f9005d1499bd3b2e8e3bfa3975223d4232380e99a3e52a3dd7903e8"
+    }
+  }
+}

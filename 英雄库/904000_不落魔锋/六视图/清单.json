@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "904000",
+  "name": "亚恒",
+  "title": "不落魔锋",
+  "sourceSHA256": "c6ac16043901a11bb1af5f34eba51feda0db5f3c35dbadddcb8a24add8740406",
+  "visible": [
+    "Body",
+    "Weapon",
+    "Wings"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 640819,
+      "sha256": "cb084ec540798c45397114a3bce612028f34dcf8bd148d21f08a268043cb6b22"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 634698,
+      "sha256": "bbd055fe86d445f5984927f0b772eb2881bc7e1b72ed17c7f383c243029f9779"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 534122,
+      "sha256": "f9c08b557f03b3364add825115351befd14d3487a07ad4c4989eaf4190f37eb5"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 541836,
+      "sha256": "db67eabd937cab83df2168b0d9a38e496bb3e72059b311aa5108742ea4647cd5"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 564113,
+      "sha256": "b6ea7974831009ef4fec10d6ea9255601f118cb74828c845b8a510dba507baae"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 473072,
+      "sha256": "b7a1ef79fe0690e40f806be021fa2452822748598981715ca8b9545885f36fbd"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 367783,
+      "sha256": "e8b1fe7ed59cf18b899690fc5d61d8833341e1688f335b6fe2c7a5fe4d5375c7"
+    }
+  }
+}

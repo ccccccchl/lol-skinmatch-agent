@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "134000",
+  "name": "辛德拉",
+  "title": "暗黑元首",
+  "sourceSHA256": "1b78c23c41f285acc5a9aba8ee575b7971542a11a9d07c7ec063dde838aaa886",
+  "visible": [
+    "Sym_base_MD_lambert2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 696396,
+      "sha256": "3e0b94819c649bcbb3c3ad6cef375d3dcebae584956630db850099169b3dfafa"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 611111,
+      "sha256": "94fcc02f1c4103b8df6420f72f611abc001da00f33ecb1c92bebebe9f0f4e963"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 454002,
+      "sha256": "0545954a62277f6ed6b06c728bdd886537d38b834c2e1ba8a2a9e82718e4965b"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 451629,
+      "sha256": "39b5ff469d747eeb61e402286559fc22bd94d8f297dc8c416229bc7161fc131e"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 448490,
+      "sha256": "7370de64066af0dcb010ed5a6405008fed790a99947c0213e6d48529f26d6a4b"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 345210,
+      "sha256": "82422b5eb5914c4c98df02bc2977cc00362ecd7b9e06038913ae6e4ae226a467"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 378041,
+      "sha256": "df02a31b4140e8e2ee40203b33934528ea63769cdc21225beb2c3dc8abca4906"
+    }
+  }
+}

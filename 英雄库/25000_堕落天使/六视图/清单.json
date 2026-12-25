@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "25000",
+  "name": "莫甘娜",
+  "title": "堕落天使",
+  "sourceSHA256": "3cf8fa62e6b4cec5434904d094a211c7382b61cb51d50e9e3cf15b703ca54ada",
+  "visible": [
+    "Morgana_Base_Body_Mat",
+    "wings_closed",
+    "wings_mid_open"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 604757,
+      "sha256": "159ca1e7332bc1deaab909766538fcc4931611ea5cce82cd98691a3bf0ba0da0"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 537025,
+      "sha256": "75afa1298b0f8593ecb200351575f5ac4d72eb54c0cdb5fc5f902096ecdd683a"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 776147,
+      "sha256": "3e91c5afd635004008e236896cfe99d622dc28865de5d17e199593bc65705d69"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 744541,
+      "sha256": "f0047f933add685fee28cd67dd45ed1eac6583ca54f12581092921b136c9fa1d"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 473054,
+      "sha256": "b0cec9247a1d35e3e74176b58de76399bd24d6b5cc26410cf582a470d6d58bd4"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 234483,
+      "sha256": "d55df8c038eb49bdfd63f8cf4889cfad430efb3911c0dcb1441c7eef77e01026"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 488357,
+      "sha256": "23d9dd99d271db44449e2566e03a5d227d1d093caeebd08b7558f48f1ef41d82"
+    }
+  }
+}

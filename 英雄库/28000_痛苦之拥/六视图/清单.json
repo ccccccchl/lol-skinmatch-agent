@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "28000",
+  "name": "伊芙琳",
+  "title": "痛苦之拥",
+  "sourceSHA256": "1f8c6af2376a493e9fc97cf29f1e2e1eb162deb3ae72d0ee6d5097464cb9ae30",
+  "visible": [
+    "Eve_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "opaqueMaterials": [
+    "Eve_MAT"
+  ],
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 290669,
+      "sha256": "3291655b0527de606ac37533fb48adb178d8c5c8311fd9501eadc05ea98a5ad5"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 280777,
+      "sha256": "175fe89a1f9ab2fa90226aae3598395c4874299acccd4f5bc5492c4cbfeb6c60"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 248015,
+      "sha256": "4051fc4942002df9b05b0c8db3b3ff5a320b9b86f07b8fc41dbc2cb64ff0b143"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 249525,
+      "sha256": "dad08fbb9b17d2d859805d38c6485725955a39986d4e9fbfdd13f8a58eb2b0ae"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 336422,
+      "sha256": "4f98a04603d2444c55283e5d108d387915545a4664be59d8533d32e9fd0a6fd6"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 317131,
+      "sha256": "03606710a14be7beacf8b2adc9fbd670f2e1b155c68168ed4dcbffd94164edde"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 257925,
+      "sha256": "cd80c7f2c2dd5d4dce7c4e2861f826aaa4098b0c06c1ab36f28cff2ed00d28d5"
+    }
+  }
+}

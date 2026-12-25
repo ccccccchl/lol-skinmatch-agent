@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "skinId": "233000",
+  "name": "贝蕾亚",
+  "title": "狂厄蔷薇",
+  "sourceSHA256": "a1de0997bbc86cc7e3fc6b911f8a2b14a9de301597f910dc63191739043a5611",
+  "visible": [
+    "Body",
+    "Crystal",
+    "FrenzyDaggers",
+    "HeadFrenzy",
+    "ShackleBlades"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "frenzy",
+  "siteLabel": "Frenzy",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 914196,
+      "sha256": "26cc33fb0b14435812320d844d40cf2ba881ab0cee52ef87ea7dd84834d8dcd4"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 861563,
+      "sha256": "ce0993bb36314e16d4d97e0a4a3ca7f45e0c5691f4a2ea4ac7605e7066e66929"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 509223,
+      "sha256": "32b195f2db522b451773f607f0c39f2057980bf5bcc4088859af7d53c85667cb"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 508146,
+      "sha256": "e35f0f7e19d475ece406b269b039fca2748a26f30e605d637faa423efe4aef27"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 495285,
+      "sha256": "49228b46ed9c06adc0f18f45ce92c6d8b966605fbbfd8c43169e5769a5ef2b30"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 412758,
+      "sha256": "af18cee7b2fc9b19c00ef3f3a9959c18d22721e19dd72248c637405350165c5b"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 416107,
+      "sha256": "1c749f769557bd7e1927dcccc857b879b45ecfdcd50f4ac275eb8df29bcf4765"
+    }
+  }
+}

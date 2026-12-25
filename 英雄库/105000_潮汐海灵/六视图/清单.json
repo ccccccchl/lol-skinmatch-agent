@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "105000",
+  "name": "菲兹",
+  "title": "潮汐海灵",
+  "sourceSHA256": "b56d2bb4336070c927ba6b9bff1bce7094c28eab15ca7726b5ae8568fc985b8a",
+  "visible": [
+    "MAT_fizz_base2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 880091,
+      "sha256": "1386fb388c33bbfd100093ad47a1ec2a71248c594905d37258f138cba1992213"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 841295,
+      "sha256": "1a187e8f402ab81f308c082dda9716ead80477c21660885a1c3b3ea27a8e5acf"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 533568,
+      "sha256": "8fcd2145192a4880feb69888c566543be515e1fbe4d70d14f6a48806190966fe"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 560127,
+      "sha256": "a48aa0ff4176e8ed5d3a7b355a3985aff1a88756c03d1e1e9d4cc286431818b9"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 449120,
+      "sha256": "b2e65181c0cc5d069d9970389d11c038d041c6e8b84963c1cc8b4b6780783df1"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 484978,
+      "sha256": "9ca46b19728c788d0db73041bc101dbfe2d25a4ba59c3641e131b82928be935d"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 455149,
+      "sha256": "75f1c70b1cea5af6ff862c9b00b566ce949e2ce9e4de625671a30dd65030ded2"
+    }
+  }
+}

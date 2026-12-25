@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "skinId": "166000",
+  "name": "阿克尚",
+  "title": "影哨",
+  "sourceSHA256": "dcc813d8d059342b7c4cb5ac1a11e0d5920e31bf72de41da4a87ff94ad18fc5c",
+  "visible": [
+    "Body",
+    "Boomerang",
+    "Hair",
+    "Hook",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1119912,
+      "sha256": "77120c219bc8a9557dd0e9d18f9d3d726f176ca0be6e5626f0be1da8c395774d"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1129660,
+      "sha256": "9475ba0c39c2029c5d282c7a71a5ff5358ebfec3626aa74ef97f3d4b8bae5944"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 889499,
+      "sha256": "9d59d87de26861945bd5d2a7cfb4f470ddd8b59bf8ee7c76d9c3175c7b834fa2"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 904702,
+      "sha256": "3b87bcba8c5d0d8c3df2ebae23a8670ab5dcb1db063b2f891c7b6c4b181b5cc8"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 710363,
+      "sha256": "86b19175857083882949054dcf761f14263f7b93c4f8ba01b9522ae5ea43fb09"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 499602,
+      "sha256": "d783a784e8c7355e9c7105d8dc88e14bfdd16488b0a6e5ff1c4e2683dac0bb41"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 587243,
+      "sha256": "b123ad2c576a0c4e255757bebce6cd06df3cdb10a454a4501cce3e8d7a25ee41"
+    }
+  }
+}

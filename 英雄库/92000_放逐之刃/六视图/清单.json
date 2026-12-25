@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "92000",
+  "name": "锐雯",
+  "title": "放逐之刃",
+  "sourceSHA256": "350437338c687cea74759fcc5f79519ae9aa684e1e7333b2a838a24e2262c12b",
+  "visible": [
+    "lambert2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 810143,
+      "sha256": "a428faf3d1ca62bda3d5860b7d5d8750ec7927513aa0e484c4547d4f5aa6240c"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 742146,
+      "sha256": "0146c18fb0b74f9ee90578e231ae41abf82022b44abec1f125c819713ff16599"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 572317,
+      "sha256": "44960fa85a188a69223b2cfdc0d169ae48a32294a0d3558d8613995a8af1f616"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 538028,
+      "sha256": "10723a507eb50850d1c2995a3013a5776b9ab4be8844c6f49552c30cea5bcde7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 392819,
+      "sha256": "7d3a00cfbc38ae73f31a7ace57a93d82d6ab6780e2234db0eccb53990aaabe9e"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 298095,
+      "sha256": "6be6d154ea4396631fc6c8ae329b42b4dd00f19aabb4ca1faaf4a4d99636858f"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 429794,
+      "sha256": "e978fbe3c03065454ecb70ec0dd11d98737eb602670c9334c85a7473bd24c550"
+    }
+  }
+}

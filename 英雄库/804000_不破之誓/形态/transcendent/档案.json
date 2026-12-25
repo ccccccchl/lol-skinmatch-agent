@@ -1,0 +1,583 @@
+{
+  "skinId": "804000",
+  "slug": "yunara",
+  "title": "不破之誓",
+  "name": "芸阿娜",
+  "url": "https://3d.buguoguo.cn/model-viewer?id=804000",
+  "assetKind": "pose",
+  "formKey": "transcendent",
+  "formName": "超凡形态",
+  "siteLabel": "Spell4_NoMove",
+  "pose": {
+    "animation": "Spell4_NoMove",
+    "seconds": 0.47,
+    "label": "Spell4_NoMove  ·  0.47 s",
+    "note": "静止施放 R，第 6 至 8 颗念珠骨骼缩放为零，不含回城龙首和尾部"
+  },
+  "model": {
+    "meshes": 1,
+    "materials": 12,
+    "images": 2,
+    "textures": 2,
+    "skins": 1,
+    "animations": 66,
+    "animationNames": [
+      "Run_Base",
+      "Attack1",
+      "Attack2",
+      "Idle1",
+      "Spell1_Attack1",
+      "Spell1_Attack2",
+      "Crit1",
+      "Crit2",
+      "Spell1_Crit1",
+      "Spell1_Crit2",
+      "Spell1_Crit1_to_idle",
+      "Spell1_Crit2_to_idle",
+      "Run_In",
+      "IdleIn",
+      "Attack1_To_Run",
+      "Attack2_To_Run",
+      "Spell3_Base",
+      "Spell1_Attack1_To_Idle",
+      "Spell1_Attack2_To_Idle",
+      "Spell1_Attack2_to_run",
+      "Spell1_Attack1_to_run",
+      "Idle2",
+      "Spell4_NoMove",
+      "Spell4_move",
+      "Spell4_move_to_run",
+      "Spell4_NoMove_to_idle",
+      "Crit1_To_Idle",
+      "Crit1_to_run",
+      "Crit2_to_idle",
+      "Crit2_to_run",
+      "Spell4_W",
+      "Spell4_W_to_idle",
+      "Spell4_W_to_run",
+      "Attack1_To_Idle",
+      "Attack2_To_Idle",
+      "Spell4_E",
+      "Taunt",
+      "Laugh",
+      "Spell4_E_to_idle",
+      "Spell4_E_to_run",
+      "Spell4_E_Long",
+      "Spell4_E_Long_To_Idle",
+      "Dance_Loop",
+      "Dance_Intro",
+      "Run_Homeguard_Base",
+      "Run_Homeguard_IN",
+      "Run_Homeguard_toRun",
+      "Spell4_E_long_to_run",
+      "Spell1_Crit1_to_run",
+      "Spell1_Crit2_to_run",
+      "Spell2",
+      "Spell2_To_Idle",
+      "Spell2_To_Run",
+      "Death",
+      "Joke_Intro",
+      "Joke_Loop",
+      "Recall",
+      "Recall_Winddown",
+      "Respawn",
+      "Spell3_To_Run",
+      "Channel_Wndup",
+      "Channel",
+      "Run_Homeguard_Base_E",
+      "KnockUp",
+      "Stunned",
+      "Run_Slow"
+    ],
+    "materialNames": [
+      "Body",
+      "Pants",
+      "Dragon_Head",
+      "Tail",
+      "Bead_1",
+      "Bead_2",
+      "Bead_3",
+      "Bead_4",
+      "Bead_5",
+      "Bead_6",
+      "Bead_7",
+      "Bead_8"
+    ],
+    "siteParts": [
+      {
+        "name": "Bead_1",
+        "visible": true
+      },
+      {
+        "name": "Bead_2",
+        "visible": true
+      },
+      {
+        "name": "Bead_3",
+        "visible": true
+      },
+      {
+        "name": "Bead_4",
+        "visible": true
+      },
+      {
+        "name": "Bead_5",
+        "visible": true
+      },
+      {
+        "name": "Bead_6",
+        "visible": true
+      },
+      {
+        "name": "Bead_7",
+        "visible": true
+      },
+      {
+        "name": "Bead_8",
+        "visible": true
+      },
+      {
+        "name": "Body",
+        "visible": true
+      },
+      {
+        "name": "Dragon_Head",
+        "visible": false
+      },
+      {
+        "name": "Pants",
+        "visible": true
+      },
+      {
+        "name": "Tail",
+        "visible": false
+      }
+    ],
+    "partsVerified": true,
+    "original": "不破之誓.glb",
+    "source": "卡达完整文件 全部动画",
+    "removeHiddenMeshes": false,
+    "note": "GLB 不保证包含网页运行时的粒子特效，需结合视频核对",
+    "file": "../../完整模型.glb",
+    "sha256": "c3f65dacf6574d49b1fb8214d30b9c9946c89a098879c4bc7b5338ef584a4fc0",
+    "bytes": 24934988,
+    "time": "2026-12-23T17:49:19"
+  },
+  "clips": [
+    {
+      "name": "Spell4",
+      "tag": "R",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 0.93,
+      "selected": "Spell4\n·\nSpell4 No Move",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.95,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 14,
+      "file": "动作/059_Spell4.mp4",
+      "sha256": "8bb6b33061c74081732950eb53e4a21f203067a79b48d15a3d49984e52a0d0f0",
+      "bytes": 696955,
+      "time": "2026-12-23T19:15:29",
+      "sourceIndex": 59,
+      "sourceFile": "动作/059_Spell4.mp4"
+    },
+    {
+      "name": "Spell4 E",
+      "tag": "",
+      "fx": true,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 0.23,
+      "selected": "Spell4 E",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.25,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 4,
+      "file": "动作/060_Spell4 E.mp4",
+      "sha256": "bbef8295b2528a4b429ceb79f5b1e0638cbeefdd395e66372a36912872238591",
+      "bytes": 135699,
+      "time": "2026-12-23T19:16:48",
+      "sourceIndex": 60,
+      "sourceFile": "动作/060_Spell4 E.mp4"
+    },
+    {
+      "name": "Spell4 E Long",
+      "tag": "",
+      "fx": true,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 0.4,
+      "selected": "Spell4 E Long",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 620,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.42,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 6,
+      "file": "动作/061_Spell4 E Long.mp4",
+      "sha256": "062431a0b7a79d240ff37c0ce28b95eb79a3e3c75f8818406e954e2e36d9d9e8",
+      "bytes": 265028,
+      "time": "2026-12-23T19:16:52",
+      "sourceIndex": 61,
+      "sourceFile": "动作/061_Spell4 E Long.mp4"
+    },
+    {
+      "name": "Spell4 E Long To Idle",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 5.6,
+      "selected": "Spell4 E Long To Idle",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 620,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 5.6,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 84,
+      "file": "动作/062_Spell4 E Long To Idle.mp4",
+      "sha256": "a1a022854a39ce0b0c0003548ec4070ec86922990821704c0b2ebc07ae4a6631",
+      "bytes": 2974566,
+      "time": "2026-12-23T19:17:00",
+      "sourceIndex": 62,
+      "sourceFile": "动作/062_Spell4 E Long To Idle.mp4"
+    },
+    {
+      "name": "Spell4 E Long To Run",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 2.4,
+      "selected": "Spell4 E Long To Run",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 620,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 2.42,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 36,
+      "file": "动作/063_Spell4 E Long To Run.mp4",
+      "sha256": "436a936c88178e553dcececba447dec1cdc7e0206414553cad998ab2b3669616",
+      "bytes": 1187750,
+      "time": "2026-12-23T19:17:06",
+      "sourceIndex": 63,
+      "sourceFile": "动作/063_Spell4 E Long To Run.mp4"
+    },
+    {
+      "name": "Spell4 E To Idle",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 5.67,
+      "selected": "Spell4 E To Idle",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 5.68,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 85,
+      "file": "动作/064_Spell4 E To Idle.mp4",
+      "sha256": "3e1bd8db67ac1745ea3690ffc7db102bbc3679c1f6cbf871177bcea0df8a2aa6",
+      "bytes": 4303908,
+      "time": "2026-12-23T19:17:12",
+      "sourceIndex": 64,
+      "sourceFile": "动作/064_Spell4 E To Idle.mp4"
+    },
+    {
+      "name": "Spell4 E To Run",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 2.67,
+      "selected": "Spell4 E To Run",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 2.68,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 40,
+      "file": "动作/065_Spell4 E To Run.mp4",
+      "sha256": "2905fb3fc7bffef14af87909b7f4f9bba6e83a31137e58976254857ce742afc7",
+      "bytes": 1933069,
+      "time": "2026-12-23T19:17:16",
+      "sourceIndex": 65,
+      "sourceFile": "动作/065_Spell4 E To Run.mp4"
+    },
+    {
+      "name": "Spell4 Move",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 0.93,
+      "selected": "Spell4 Move",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.95,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 14,
+      "file": "动作/066_Spell4 Move.mp4",
+      "sha256": "1bdc368ba9ed7c6f48dd06f7ea6e57131534dd633a6860603ef31f5669e34c9a",
+      "bytes": 893142,
+      "time": "2026-12-23T19:17:19",
+      "sourceIndex": 66,
+      "sourceFile": "动作/066_Spell4 Move.mp4"
+    },
+    {
+      "name": "Spell4 Move To Run",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 0.37,
+      "selected": "Spell4 Move To Run",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.38,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 6,
+      "file": "动作/067_Spell4 Move To Run.mp4",
+      "sha256": "be9ab16ef778ebbbddc016e25fb70fdecd5aa5b86af9d82c39df446baf41fd73",
+      "bytes": 257917,
+      "time": "2026-12-23T19:17:20",
+      "sourceIndex": 67,
+      "sourceFile": "动作/067_Spell4 Move To Run.mp4"
+    },
+    {
+      "name": "Spell4 No Move",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 0.93,
+      "selected": "Spell4 No Move",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.95,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 14,
+      "file": "动作/068_Spell4 No Move.mp4",
+      "sha256": "d98d29ce42e6bd5d826838128df4ad58a366d262abbef89233a0d4937f4a2976",
+      "bytes": 681175,
+      "time": "2026-12-23T19:17:22",
+      "sourceIndex": 68,
+      "sourceFile": "动作/068_Spell4 No Move.mp4"
+    },
+    {
+      "name": "Spell4 No Move To Idle",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 1.9,
+      "selected": "Spell4 No Move To Idle",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.9,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 29,
+      "file": "动作/069_Spell4 No Move To Idle.mp4",
+      "sha256": "efcbd967d2a939b8b842a20d42b39d4c48526c15705209fc3d5df0253d5c07f9",
+      "bytes": 1507724,
+      "time": "2026-12-23T19:17:24",
+      "sourceIndex": 69,
+      "sourceFile": "动作/069_Spell4 No Move To Idle.mp4"
+    },
+    {
+      "name": "Spell4 W",
+      "tag": "",
+      "fx": true,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 1.0,
+      "selected": "Spell4 W",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 620,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.02,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 15,
+      "file": "动作/070_Spell4 W.mp4",
+      "sha256": "70628ba9e9c48bdd8660469e6eb58e042d6383d23b75c6758828b32125218992",
+      "bytes": 558759,
+      "time": "2026-12-23T19:17:28",
+      "sourceIndex": 70,
+      "sourceFile": "动作/070_Spell4 W.mp4"
+    },
+    {
+      "name": "Spell4 W To Idle",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 5.13,
+      "selected": "Spell4 W To Idle",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 5.15,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 77,
+      "file": "动作/071_Spell4 W To Idle.mp4",
+      "sha256": "8cc794944e4149cf497f5db3fd05be971fe332e954fab1bd4ebaeb91760a5f77",
+      "bytes": 5683680,
+      "time": "2026-12-23T19:17:32",
+      "sourceIndex": 71,
+      "sourceFile": "动作/071_Spell4 W To Idle.mp4"
+    },
+    {
+      "name": "Spell4 W To Run",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "不破之誓.mp4",
+      "seconds": 1.9,
+      "selected": "Spell4 W To Run",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.9,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 29,
+      "file": "动作/072_Spell4 W To Run.mp4",
+      "sha256": "ac1efe7b1f8b7a85763326fd65641af7da7c850b7f30f8c00e7bd35a1b8966f6",
+      "bytes": 1531244,
+      "time": "2026-12-23T19:17:35",
+      "sourceIndex": 72,
+      "sourceFile": "动作/072_Spell4 W To Run.mp4"
+    }
+  ],
+  "sourceArchive": "../../档案.json",
+  "sourceSiteParts": [
+    {
+      "name": "Bead_1",
+      "visible": true
+    },
+    {
+      "name": "Bead_2",
+      "visible": true
+    },
+    {
+      "name": "Bead_3",
+      "visible": true
+    },
+    {
+      "name": "Bead_4",
+      "visible": true
+    },
+    {
+      "name": "Bead_5",
+      "visible": true
+    },
+    {
+      "name": "Bead_6",
+      "visible": false
+    },
+    {
+      "name": "Bead_7",
+      "visible": false
+    },
+    {
+      "name": "Bead_8",
+      "visible": false
+    },
+    {
+      "name": "Body",
+      "visible": true
+    },
+    {
+      "name": "Dragon_Head",
+      "visible": false
+    },
+    {
+      "name": "Pants",
+      "visible": true
+    },
+    {
+      "name": "Tail",
+      "visible": false
+    }
+  ]
+}

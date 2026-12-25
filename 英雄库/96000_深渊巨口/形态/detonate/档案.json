@@ -1,0 +1,193 @@
+{
+  "skinId": "96000",
+  "title": "深渊巨口",
+  "slug": "kogmaw",
+  "url": "https://3d.buguoguo.cn/model-viewer?id=96000&alias=kogmawdead",
+  "formKey": "detonate",
+  "formName": "死亡后自爆体",
+  "siteLabel": "Death",
+  "alias": "kogmawdead",
+  "name": "克格莫",
+  "initial": [
+    "Idle1"
+  ],
+  "clips": [
+    {
+      "name": "初始姿势",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "深渊巨口.mp4",
+      "seconds": 0.0,
+      "selected": "初始姿势",
+      "source": "卡达录制 MP4，截取一秒",
+      "cameraWheel": 145,
+      "raw": {
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": 55.38,
+        "duration": 1.52,
+        "codec": "h264"
+      },
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.0,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 15,
+      "visibleFrames": 15,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 145,
+      "file": "动作/001_初始姿势.mp4",
+      "sha256": "6d02504061745577452d7efd9e5bc88a718576cd34f44eb5c192e2a053ebf521",
+      "bytes": 134033,
+      "time": "2026-12-24T14:59:58"
+    },
+    {
+      "name": "Attack1",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "深渊巨口.mp4",
+      "seconds": 4.5,
+      "selected": "Attack1",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 620,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 4.5,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 68,
+      "visibleFrames": 68,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 620,
+      "file": "动作/002_Attack1.mp4",
+      "sha256": "79a46a9067e145d34d978a75ad0e653f8a1848043269aeac7f02eae09134d415",
+      "bytes": 3882621,
+      "time": "2026-12-24T15:00:18"
+    },
+    {
+      "name": "Death",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "深渊巨口.mp4",
+      "seconds": 4.5,
+      "selected": "Death",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 620,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 4.5,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 68,
+      "visibleFrames": 68,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 620,
+      "file": "动作/003_Death.mp4",
+      "sha256": "3d6800c211972f782c5422ca4bf0ecccd11ce375a5e526f7683284445defc435",
+      "bytes": 3883619,
+      "time": "2026-12-24T15:00:28"
+    },
+    {
+      "name": "Idle1",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "深渊巨口.mp4",
+      "seconds": 4.5,
+      "selected": "Idle1",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 620,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 4.5,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 68,
+      "visibleFrames": 68,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 620,
+      "file": "动作/004_Idle1.mp4",
+      "sha256": "2d5d2d30b67504da4f19ffd359b7a67adee45c555f48c84981d0c13c52652070",
+      "bytes": 3882755,
+      "time": "2026-12-24T15:00:08"
+    },
+    {
+      "name": "Run",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "深渊巨口.mp4",
+      "seconds": 4.5,
+      "selected": "Run",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 620,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 4.5,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 68,
+      "visibleFrames": 68,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 620,
+      "file": "动作/005_Run.mp4",
+      "sha256": "8fc2c487452b7a028f1c7f1599cc86c406191ac378ec47cc710c5e1db2f21916",
+      "bytes": 3882307,
+      "time": "2026-12-24T15:00:37"
+    }
+  ],
+  "model": {
+    "meshes": 1,
+    "materials": 1,
+    "images": 1,
+    "textures": 1,
+    "skins": 1,
+    "animations": 4,
+    "animationNames": [
+      "Attack1",
+      "Death",
+      "Idle1",
+      "Run"
+    ],
+    "materialNames": [
+      "MAT_KOGMAW"
+    ],
+    "siteParts": [
+      {
+        "name": "MAT_KOGMAW",
+        "visible": true
+      }
+    ],
+    "partsVerified": true,
+    "original": "深渊巨口.glb",
+    "source": "卡达完整文件 全部动画",
+    "removeHiddenMeshes": false,
+    "note": "GLB 不保证包含网页运行时的粒子特效，需结合视频核对",
+    "file": "完整模型.glb",
+    "sha256": "823a41fac116b14bbe3509b9ba309c67f2ad448698c27d0f696bbf1b0d133230",
+    "bytes": 622168,
+    "time": "2026-12-24T14:19:10"
+  },
+  "unmatched": []
+}

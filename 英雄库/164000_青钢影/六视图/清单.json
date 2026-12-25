@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "164000",
+  "name": "卡蜜尔",
+  "title": "青钢影",
+  "sourceSHA256": "41258253a0c75d50ad97a9d4a7476afc60ef7576c6c563338c0057f11a40abfd",
+  "visible": [
+    "Camille_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 615606,
+      "sha256": "00a2c2468101a82378d29232b9912772dff1f549afc5f733b5416c611d958c42"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 504596,
+      "sha256": "65171b9c9526355a68330b10887f7fa9eb9fca4d52b9418bfb09dad570e991e9"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 473085,
+      "sha256": "f36815e752d5c8e0affdae1fdf48e5d13c29ec4003d2cf3efed94daf42ed1e8a"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 473106,
+      "sha256": "d2f14a6b7294a7c4e45cbc6bf1ecf9f5c2fc66ed1bb041f1262be49fc1bd6e74"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 255257,
+      "sha256": "c627ed9b45c9fa5229c457878e9d184508484e39b35e3e2a39f97ef85aaec982"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 189548,
+      "sha256": "2bcd5a3852230d6667355fa8f8a1986e6362d4c31d2b086efb5987a09a2d35e5"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 300324,
+      "sha256": "f66e40582eda5c88ee91fa257dec23f514f088775facb900f030da21db001a5a"
+    }
+  }
+}

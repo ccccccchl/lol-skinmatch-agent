@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "203000",
+  "name": "千珏",
+  "title": "永猎双子",
+  "sourceSHA256": "bd6adcb9091c3826f690c5305e739efb042afffd0bc8ac939a73d414a6ca7b87",
+  "visible": [
+    "Lamb_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1029239,
+      "sha256": "b13c002dc3be5edaf6a42c9bf061bf6f0cbade4ac06bb78291b4d7b87d346fdd"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1007716,
+      "sha256": "6ca375a48d9d5ff8875003307e1bc318ecb706a17f330f74e0ff6f93bc8bb8bf"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 708288,
+      "sha256": "09ad33a65c395d9e740ed75cb325d6334aa3d292b33b3e185eb8adaf46fbde12"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 695785,
+      "sha256": "bc1ab28959130b8e912f6c5d5cb1472a4b7110fc92f55351c2fd52f2072a0b18"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 693637,
+      "sha256": "8ea2a610571736a8b55b169de9683c8cce520a40d3c03b691a8302387ba180ca"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 639716,
+      "sha256": "3d15dd21065b7806b779c910aeff7db48de986eae07eb847565d3b21ff2a4721"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 626324,
+      "sha256": "243b7e8c607fb241a8bad3a48d849935f2aecb0c2a65e2317d5c593768fdc286"
+    }
+  }
+}

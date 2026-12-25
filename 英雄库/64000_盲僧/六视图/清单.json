@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "64000",
+  "name": "李青",
+  "title": "盲僧",
+  "sourceSHA256": "583415a11454aedd1e81885f13e27d2b77a3aa5b66e06372a3cf03329fdad2dc",
+  "visible": [
+    "Body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1057811,
+      "sha256": "e100e6d81fdad31deb3b44acd468579dab22b6b8c924f072384c08c81872ea49"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 923156,
+      "sha256": "b5c22d3ca01960b3466c11efac4e8061a5c7b7ef1cdd39c71a130f9a67f966a7"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 740853,
+      "sha256": "713f049cdf1e55adfb71a5678f66cacd62e24ede03e40dc63d4311aa3aa16823"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 752540,
+      "sha256": "d13f45468c33fe22699e4156b8862326a14373ef09cae6d9d87d3da9c528eaa5"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 460323,
+      "sha256": "07e73b7728e6f4b967e7d2afc0259074ba157d7f367bddbc7b9810ea02d662c0"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 332396,
+      "sha256": "2d81968576543419e9fdb7ff6b65127770fe9a4ec6fe5f0cc9caee64e0020e18"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 463599,
+      "sha256": "d6939882adb013aa3fd5b812380ebd860948ba537b5f7bf778ed3f7888281723"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "82000",
+  "name": "莫德凯撒",
+  "title": "铁铠冥魂",
+  "sourceSHA256": "4d43e8c3693e6093c0b3cdebe0d9ceb3aafb7de9595507c12645235687e039be",
+  "visible": [
+    "Head",
+    "Mace",
+    "Mordekaiser_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 860509,
+      "sha256": "9b69e395d8dde0c48ba4cb3b2a1fa36b8aef751adafd5faf0f5e066a3f8c85ed"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 773459,
+      "sha256": "9e8afbac49a5fe2f4497b67f76e660d7737814336ca463b3c9e3abca0cb7ffe0"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 703947,
+      "sha256": "5c3b37e50ad03425a963a18c8021f985b15017c562a37f3cc74ba36ac71b9d6b"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 702208,
+      "sha256": "f27f000b1475b706bdfb3ebee6e08de40626627a7d3f2278a931c016a0c8d882"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 768636,
+      "sha256": "38aff735e41d3d10637b783651d94817d483ff26799c14710d428f34c6c93d77"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 686521,
+      "sha256": "02bb8ea89f40f4c0789e3fcdb4866b46b5aef63a321c04890209b3651aa00b41"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 524088,
+      "sha256": "ec007b9b765df52407193054bcf18ce95cdfbabd57ec49b684952ca08294981c"
+    }
+  }
+}

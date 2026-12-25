@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "145000",
+  "name": "卡莎",
+  "title": "虚空之女",
+  "sourceSHA256": "6a185a864246dd6c36f920c32a8e3f60bac8eb65328071f710b6f27ae158ee85",
+  "visible": [
+    "Kaisa_Body_Mat",
+    "Kaisa_Chest_Mat",
+    "Kaisa_Membrane_Mat",
+    "Kaisa_Q1_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 904763,
+      "sha256": "3b13abcc489a7e637b2e8b8effb50742cab61534cf0fbe593d6188c5e6c66413"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 719879,
+      "sha256": "d26527119c6f23711417ead9a0b2b16056ab1f16b85863013607fd023ba825f2"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 627221,
+      "sha256": "9aab35d70013372f77395896fa84290f33fde9e33afbd2052627742a5addf74b"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 643930,
+      "sha256": "e1105c7f346b1663c5ca35029a59121697bcdd61f02035a90a2fed96b2a69de1"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 586095,
+      "sha256": "343bd7c982e132ecdfa3b428cee344f5508ec3027344301731ec025d28ac4e8b"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 403249,
+      "sha256": "31f1b8fcd275aeb186ea9c7ef9b9c8a0df1dcff0fe0132f5427f4ead2c5ebaf0"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 462907,
+      "sha256": "8ab3c939349efc0bf5bda8848b1eebde2466666bd783a9df16d5ee9a66be2774"
+    }
+  }
+}

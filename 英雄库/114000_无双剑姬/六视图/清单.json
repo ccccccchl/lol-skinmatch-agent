@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "114000",
+  "name": "菲奥娜",
+  "title": "无双剑姬",
+  "sourceSHA256": "9fc4b4aa7598a74b6a8a7db2ba67d46db61118cc9ec97ad8e7d2840d9c74507d",
+  "visible": [
+    "Fiora_Base_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 902723,
+      "sha256": "87bc8e629d988197b2e697d0dd3c0b564d06bafc9254fa45ea05bcb5c72df91c"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 873047,
+      "sha256": "442123f9b8a5eff74d6cbd509ff3a1b7dbd343894414f2bc2d8cd9ae0471067f"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 491947,
+      "sha256": "9495d5a740bba3e2bfcb91c7c20a060d269210fc46875eb7dc936acb7e64cc2d"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 482213,
+      "sha256": "d44e94ceba8570bdc5f6e5fe786d7cf61452253aa58334ec0f533fc6a8baa9c3"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 377845,
+      "sha256": "f4f00eb06670c1a6beea5044cc66ade5123cc5d1b9c8c6d04c5b1548f9eb4dcb"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 335747,
+      "sha256": "c7e4c4e3904b6d1b2587c6b32f046440cef6fc292bbec099d2b94a056b70b2a7"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 437870,
+      "sha256": "aafe3bf7eac25070ce94cf07f872ec4abd6440fdf9f49975d0e659d9d1049bbd"
+    }
+  }
+}

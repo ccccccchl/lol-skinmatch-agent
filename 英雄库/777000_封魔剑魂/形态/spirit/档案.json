@@ -1,0 +1,617 @@
+{
+  "skinId": "777000",
+  "slug": "yone",
+  "title": "封魔剑魂",
+  "name": "永恩",
+  "url": "https://3d.buguoguo.cn/model-viewer?id=777000",
+  "assetKind": "pose",
+  "formKey": "spirit",
+  "formName": "离体灵体",
+  "siteLabel": "Spell3_Run01",
+  "pose": {
+    "animation": "Spell3_Run01",
+    "seconds": 0.41,
+    "label": "Spell3_Run01  ·  0.41 s",
+    "note": "灵体奔跑，刀光与归体特效见原片"
+  },
+  "model": {
+    "meshes": 1,
+    "materials": 13,
+    "images": 6,
+    "textures": 6,
+    "skins": 1,
+    "animations": 91,
+    "animationNames": [
+      "Idle1_Base",
+      "Attack2Base",
+      "yone_walk01_toidle_var01",
+      "Run_Base",
+      "Attack3Base",
+      "Attack4Base",
+      "Spell1_Dash",
+      "Death",
+      "Run_Fast",
+      "Spell2",
+      "Spell1C_In",
+      "Channel_Loop",
+      "Channel_In",
+      "Joke_In",
+      "Taunt_In",
+      "Laugh_In",
+      "Recall",
+      "Dance_In",
+      "Run_Homeguard",
+      "Attack1Base",
+      "Spell3_Dash",
+      "Spell3_Out",
+      "Attack_Fast1_Start",
+      "Attack_Fast2_Start",
+      "Attack_Fast3_Start",
+      "Attack_Fast4_Start",
+      "Attack_Fast1_ToRun",
+      "Attack_Fast1_Hit",
+      "Attack_Fast2_ToRun",
+      "Attack_Fast2_Hit",
+      "Attack_Fast3_Hit",
+      "Attack_Fast3_ToRun",
+      "Attack_Fast4_Hit",
+      "Attack_Fast4_ToRun",
+      "Attack1_ToIdle",
+      "Attack1_Torun",
+      "Attack2_ToIdle",
+      "Attack2_Torun",
+      "Attack3_ToIdle",
+      "attack3_toRun",
+      "Attack4_ToIdle",
+      "attack4_toRun",
+      "TURN_Walk01_0",
+      "TURN_Walk01_90",
+      "TURN_Walk01_-90",
+      "idle1_tosheath_in",
+      "idle1_tosheath_loop",
+      "Spell2_ToIdle",
+      "Spell2_ToRun",
+      "Spell1C_ToIdle",
+      "Spell1C_ToWalk_0",
+      "spell1a_toidle",
+      "spell1a_torun",
+      "Spell3_BodyIn",
+      "Spell3_BodyLoop",
+      "Spell1A_01",
+      "Spell1A_02",
+      "Spell1C_Dash",
+      "Spell1C_Out",
+      "Spell1B_01",
+      "Spell1B_02",
+      "Spell1B_ToIdle",
+      "spell1b_torun",
+      "Spell3_Spirit",
+      "Spell4",
+      "Spell4_Out",
+      "Spell3_Run01",
+      "Spell4_ToIdle",
+      "Spell4_ToRun",
+      "Spell3_End1",
+      "Spell3_End2",
+      "Spell3_SpiritIn_ToIdle",
+      "Spell3_spiritIn_ToRun",
+      "Spell3_Out_toIdle",
+      "spell3_out_towalk",
+      "Spell1C_ToWalk_90",
+      "Spell1C_ToWalk_-90",
+      "Dance_Loop",
+      "Run_Homeguard_ToIdle",
+      "Run_Homeguard_IN",
+      "Run_Homeguard_ToWalk",
+      "yone_run01_toidle",
+      "Spell4_Out_Moving",
+      "Laugh_Loop",
+      "Respawn",
+      "Recall_Winddown",
+      "Taunt_loop",
+      "Joke_Loop",
+      "attack_fast_toidle",
+      "Idle1_toRunFast",
+      "idle1_tosheath_torunfast"
+    ],
+    "materialNames": [
+      "GhostKatana",
+      "Skirt",
+      "Skirt_Inner",
+      "Sheath",
+      "Body",
+      "Katana",
+      "Katana_Smear",
+      "GhostKatana_Smear",
+      "Azakana",
+      "Sushi",
+      "Fish",
+      "Instrument",
+      "Bow_Smear"
+    ],
+    "siteParts": [
+      {
+        "name": "Azakana",
+        "visible": false
+      },
+      {
+        "name": "Body",
+        "visible": true
+      },
+      {
+        "name": "Bow_Smear",
+        "visible": false
+      },
+      {
+        "name": "Fish",
+        "visible": false
+      },
+      {
+        "name": "GhostKatana",
+        "visible": true
+      },
+      {
+        "name": "GhostKatana_Smear",
+        "visible": true
+      },
+      {
+        "name": "Instrument",
+        "visible": false
+      },
+      {
+        "name": "Katana",
+        "visible": true
+      },
+      {
+        "name": "Katana_Smear",
+        "visible": true
+      },
+      {
+        "name": "Sheath",
+        "visible": true
+      },
+      {
+        "name": "Skirt",
+        "visible": true
+      },
+      {
+        "name": "Skirt_Inner",
+        "visible": true
+      },
+      {
+        "name": "Sushi",
+        "visible": false
+      }
+    ],
+    "partsVerified": true,
+    "original": "封魔剑魂.glb",
+    "source": "卡达完整文件 全部动画",
+    "removeHiddenMeshes": false,
+    "note": "GLB 不保证包含网页运行时的粒子特效，需结合视频核对",
+    "file": "../../完整模型.glb",
+    "sha256": "4f8fe2376d61bd38f9bb9fab1fa94f795e08ce3ade49a7b368388106a4fedd61",
+    "bytes": 24906700,
+    "time": "2026-12-23T17:51:26"
+  },
+  "clips": [
+    {
+      "name": "Spell3 Body",
+      "tag": "",
+      "fx": false,
+      "group": true,
+      "original": "封魔剑魂.mp4",
+      "seconds": 2.73,
+      "selected": "Spell3 Body\n·\nSpell3 Body In",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 2.75,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 41,
+      "file": "动作/087_Spell3 Body.mp4",
+      "sha256": "e6c15a32587943ad84862ad4c131032b233a34308ad7bb1eae38acd9e20c7aef",
+      "bytes": 895194,
+      "time": "2026-12-23T20:46:33",
+      "sourceIndex": 87,
+      "sourceFile": "动作/087_Spell3 Body.mp4"
+    },
+    {
+      "name": "Spell3 Body In",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 0.73,
+      "selected": "Spell3 Body In",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.75,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 11,
+      "file": "动作/088_Spell3 Body In.mp4",
+      "sha256": "004e523db1dec6695d0044349f1d93411f998878db9932ee975231e69cccb1ac",
+      "bytes": 506597,
+      "time": "2026-12-23T20:46:36",
+      "sourceIndex": 88,
+      "sourceFile": "动作/088_Spell3 Body In.mp4"
+    },
+    {
+      "name": "Spell3 Body Loop",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 2.0,
+      "selected": "Spell3 Body Loop",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 2.0,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 30,
+      "file": "动作/089_Spell3 Body Loop.mp4",
+      "sha256": "92a102415837aa05666eea11371322304a3322b31f077c2b6c90e3448f0d02e4",
+      "bytes": 363178,
+      "time": "2026-12-23T20:46:40",
+      "sourceIndex": 89,
+      "sourceFile": "动作/089_Spell3 Body Loop.mp4"
+    },
+    {
+      "name": "Spell3 Dash",
+      "tag": "",
+      "fx": true,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 0.07,
+      "selected": "Spell3 Dash",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.08,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 1,
+      "file": "动作/090_Spell3 Dash.mp4",
+      "sha256": "4edeeeb5a9aa4ba0221af4f96bf0011202cc086eb60810433568119ef0fef838",
+      "bytes": 29222,
+      "time": "2026-12-23T20:46:43",
+      "sourceIndex": 90,
+      "sourceFile": "动作/090_Spell3 Dash.mp4"
+    },
+    {
+      "name": "Spell3 End",
+      "tag": "",
+      "fx": false,
+      "group": true,
+      "original": "封魔剑魂.mp4",
+      "seconds": 1.23,
+      "selected": "Spell3 End\n·\nSpell3 End2",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.23,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 19,
+      "file": "动作/091_Spell3 End.mp4",
+      "sha256": "cb8c8c0e89a22c73ed394c0b50bf6297c99d59ec8267bb972bd427138ad931f9",
+      "bytes": 724178,
+      "time": "2026-12-23T20:46:44",
+      "sourceIndex": 91,
+      "sourceFile": "动作/091_Spell3 End.mp4"
+    },
+    {
+      "name": "Spell3 End1",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 0.07,
+      "selected": "Spell3 End1",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.08,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 1,
+      "file": "动作/092_Spell3 End1.mp4",
+      "sha256": "d8ff7bd2c58818e235bbacc67396020125e798e7a84d1b875f16c653c0fb0157",
+      "bytes": 29841,
+      "time": "2026-12-23T20:46:46",
+      "sourceIndex": 92,
+      "sourceFile": "动作/092_Spell3 End1.mp4"
+    },
+    {
+      "name": "Spell3 End2",
+      "tag": "",
+      "fx": true,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 1.17,
+      "selected": "Spell3 End2",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.17,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 18,
+      "file": "动作/093_Spell3 End2.mp4",
+      "sha256": "190ba18ffad0b63f0939841e6b37bc4a1955857c1f8565c6e68b9a0b2c5c5c87",
+      "bytes": 604331,
+      "time": "2026-12-23T20:46:48",
+      "sourceIndex": 93,
+      "sourceFile": "动作/093_Spell3 End2.mp4"
+    },
+    {
+      "name": "Spell3 Out",
+      "tag": "",
+      "fx": true,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 0.17,
+      "selected": "Spell3 Out",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.18,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 3,
+      "file": "动作/094_Spell3 Out.mp4",
+      "sha256": "2d345541c3c72ab0c4337bdb999da064f30e53278e8380e310c11745ecc40670",
+      "bytes": 150938,
+      "time": "2026-12-23T20:46:51",
+      "sourceIndex": 94,
+      "sourceFile": "动作/094_Spell3 Out.mp4"
+    },
+    {
+      "name": "Spell3 Out To Idle",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 1.4,
+      "selected": "Spell3 Out To Idle",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.42,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 21,
+      "file": "动作/095_Spell3 Out To Idle.mp4",
+      "sha256": "1466f4cc8e999b932fc606f5eeb41da94161dbc3eaf2e6c3cb26f7e7aa61d234",
+      "bytes": 864953,
+      "time": "2026-12-23T20:46:54",
+      "sourceIndex": 95,
+      "sourceFile": "动作/095_Spell3 Out To Idle.mp4"
+    },
+    {
+      "name": "Spell3 Out Towalk",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 2.29,
+      "selected": "Spell3 Out Towalk",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 620,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 2.3,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 35,
+      "file": "动作/096_Spell3 Out Towalk.mp4",
+      "sha256": "e4f2af64fc2f4903901e564ce95576e65e508592d30795f76e96ef5695d718bf",
+      "bytes": 1233923,
+      "time": "2026-12-23T20:47:00",
+      "sourceIndex": 96,
+      "sourceFile": "动作/096_Spell3 Out Towalk.mp4"
+    },
+    {
+      "name": "Spell3 Run01",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 0.8,
+      "selected": "Spell3 Run01",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.82,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 12,
+      "file": "动作/097_Spell3 Run01.mp4",
+      "sha256": "b979f98875499a79bd5db076a6aa95082696d63dd80de12e95e4e788f62089f1",
+      "bytes": 579624,
+      "time": "2026-12-23T20:47:03",
+      "sourceIndex": 97,
+      "sourceFile": "动作/097_Spell3 Run01.mp4"
+    },
+    {
+      "name": "Spell3 Spirit",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 0.17,
+      "selected": "Spell3 Spirit",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.18,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 3,
+      "file": "动作/098_Spell3 Spirit.mp4",
+      "sha256": "4392a42e8a40c8b332fb404553eff6833fc5fab26489edc77ce313fcc45aa5ef",
+      "bytes": 93704,
+      "time": "2026-12-23T20:47:04",
+      "sourceIndex": 98,
+      "sourceFile": "动作/098_Spell3 Spirit.mp4"
+    },
+    {
+      "name": "Spell3 Spirit In To Idle",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 3.33,
+      "selected": "Spell3 Spirit In To Idle",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 3.33,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 50,
+      "file": "动作/099_Spell3 Spirit In To Idle.mp4",
+      "sha256": "89dcb0dcad6289692a8c013d77353fb987e93fa56f36942991bd87b368a5bad3",
+      "bytes": 1544059,
+      "time": "2026-12-23T20:47:08",
+      "sourceIndex": 99,
+      "sourceFile": "动作/099_Spell3 Spirit In To Idle.mp4"
+    },
+    {
+      "name": "Spell3 Spirit In To Run",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "封魔剑魂.mp4",
+      "seconds": 0.8,
+      "selected": "Spell3 Spirit In To Run",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.82,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 12,
+      "file": "动作/100_Spell3 Spirit In To Run.mp4",
+      "sha256": "1ea7d8845ca399069cae28d7eeeb783d39336aa8ba3eea2ee60dac1b1d0a22b9",
+      "bytes": 542150,
+      "time": "2026-12-23T20:47:11",
+      "sourceIndex": 100,
+      "sourceFile": "动作/100_Spell3 Spirit In To Run.mp4"
+    }
+  ],
+  "sourceArchive": "../../档案.json",
+  "sourceSiteParts": [
+    {
+      "name": "Azakana",
+      "visible": false
+    },
+    {
+      "name": "Body",
+      "visible": true
+    },
+    {
+      "name": "Bow_Smear",
+      "visible": false
+    },
+    {
+      "name": "Fish",
+      "visible": false
+    },
+    {
+      "name": "GhostKatana",
+      "visible": true
+    },
+    {
+      "name": "GhostKatana_Smear",
+      "visible": true
+    },
+    {
+      "name": "Instrument",
+      "visible": false
+    },
+    {
+      "name": "Katana",
+      "visible": true
+    },
+    {
+      "name": "Katana_Smear",
+      "visible": true
+    },
+    {
+      "name": "Sheath",
+      "visible": true
+    },
+    {
+      "name": "Skirt",
+      "visible": true
+    },
+    {
+      "name": "Skirt_Inner",
+      "visible": true
+    },
+    {
+      "name": "Sushi",
+      "visible": false
+    }
+  ]
+}

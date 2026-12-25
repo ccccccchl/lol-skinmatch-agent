@@ -1,0 +1,4 @@
+interface:
+  display_name: "英雄原皮采集与验证"
+  short_description: "采集卡达原皮模型和全动作视频，从 GLB 生成正交六视图并核验素材"
+  default_prompt: "用 $lol-hero-library 检查指定英雄的原皮模型、六视图和动作视频，列出缺项及待复核内容。"

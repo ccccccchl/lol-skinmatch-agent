@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "161000",
+  "name": "维克兹",
+  "title": "虚空之眼",
+  "sourceSHA256": "caf6f5829353930b504cd63a7c17cc2f23f8ef60f8976c6fee6e4e6c1dbe8f54",
+  "visible": [
+    "Velkoz_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 490350,
+      "sha256": "5ead125047757bb165842c41ac5976e84dca9588b4a33c1d5235b9662aa51d19"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 424282,
+      "sha256": "0e16b8b8dbf2e8b64f86415f4c49d89769dc76446a9651060ba98b1a1fa16d80"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 400736,
+      "sha256": "bfea94d81f4f90063d76f939c5bbf27ac4c30e7813b93ab6366faaa12a066901"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 410055,
+      "sha256": "6553e29d6975d1176c8caebdb66d597488b76c9bb2013402f68d5813ad6fed57"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 478872,
+      "sha256": "528155a982ba95d29d45b63439351b2f3dd2aaef80d8a07c050ee596fac846ff"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 372647,
+      "sha256": "6aca1d107b107c9246c1c6738aaceb3e94d281ed6d0a8183cff8133186445de1"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 317231,
+      "sha256": "131bc8833542eda79edcb1587807fc29be576adb91f6b64c1b1d69913cfe43db"
+    }
+  }
+}

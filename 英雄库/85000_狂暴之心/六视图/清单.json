@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "85000",
+  "name": "凯南",
+  "title": "狂暴之心",
+  "sourceSHA256": "e9be57cd5ac0b1caf1ffe6516a529a5070815887f29296bafafcb6dcafa4a2f9",
+  "visible": [
+    "Kennen_Base_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 865783,
+      "sha256": "71a1b222a579c7bc1d14694789163d854143b6c2277842f1981ea42d3434140d"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 750340,
+      "sha256": "2c6cec2be2907443f5237a709f18016480bf9cd1b8c166aac5a5223b29795c31"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 528860,
+      "sha256": "c736db1870fc796970e4cb1acf5a363077430239bef95ad6a8b93b6bdef184c2"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 531173,
+      "sha256": "7fa7bc8f17fba9b8af645475b99aefb8f808a0f6b6e0c07b818c51bad6f10bd9"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 518293,
+      "sha256": "6cfa0dcea8537b381fcd361291b355c6bdb86bc9d330114fd9de88c88ea41a79"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 293420,
+      "sha256": "6220a0fda04b9b763c5dc5f2c061140315662335b31b6fb02c6fb841917001e5"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 439667,
+      "sha256": "68e2cc19d043917a71f0cb39f1d7d8478f27f7d11df1e4f5040b6bc7075ca6ba"
+    }
+  }
+}

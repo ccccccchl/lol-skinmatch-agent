@@ -1,0 +1,15 @@
+﻿英雄,形态,未关联动作号,入口,相同选中链,相同候选,参照动作号,参照事件非定论,证据限定
+伊泽瑞尔,base,v048,Spell3 Generic,Spell3 Generic,Spell3_Generic,v035,E1,仅有片名或候选链，未确认对应的技能阶段。
+凯尔,base,v092,Spell3 L,Spell3 L,Spell3_L,v091,E2,仅有片名或候选链，未确认对应的技能阶段。
+凯尔,stage1,stage1.v092,Spell3 L,Spell3 L,Spell3_L,stage1.v091,E2,仅有片名或候选链，未确认对应的技能阶段。
+凯尔,stage2,stage2.v092,Spell3 L,Spell3 L,Spell3_L,stage2.v091,E2,仅有片名或候选链，未确认对应的技能阶段。
+凯尔,stage3,stage3.v092,Spell3 L,Spell3 L,Spell3_L,stage3.v091,E2,仅有片名或候选链，未确认对应的技能阶段。
+厄加特,base,v100,Spell4 Parallel,Spell4 Parallel → Spell4 Intro Ub,Spell4_Intro_Ub,v089,R1,实际选中链为 Spell4 Parallel → Spell4 Intro Ub。仅有片名或候选链，未确认对应的技能阶段。
+塞拉斯,base,v053,Spell1 Cast,Spell1 Cast,Spell1_Cast,v052,Q1,仅有片名或候选链，未确认对应的技能阶段。
+提莫,base,v064,Spell4 In,Spell4 In,Spell4_In,v056,R1,仅有片名或候选链，未确认对应的技能阶段。
+瑟提,base,v063,Spell2 BASE,Spell2 BASE,Spell2_BASE,v062,W1,仅有片名或候选链，未确认对应的技能阶段。
+米利欧,base,v047,Spell1 Hit,Spell1 Hit,Spell1_Hit,v040,Q1,仅有片名或候选链，未确认对应的技能阶段。
+莎弥拉,base,v106,Spell2 Out,Spell2 Out → Spell2 Into Idle,Spell2_Into_Idle,v096,W1,实际选中链为 Spell2 Out → Spell2 Into Idle。仅有片名或候选链，未确认对应的技能阶段。
+贝蕾亚,base,v089,Spell1 Short,Spell1 Short,spell1_short,v079,Q1,仅有片名或候选链，未确认对应的技能阶段。
+贝蕾亚,frenzy,frenzy.v089,Spell1 Short,Spell1 Short,spell1_short,frenzy.v079,Q1,仅有片名或候选链，未确认对应的技能阶段。
+阿狸,base,v057,Spell3 East,Spell3 East,Spell3_East,v056,E1,仅有片名或候选链，未确认对应的技能阶段。

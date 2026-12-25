@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "62000",
+  "name": "孙悟空",
+  "title": "齐天大圣",
+  "sourceSHA256": "8182d531c7518990c96910d0406e1192956ffb9a8dbb912759332daa51748056",
+  "visible": [
+    "riotRig:MAT_monkeyking"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1149018,
+      "sha256": "dd0aa99f011ed9db6db6dd28f28bc2682062588eef3758517f2429edf5844ee7"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1119932,
+      "sha256": "95290c15a98e3783cb74cb168e87f35982e2c45613464f9cb5c345cf504fa263"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 888614,
+      "sha256": "aba2705a6e439a3484dd64815f2ac113dcc26b500cbb7dccfc9f9428730f7eb1"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1039010,
+      "sha256": "bb5b0f2a6c77888206c8b65c3639d8353acb5cbe4635cd78fbab7bed8a743eab"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1261726,
+      "sha256": "864eee8bcd281b2f63fc654c9388e5ff4fb793a8e7e44cc7174a8222d9a81abf"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 796006,
+      "sha256": "25f149a0a3597c41e189f23f39243d07114b4a99e6acb8ac0cfaa0e6295fc3fc"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 705449,
+      "sha256": "065d9d6a6709ad4597583551291b91842fe2a33fed7a4df5664fc80f832f70b3"
+    }
+  }
+}

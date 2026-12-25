@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "19000",
+  "name": "沃里克",
+  "title": "祖安怒兽",
+  "sourceSHA256": "375d2c59c5e5e655961597c1ce1dcd2de7cd0d522e7d3d14c1dcaeac35c90895",
+  "visible": [
+    "Warwick_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 937756,
+      "sha256": "3b88773f68e9a3077ee92aba06a0a28f366331735a1f1ff0b105dd17636676fb"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 889351,
+      "sha256": "39b1b48346bf7677ea9d85aba678a675bb01a71e7bcf19efb1b6ae5f749b0cce"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 824196,
+      "sha256": "f8f34cb960d567435a7e61b6bc1537fcfbf4477a10f740a784fe2ddf4c348fbf"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 863361,
+      "sha256": "a1e68ecffd527b976c3bfdc50be2ecfa76cb4c1c1abf8ef678a26d3af3175483"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 851032,
+      "sha256": "2002a5b4ec77f6155a531803a0a9cb3f0ec6727581dbf8f7ab180c6dc00b00d5"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 719857,
+      "sha256": "7f06a276cf6d44bb2c1de1d916f02f6bb547a51f7f5c773e0bea6a3b6a862c4a"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 580285,
+      "sha256": "fe9a352820aa49eaab80672513540255d348c0eb7c3c36f52ab7b18e3ae2d452"
+    }
+  }
+}

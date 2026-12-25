@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "800000",
+  "name": "梅尔",
+  "title": "流光镜影",
+  "sourceSHA256": "cbbaf3ce4568d36a7883cffd4ca16308de33402c9655e4c6a514964796632a3a",
+  "visible": [
+    "Body",
+    "Dress",
+    "Sleeve"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1187330,
+      "sha256": "6bc25b688dd3448c1f48c84f4f20f996eb9d56d8f78150b6086f4723f60b160c"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1245230,
+      "sha256": "ebf119f365344178abb730f3f3c31e40510379928fc9780090c1481f588f8b2e"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 914077,
+      "sha256": "0a4feee53838a7eaa31360f165d83372fcabb2c187714ef8b06e44dcd761a43c"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 900460,
+      "sha256": "3cdb4d5e3657e0f496cb446fedbcc34b4aa1f0267be1fd0ce2c6ebe5f7fc9e18"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1454641,
+      "sha256": "89ad0ad04c4e1dea4c7ae7913c09fa40a3c4be04af52b23c4e42a248083f9703"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 745203,
+      "sha256": "d23524e0894dd34ae629d27851f50b25b3e36b68ca422828093917fbfe6f5489"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 757146,
+      "sha256": "b3c7974b2f99dd49fb288196de61e8e3bec20a0dc0f9fac0dd9ad85fafe54f4b"
+    }
+  }
+}

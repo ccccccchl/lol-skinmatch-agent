@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "104000",
+  "name": "格雷福斯",
+  "title": "法外狂徒",
+  "sourceSHA256": "9e3e9940186de31c54b1d99a73059433e74d73d72c8a3e1934e1760ecf5d0eab",
+  "visible": [
+    "MAT_gunslinger_base3"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 722661,
+      "sha256": "106d51ca0109abcb85659ee46584c5e8dabecdcd23341127389a621d265ed48b"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 686048,
+      "sha256": "7dff3bf9ba53eefdff08f72cdf5dcd7427e1121e9c1b691f401469d5d4b5a3a6"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 349820,
+      "sha256": "69ee6b9b061dbb139da33e9b791d07d50db33a136e8ef98383a771a8032272f2"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 361233,
+      "sha256": "91ee801e631335958a0ab3403970dcc3706048bdf8dca612c5a63218825e59bd"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 506995,
+      "sha256": "2d225dd1cb849bb1fc80f5ba253d8d359527b6bf83bd7a4fe20c1196729f9e4b"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 337778,
+      "sha256": "42dd88bf0744a7b8dd3cecc481990aedb1da4640a545def6d8744e19cf8a7cbd"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 362254,
+      "sha256": "61118f12bf378afaa2df7523f07662edc3dacf0bdd2a99113795dea42a7de4d0"
+    }
+  }
+}

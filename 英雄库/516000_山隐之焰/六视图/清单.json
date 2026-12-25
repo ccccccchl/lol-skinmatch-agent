@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "516000",
+  "name": "奥恩",
+  "title": "山隐之焰",
+  "sourceSHA256": "71750baed5890cc52c56da854572ce61a08e528043f239a3c44b228da9fe1908",
+  "visible": [
+    "Ornn_Base_Anvil_Mat",
+    "Ornn_Base_Hammer_Mat",
+    "Ornn_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1309470,
+      "sha256": "a691fb5642c202ba6b73898b893fc09ed8c813127c22bd4583d7cec81dd85533"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1208709,
+      "sha256": "44097fb7173baa08c35cd5d6f1ba037fead1822bae5f1169901deb6c4c21fc0c"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 626233,
+      "sha256": "4c99add5350c3c6e487a63c75511128da9cf2c6395b73e40fa3f0900e5920106"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 657266,
+      "sha256": "41dd6c0c47f57d7900e5565db990ad177d606a2a93f80349277daa3a8f158643"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 967920,
+      "sha256": "901eef6b5edffc7fb55a9b96377a8ef8dc5980d920e0d2d2bae9047974bbcf36"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 797358,
+      "sha256": "0418ccbd06df414acbc72baa25fcc61de54023b575d146a85b39682312f768cd"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 599212,
+      "sha256": "4ec3f1899a736d1d6de055e3a7778b4d01adc9266afbc393d16d108e37adfcca"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "72000",
+  "name": "斯卡纳",
+  "title": "上古领主",
+  "sourceSHA256": "ab768f26a6debb614b04d27bb65595f922028b87845183915f9d5df3de2eda71",
+  "visible": [
+    "Body",
+    "Claws"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 402430,
+      "sha256": "d7b8097122bd6d59d8e57373de7e2da461b3f79ee4d92e4dbb9d7d1d62742027"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 396111,
+      "sha256": "96f9e2e2ccb920238a4b47e4c434a5ee50271767d74fd1c82ed0581aed5d662e"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 463971,
+      "sha256": "53067c981b924e0e63e72852c8d931a624d17c4b9a1b0d58f539ff1b15c06476"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 463157,
+      "sha256": "f56029753fafc180a984ddbaa9552d60684d0860d72b83ecb2414b5a1437f373"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1212389,
+      "sha256": "41382aa039ca41030d53fc1efae01db6c434ba1049fce47841ad425bf94c01a8"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 1066114,
+      "sha256": "480f775cdf31a7acabd9c36fa2ec5c8b7a104c1e9a999a97250a4e47a4f09f00"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 443555,
+      "sha256": "65dcee8d0ac963a83ad0ab21ca64f2c8e7c6792f961e09b890913978c5921bae"
+    }
+  }
+}

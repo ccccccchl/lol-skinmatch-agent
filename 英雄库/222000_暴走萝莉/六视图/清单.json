@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "222000",
+  "name": "金克丝",
+  "title": "暴走萝莉",
+  "sourceSHA256": "8fa32fadf4800f6a3ed1e06d13d0f78e620384994248b1ca9de772dc7a62bcc6",
+  "visible": [
+    "Jinx_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 857481,
+      "sha256": "650931c0555cf94429d66701aaadaf21cf95da50e422910861b65c1484aa1033"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 819199,
+      "sha256": "b34f07ad282791ec119c842a4c37ce024c23f65f2bb0292ff1c2a545eb44a1fd"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 835228,
+      "sha256": "1442a56d3486685dbaa647f6114371b77d070aea28703eaa4444544eb489278d"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 834985,
+      "sha256": "e5a307c4ad2fb63f34eb4ec6edeb0bf01c8179ff8d4cef9f2d75a5b32710b418"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 607692,
+      "sha256": "3510f69f3b01b092d7da70cb4ec252721b22d7fa7f08ef67fcedf4ace30adaa2"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 528491,
+      "sha256": "1c034baa671d512089b75627c882486730c47939c2b89cc36ead51b886f51854"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 536627,
+      "sha256": "132d5518610e4651b52ff3c54aa30056bd49e74e12b41c841469ef62bc5f607a"
+    }
+  }
+}

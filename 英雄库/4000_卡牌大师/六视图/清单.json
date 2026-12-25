@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "4000",
+  "name": "崔斯特",
+  "title": "卡牌大师",
+  "sourceSHA256": "83787e30ade5131e5add53573d4ea9b194a8e18bf855833c7eb1ba859ce1e5e4",
+  "visible": [
+    "tw"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1078438,
+      "sha256": "94310bf43b20b8df31a564e021e99cf503b044cd3838c6fa96e92f39c5676d74"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 905436,
+      "sha256": "5baf73e251bb5e53befcd76a5de117c379ddfe26cebf217b558fb8491c80a673"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 557684,
+      "sha256": "ddb820a7606ffc7bdfbdb1fb4ca80f5f86550340f62738bcda8af7cf3a26f88e"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 554252,
+      "sha256": "df0e5f94dffa8309cb863d72c0e16950b23d72b7e7e0b0b82d589720a942fa95"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 417746,
+      "sha256": "232df402443210014e2c5ac66de58ccf4b9225562102cf5326d7c39695e8c544"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 296374,
+      "sha256": "7d184aa8d2d226fe8d7508c6dfa97c4109688479949e1e65553652bd515097c3"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 464418,
+      "sha256": "3ee3563e91332bbcf53d2465307c51d60d5374e3556bf899c44ebc2388077f43"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "45000",
+  "name": "维迦",
+  "title": "邪恶小法师",
+  "sourceSHA256": "c43b768767635f0095830ca2ca8a306f3dca7f8a88c0ba12956e5a1d79d2f940",
+  "visible": [
+    "riotRig:MAT_veigar"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 781657,
+      "sha256": "01735e0115b18cc1baca9476cf09d10488d66e0222589170308259ff2fa2d0a1"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 798629,
+      "sha256": "46fc8b2fec86950ea694bf459115adc7fd31acde65713099eeb72869080605ee"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 785061,
+      "sha256": "b9dd0e6c8c0a20d02375cf774ac779d66bb83561df2ed093301afe61ae633476"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 818999,
+      "sha256": "ccbdc3658d96979f2e6ad3436c4855031dd575694af4dbe598f5b08394b965ca"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 683166,
+      "sha256": "436fef22879525fd021426e195b0321e2679a88ec572010480b3fc54fa518b56"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 363996,
+      "sha256": "82aee8581cdfa7db03c4671cf66e8e02b23d0bd236293ba395cf322dabd5cf14"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 538214,
+      "sha256": "1cd838dc5fc7e1e430eade511c06c6f1cd2c2c2e9fa29af177602b940e1ff1c6"
+    }
+  }
+}

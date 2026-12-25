@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "120000",
+  "name": "赫卡里姆",
+  "title": "战争之影",
+  "sourceSHA256": "a87707f5842180c019baef9b3d60a81f5d2110ac3c30ad2a5241667f0fef7221",
+  "visible": [
+    "lambert4"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 759694,
+      "sha256": "b003bca70d2488253fb9e077c66468ace79af0c4f15fb348f82a5930e8f3bb6f"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 724431,
+      "sha256": "5cc2e1d24c0f421bffd1b5fb97fafc82a78d0e4f8054e3dfa2f13e416ae0cef1"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 902686,
+      "sha256": "5017431bfd9e9e127dce19d338ee9ec3375857600126c0874b7b225e98295e16"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 914478,
+      "sha256": "2432c917635b6bab313dff50e218874cd9a165c809aad54a2220d7aab5b5ced7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 729492,
+      "sha256": "f863edaf467fb8ab6316e046e2a6eb9aa5c9f1ff6bd9b4654c3c0b6dade22b4b"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 559004,
+      "sha256": "dba102f1fd580d8fd6085548a76ef98003ae1e3ae3158272898d93ca3da58173"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 548083,
+      "sha256": "f7009aa95417b4ec9f1814e5febb16bf20c4c6d6fb654ba57ad02f9dc4a5f760"
+    }
+  }
+}

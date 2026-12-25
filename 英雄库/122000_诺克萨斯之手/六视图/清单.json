@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "122000",
+  "name": "德莱厄斯",
+  "title": "诺克萨斯之手",
+  "sourceSHA256": "6be5b6bf88cfecd256126f840a2aea30ba5d70f79e2c3b26fac03cd540ba6e89",
+  "visible": [
+    "Darius_TX"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 860641,
+      "sha256": "445c650565cdbf827be742bc9c8866b9b8c284afef473e0ebb79de349bb07a4b"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 684026,
+      "sha256": "3aa725f70a8ac9fcb70b4a7b3187c7436cdf7b0b08d88973fabfc9cd37d1c73e"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 631257,
+      "sha256": "0e6f7e322f62335ccad136f3e6b0d80cfb7e73897f2423b7f40ceb90d38aca1f"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 630466,
+      "sha256": "1557befbc8f9fd9c32ac52d60a352f751955325fcef0388276b4c40957edb299"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 442058,
+      "sha256": "0636e9816004514e014997f8f6353345c957b608fcaed94c6cb7d69c885c5297"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 359892,
+      "sha256": "f3ca35bb99abcbb27c3c887b23cbe2a0f172b1b215761a5d22f718ef3c67f00b"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 423364,
+      "sha256": "e0a7a792162e5dba95ce65fb3e1cebc9ee5d6e42c644b82d08e97358fd9915f7"
+    }
+  }
+}

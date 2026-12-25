@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "44000",
+  "name": "塔里克",
+  "title": "瓦洛兰之盾",
+  "sourceSHA256": "27aa41806c8b624da33161f4aeb6355dd1aef5b4606e51aeb4cd6cdba3e7cfe0",
+  "visible": [
+    "Taric"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1113764,
+      "sha256": "b9dd1173feaa5ad7c892a0ca8dcd74510f35784912569d03b35ed3a21e22c972"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1041003,
+      "sha256": "e37d6d19490d2e3340173758fee6541b4ff37e2ddbac111a9bad1b5bf35ed3bc"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 678602,
+      "sha256": "c8f1c2a2ab1f6b9373de6383a3432c99f6ae00787275b58a8f22bba6b09b0d89"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 669488,
+      "sha256": "b544bfd00454a749bd80e703aebfca37dc453bf6fcead1b64c90ad1dab34e9db"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 988285,
+      "sha256": "cb0256c4cba3956102bc3d47c10e60de71149906e5e2e7e1301c6bbbbb2ed150"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 503264,
+      "sha256": "b9513f5f89dd6bf507197e8db2c3d9187e18341045db0f52dc8a28aa48c59fba"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 640210,
+      "sha256": "93acd5dc791c3464d392aefc4b5e7c13d73289581f06aa3826561dab43f6972a"
+    }
+  }
+}

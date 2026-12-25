@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "12000",
+  "name": "阿利斯塔",
+  "title": "牛头酋长",
+  "sourceSHA256": "b41f87127c427fdedf373a79a660eee1af8b2f9b1fa6c9ee040e3e7d3149618d",
+  "visible": [
+    "Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1175330,
+      "sha256": "0639c4febc564fa9ed9b6a39a51abe464e2a40fe82df44c3b22665d148337aa0"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 990211,
+      "sha256": "286a20a899b700ad833fde50805d5b471ec8c42b8af6f6f47e1d59fc14651900"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 787049,
+      "sha256": "33f381591a6deebb0b4dc8929627106fc33bd77cb834d9d8d2451a2bff1d7a8c"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 803980,
+      "sha256": "aa1d41db886fc7c17013e4703dc8e9d52a57d44aec504a0bc6a6d9633e7a44d6"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1037435,
+      "sha256": "0d7799108f791ba02f9d95faf3ede16c01f6f28aadc1ae34aef911e8984c2019"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 701445,
+      "sha256": "7cebac7231e461fa2ecc10c39484f097544c146b33d07b1195f8392c5aa73eb5"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 663227,
+      "sha256": "1f0c1d1e29f20bc7690614c0df1fa84c70dcbda42015baed7339e51f266d544b"
+    }
+  }
+}

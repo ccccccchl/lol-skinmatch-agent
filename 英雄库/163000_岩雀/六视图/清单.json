@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "163000",
+  "name": "塔莉垭",
+  "title": "岩雀",
+  "sourceSHA256": "a5657cc3b32911fcbd197e287d2b2a61f3a5f7b5a864ff50ea6319c4dce28030",
+  "visible": [
+    "body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 741301,
+      "sha256": "5bbd460099a18083a7a3a0416c1866e6dfbd8422fd1bc0813d377025321d7197"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 744483,
+      "sha256": "0ae26d83176c0f0af13cfe8eed34080ea8b52188d459f3f5f7b4f169e50446e7"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 381625,
+      "sha256": "d0dc1064a752b8a7e79921b4573d1e61b1c4c5889c7ae8c3d494c6aba7211753"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 378752,
+      "sha256": "88a37e33a68902aac00f9b9ea8ec7c05ed4d7b96686d89f0257a5cc454c396f7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 368217,
+      "sha256": "b2b705d4820013128ba9bc1b17dfc7db6d969e2f9b32d9f073b0444ff0512bbc"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 260783,
+      "sha256": "6e8d7dcf9aba71e7e5b52d5b191a913922c71abf6a18da70b44e670fd017386b"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 342798,
+      "sha256": "6166181a484d91ad5b1f514be245a372bbad35e5f9a5a882e603ac9e7888f4e9"
+    }
+  }
+}

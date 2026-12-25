@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "3000",
+  "name": "加里奥",
+  "title": "正义巨像",
+  "sourceSHA256": "5513d1ef87e377c81e29ed1d21290702e5e1165ee2a594d578d5ac94aa644e43",
+  "visible": [
+    "Galio_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1357188,
+      "sha256": "d79bbdbcad9e8d6f59bd4b870d824978ee4a26c22786c5a6af0da11f45a0ad0f"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1167921,
+      "sha256": "f69dbb73c59cc4edcb189a46e44a3bbdeea7edc86b4577cf64488553b195446a"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 732353,
+      "sha256": "83e265d8c4afdbbd354cfc205ed87bf92bea889cb37f48594b216226702f8b81"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 720701,
+      "sha256": "f76f28585482932a580cc5349548df006118c57a406ceaad94736186e6c3deeb"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 710335,
+      "sha256": "1e1c186b83fc592824e78764ca947efb232a8b1eb671d3b36f6a325ee01dfe14"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 511396,
+      "sha256": "eeaefb30b6cca87ff012b9b8f9420969768579f5cdffa3c7eefdc77c66c9824e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 635775,
+      "sha256": "fcb37d00d28cf549d664a70f80e1652bcaadf83be3f822bec5a3e1bb40eef299"
+    }
+  }
+}

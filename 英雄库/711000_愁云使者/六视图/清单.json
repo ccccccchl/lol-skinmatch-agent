@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "711000",
+  "name": "薇古丝",
+  "title": "愁云使者",
+  "sourceSHA256": "2d7e392958a7aa6096f468d9357f3f128c4557ca0e65ce08f420fe2610c4132c",
+  "visible": [
+    "Body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1263088,
+      "sha256": "d7aeb859762eab6c34bb93cb3e8c71918b6829ad23d02095673a4c272edb89de"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1056805,
+      "sha256": "35e86b640f77dcf77ec7d0bad7312485c9642c4e7b031b3d9d22437252136c58"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 791117,
+      "sha256": "5155f112930d86c8f0376376713041a0f8516f4e2e38ac8e09aa957b3c1e2556"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 779839,
+      "sha256": "24bdd89b616758e7e5b188c4a61975b034ec454a6bf925fc610d70a0de1930c4"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 847965,
+      "sha256": "a748b84bedd3ed18c7fce2d1bf8f7efbfb1377c26d82cfbc5f5b3664ccc37d0e"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 656428,
+      "sha256": "3cfb85284b69cd215ab1f81a8a22817feb0835a6787826699787eb6bf9d488eb"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 640532,
+      "sha256": "ce4517b836d191c7c9ce137342c8b629f4bf1e271877c6498328bb7b5693ee12"
+    }
+  }
+}

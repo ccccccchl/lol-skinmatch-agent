@@ -1,0 +1,75 @@
+{
+  "version": 2,
+  "skinId": "133000",
+  "name": "奎因",
+  "title": "德玛西亚之翼",
+  "sourceSHA256": "17469f37a7fcc93f0c70818ba1853459474bbebc0594e1837aceb53f6690b4c7",
+  "visible": [
+    "Quinn_Base_Body_Mat"
+  ],
+  "pose": {
+    "animation": "Spell4_Run_Flap",
+    "seconds": 0.34,
+    "label": "Spell4_Run_Flap  ·  0.34 s",
+    "note": "与华洛同一片段、同一时间和坐标系，双模型组合",
+    "companion": {
+      "path": "关联实体/valor",
+      "alias": "quinnvalor",
+      "sha256": "c3044bc94ccd7f2c5ff6386042ca7ef7100de09da5fb76df1ec87a961ea5c265",
+      "animation": "Spell4_Run_Flap",
+      "seconds": 0.34,
+      "visible": [
+        "Base_MAT"
+      ]
+    }
+  },
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "flight",
+  "siteLabel": "Spell4_Run_Flap",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 906835,
+      "sha256": "a00b5eff8bb12c1c0edf9a04eacb8f93bad0dc3c1d705bbfdb9d7b15585f057c"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 981609,
+      "sha256": "daa57ad64b5eb3b6fb8ea5146ffda699f01183aed5aeb69d5fadd430f984d0a1"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 700519,
+      "sha256": "c9fc80854291062a4cc409ac4bb64678ca43ec8a6d18c3bcbfd3a7b49a19f52e"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 649797,
+      "sha256": "a9b6ea04365fbbe890d2a5ca015498ce8ce8358b784397a65d0b212496a070fa"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 967758,
+      "sha256": "4179c37eaa634b9386310093fde2daa58f16fe7a3f35ffc434a7b5fe9349b0e7"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 849709,
+      "sha256": "9779514a3136d03e742ffb9158e885156d1912380405001dbab068f5f898c20e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 591137,
+      "sha256": "602d63a64039dfe7815bc816356ca584ab051874357d1f764049e8b07d3f289e"
+    }
+  }
+}

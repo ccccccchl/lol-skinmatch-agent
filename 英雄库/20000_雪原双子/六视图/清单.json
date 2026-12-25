@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "20000",
+  "name": "努努和威朗普",
+  "title": "雪原双子",
+  "sourceSHA256": "59ea85317f50ee7935b010ee72080329cd98085f6755f16580b0ff8518d58e77",
+  "visible": [
+    "Nunu_Base_Mat",
+    "claws_short",
+    "teeth_small",
+    "willump"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1800174,
+      "sha256": "43f022b57251e7c62217719c3c48a4b32c3bf7a6789238a9b7e1b06eb0ba5df1"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1644442,
+      "sha256": "0d390fd0314c93c470d92cbd225b4021fd73d6b5e5bd235d997f1cc3e124777f"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1308090,
+      "sha256": "20f069bfee43ba19c599708c6937f354899e971d7f326a4d8dc7b4d1ae6c2302"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1312658,
+      "sha256": "aca97f532859d1e560e863083d60f73da78d8c179005957eeaa4eca5354aaef7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1304988,
+      "sha256": "ffb4cdc4b4a16008a39d4b6d52ee269a122f58e4ba1095fd6842ec2933da3c42"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 1019853,
+      "sha256": "b887468a77bfa65de3ffdf839f71738e93947d0aafd275f6eb394930a731ab7c"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 1003613,
+      "sha256": "1ca46c10c70c3b0e59877d1a835080423d2dcf70dee8545101163f2bc0348a39"
+    }
+  }
+}

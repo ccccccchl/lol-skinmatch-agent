@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "76000",
+  "name": "奈德丽",
+  "title": "狂野女猎手",
+  "sourceSHA256": "5c162b88949099d7229948425f743a917ad24906e30ae502057205f3893dc374",
+  "visible": [
+    "lambert2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 946448,
+      "sha256": "970ee1df7c1c80374daac543d265125971387af2c0cc6b269efdc7dcf34c55c6"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 878655,
+      "sha256": "f886bcb1b06585f295d46416b2136abf7ef0e34c1bb3855017d590435280b27d"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 644112,
+      "sha256": "b3c0ea25eda90344de1daf0fd7c46a2cae832a4c7e87515f9017018f17bbe454"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 659444,
+      "sha256": "2af26be2cce306af0259c21cf2a0971700e1f8bf5c1afe7ef1865693ecd85af6"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 399369,
+      "sha256": "ee39a447a420219ecf38d6da22f68e1d01168cf5e3d48ac49e122c0f8551ec1e"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 296422,
+      "sha256": "458b622187a9a345eee9e463dbb5ec5695ed0435b09df39a366c84ba09a96010"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 438756,
+      "sha256": "7f5f94c5a26e9a3b5f7d966664adfa422c41ed1188af95f49ff61148b81a7a05"
+    }
+  }
+}

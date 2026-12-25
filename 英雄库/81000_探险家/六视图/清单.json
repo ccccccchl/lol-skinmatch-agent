@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "81000",
+  "name": "伊泽瑞尔",
+  "title": "探险家",
+  "sourceSHA256": "25bbf3c75838a9cb26c78eaacd1a35d7258ce46e64e4bd902b6703f2443bdaaa",
+  "visible": [
+    "Ezreal_Base_Gauntlet_Mat",
+    "Ezreal_Base_Mat",
+    "ez_body_exp_Ezreal_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 873815,
+      "sha256": "2dfcaed2a740923407887d8348d12b38d3fa640575a6888584f8e9b0f08478a2"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 786534,
+      "sha256": "f65893fbd7068b1b09e00bd3a08eca7804818f73b2091486d58b7e0703c2398a"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 582133,
+      "sha256": "ef134bcd55eb9f5b3f18988dd0ca756e19af0769a94de21835c5a54b3600dbe6"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 517553,
+      "sha256": "62a6dcc0f3d3343aaeab286a97cb7df067701d4a0d6635545c4cea44d29fc6cd"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 449724,
+      "sha256": "292cddd10f234bbef260c12fc4feb2889e68b65ede2d593283e5ac411d76e0d9"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 325103,
+      "sha256": "74c925c01981ac7f2c6615817643c4729092b580179beedb919e9bda62f13f25"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 433730,
+      "sha256": "ba0b21e102f5ac1084938db66392e469f846b8c42c2e19bc9ae717cbd88d61b3"
+    }
+  }
+}

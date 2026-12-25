@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "101000",
+  "name": "泽拉斯",
+  "title": "远古巫灵",
+  "sourceSHA256": "cb7cce5b3072efd5214ec865cb7a26743b4891083d21f3a7d3adcb3231837078",
+  "visible": [
+    "xarin_base_MD_v05_lambert2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1107672,
+      "sha256": "da6179352a71f37ddd69ae9abf3ed6627467341a64d5821c19a79400000a4b1c"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1056716,
+      "sha256": "07ddaf396cecbd5f3e4e8cf5e8647f5a05995f182b8fdc6f99c4984658a0843e"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 654061,
+      "sha256": "f7f144aca956aff446719c3ff973764ba88373220b1229a971670de0a07798c7"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 626483,
+      "sha256": "d8d1e1726edf0e0f8e59eca44292c4194950c857f2d16d2b10de52375ab603a2"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 490782,
+      "sha256": "d98c70a81d7af8426e0f9b21da9c9e4b35f7e7251ac3a16964e045f813fb6690"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 457196,
+      "sha256": "41666068cac7bc4b798b1ab78fcca29bd057e019be9ed9462e5527643843a0de"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 497162,
+      "sha256": "aff0eb9e46aab5ac55d53662a2088102b94184b6c9bf2af24a157487e0872939"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "68000",
+  "name": "兰博",
+  "title": "机械公敌",
+  "sourceSHA256": "053315336477e67bc7d9a8d77e60f61558dd676b2a7386bd07d2d551595c6fbe",
+  "visible": [
+    "lambert1"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1118636,
+      "sha256": "a49d9a8bb3d706dcf7df3a111897df93f2f95040411ec1ecbca217eceed1fda1"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 994831,
+      "sha256": "2e4ef32558e309c6fceb0b05fc3a1684c3d2f3704c365ba24a7a1fed1fa33b47"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1063146,
+      "sha256": "83c7fc05bdf7cf7d11859db00bd9b31099ba15d889f1bc7c49f0fc1d47ccb3aa"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1001434,
+      "sha256": "8609beb798a29165e46af9168c6fbb37d1e4ffe1ec5277e82387d4490e1ab50d"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1432442,
+      "sha256": "ff77f4225b81979377c057b1d6e7aeaf2e62463633b129cd79b0c6944967affd"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 907916,
+      "sha256": "92fa5b3738f5ed8beece950f2a569e77b7ad0961729c6a07aebeea578001d6a2"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 820509,
+      "sha256": "4e9dc49f9ea6a5709d39759aab50b2456cc8daf0545d1b7df902ab924904859b"
+    }
+  }
+}

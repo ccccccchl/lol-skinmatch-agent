@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "83000",
+  "name": "约里克",
+  "title": "牧魂人",
+  "sourceSHA256": "d8c3efac87af826a4d6827f22af00e0f87444872be095c57094aa79600fbb038",
+  "visible": [
+    "Yorick_Body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1144134,
+      "sha256": "69c1d29681cc470da55902d817a20fbe6b3af0ca5483c0818c6194a023db0c28"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1000359,
+      "sha256": "30537b78839675dc5b6626602aa2793a9c316e72a7be8815f4536e0dcf51b370"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 617417,
+      "sha256": "ec772c02499887a6dd040a8f9e301b3e7c7af04eea2941027328e487adaa2ebb"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 639307,
+      "sha256": "6fb492c850231873cbcb94b14c2244c4fa374736aeefc6c4b83feaaa3ab7af8f"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 640970,
+      "sha256": "9bd94ef300a8bc75c2d7d318a47f021a5c9a8dafa52053e4c2c23f4f5074907d"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 472991,
+      "sha256": "789a5be1874c63e87476071861d71b04523d30e74805f25d1e8c4affb11b4e2e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 554579,
+      "sha256": "b9d79276abbe1bf1676f2a141cd4692a4bc6097ef30a7dbc4835243f59fd19b6"
+    }
+  }
+}

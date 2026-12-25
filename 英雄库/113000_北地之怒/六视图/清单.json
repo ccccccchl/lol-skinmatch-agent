@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "113000",
+  "name": "瑟庄妮",
+  "title": "北地之怒",
+  "sourceSHA256": "ae0b53008e7a7343b305fd5c8efcaefceeab7bfb64bc569a5e7b6788f48e165f",
+  "visible": [
+    "Sejuani_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 967937,
+      "sha256": "0cabc3ed51744230c46f5a4bc06b673091433884d668a4d941109f0786acc7f0"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 883837,
+      "sha256": "67422cb65801a22682e33ee9dcee645b9c6d3b32aff5fe87ef061d4609d7fde7"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 979126,
+      "sha256": "a259576f7bf9793bed3be774446c19fa685caa4d5d09cb1dcadc114beb901f9e"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 973415,
+      "sha256": "7435964f0e8936f6e638332c35ad4afe58c029c3071a6abfc232a07442dee0af"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 934559,
+      "sha256": "2a793cdbdb3520b73e294aaa47a8f868929af3d95f948d96ef919f519018c077"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 657313,
+      "sha256": "62c1f903b8c291eb934308d52fcc405a9b1bb4c4be77cabd7dbb57f0d56c7caf"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 536918,
+      "sha256": "7db65510e690f8779ebac3342e44d60399d4faf441feeef2e0518a5ec9158174"
+    }
+  }
+}

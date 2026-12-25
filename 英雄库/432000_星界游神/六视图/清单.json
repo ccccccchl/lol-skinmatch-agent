@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "432000",
+  "name": "巴德",
+  "title": "星界游神",
+  "sourceSHA256": "aa71c40aefceefe83086a2f1421af53a5547a1240e58d3c0eef37f3089b6c738",
+  "visible": [
+    "Legs"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1177773,
+      "sha256": "97ec3dae8cea485194de281ede847c754b67d3eee428efa9ad5666d27757c4f8"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1070720,
+      "sha256": "2c5a4a03663d01b4755c3cd5e21eb1a6baa70695e6bff290b3e435d4eb5b86c7"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 920895,
+      "sha256": "09d25f303f82dd618ca91c73982f7b7e73fe7d70af7d47949d55b582771bba88"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 938372,
+      "sha256": "1e5df7a0e7bbc0884e3a7d0ac02f371334c21874f144e1047f4c4ea88404b150"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 943984,
+      "sha256": "948c2ea52ef96e535fc45245f43f6b4191eaaca77140e38897447cdc9d9f6029"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 658003,
+      "sha256": "074166086bc420822db38a3ba5c2288740b363ea5f7033de243dfa0c9b7d204c"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 656461,
+      "sha256": "04f98cedd22d28f6c319ae4c628aa6470adf1a6d4ec6c6d083612ccc16a054ec"
+    }
+  }
+}

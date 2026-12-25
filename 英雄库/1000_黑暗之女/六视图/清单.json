@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "1000",
+  "name": "安妮",
+  "title": "黑暗之女",
+  "sourceSHA256": "38681fc27f9424d365af4d5c0d7890f62e09753696983eab5d39be885f09d9ff",
+  "visible": [
+    "AnnieBase_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1119025,
+      "sha256": "075c0399fcb4c78d2201209bd3e9c15fa720d539ec0678bc63d9e3ce55059a17"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 945237,
+      "sha256": "e53bcb247aa5806325c957dcf2478f8d2fec91ca0535d0475340ab1e3d415f05"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 736076,
+      "sha256": "742790beee92f9c529854d90a544ecf7aef20026100b6ae12718f4aec7f06865"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 699551,
+      "sha256": "5141e458fc29d1bf29cf013f8fe212f75fc4bfd7cf9169e2094fe6ce94b2fee7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 604887,
+      "sha256": "d75d821533cfb848a967ce06b696112da7883b0bfea01a22855957659b566fde"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 375303,
+      "sha256": "665b6957a9b8068d5e486fd751c4182920b823e3b8c7ed3eba401573410688c3"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 590313,
+      "sha256": "ada234b9c69c13fef3ea312a0cd22651ecb1f7f3cfb5bb07dac6a872d54384b1"
+    }
+  }
+}

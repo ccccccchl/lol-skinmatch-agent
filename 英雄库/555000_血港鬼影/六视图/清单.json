@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "555000",
+  "name": "派克",
+  "title": "血港鬼影",
+  "sourceSHA256": "c2abd1e2c5881014dc60e915beae3ba77b4abb8f5183bc1fb63a3086208d6d47",
+  "visible": [
+    "Pyke_Base_Mat",
+    "Pyke_Base_Scroll_Onbody_Mat",
+    "Pyke_Base_Weapon_A_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1392814,
+      "sha256": "18a6dcc692cfc3be975740012e384b8c2396df5ae7740cc73d31950700539a0d"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1243633,
+      "sha256": "e60a3b8f118d6ad8764d39c96ebacd131f77749b6e0b3546d8f29849c3ad409d"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 867824,
+      "sha256": "0d7c2a9cdfdcaa0c84680babbd5e40efafb6272e7cced4c9e9696cebd54cd92f"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 803448,
+      "sha256": "9e9cb2ddd87ff2925672eb68e1ec1b5699efc21516d6c041a5ffe27d3676c513"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 950075,
+      "sha256": "8d71aee74ede0fd1167c940953b29a22b33c8710a2b3008947c1c6d5bd68a12e"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 427210,
+      "sha256": "d48de75352900468880a58dda7453b0e43b271a705380b80f529b8942965dea6"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 653283,
+      "sha256": "75cdaea81f541d75cefacb91a9c75161189c1d0dbb67dd1952bce4c44fda6ab9"
+    }
+  }
+}

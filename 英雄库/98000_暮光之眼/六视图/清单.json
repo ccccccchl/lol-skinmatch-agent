@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "98000",
+  "name": "慎",
+  "title": "暮光之眼",
+  "sourceSHA256": "a16a92ec43f6fe97d7cde0538a365fe80431d67ef8aeee4350d5120aec64ffc4",
+  "visible": [
+    "Shen_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 968539,
+      "sha256": "76ce4431d3debdd3d4dfc92979a8c7eccdfaf5135ddc114389fd0f1a43b91f8b"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 830502,
+      "sha256": "64e22f167c16a9d777010cf2e077fc76c20b3b578a35f4be1d10081f10ae4454"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 570071,
+      "sha256": "e1caeb1f27e850c81c50a98bbf11f5f0fdc399c4fa1d61da3b046ab7f5fd37ef"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 577497,
+      "sha256": "c5793a9516dbe33523224510f51b59043fdca3c3d69a976b041a125a20ec0d5b"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 476569,
+      "sha256": "eaf76dccb9b1a26e7078e993d807d1bf91cbd3c36509ec6724d41ddbc393f690"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 302548,
+      "sha256": "60482801094e50ff95a043b44a49f4e96ff6c63d9d851a920dfb47463960c7c1"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 452694,
+      "sha256": "67894829c5be69568a52ada6954a60bff7bf0c10a26c361f22120ba98ab35075"
+    }
+  }
+}

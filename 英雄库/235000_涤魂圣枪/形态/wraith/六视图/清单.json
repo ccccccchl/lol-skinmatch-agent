@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "skinId": "235000",
+  "name": "赛娜",
+  "title": "涤魂圣枪",
+  "sourceSHA256": "db317c31220f7a50d73dc624076b0e158a85ca8e4ca0fe6bf3eb16ac45d4c88f",
+  "visible": [
+    "Body",
+    "Cloak"
+  ],
+  "pose": {
+    "animation": "Spell3_Idle",
+    "seconds": 1.3,
+    "label": "Spell3_Idle  ·  1.3 s",
+    "note": "幽魂待机的底层身体及披风结构示意，网页会隐藏网格，黑雾见技能视频",
+    "siteVisible": [],
+    "structuralPreview": true
+  },
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "wraith",
+  "siteLabel": "Spell3_Idle",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 770804,
+      "sha256": "e3bcfcecf8b7a42b3aa16617fc341f0b660b8b1106708c5143e5cb8598ce8b18"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 719948,
+      "sha256": "b86aa03a3b5b63b02c0055c328e01a6fc320d1034a2fa3cc3ae9ab63a27e70c9"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 756807,
+      "sha256": "da467d59dea35a2e5ac24097fd2af87f50f563bffe45489148321e34f9fb99cb"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 731564,
+      "sha256": "f03222958f44c6f8ff79aa1f05067d0edd8c4240b6981fb37282677851425ef7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 742630,
+      "sha256": "984825b58c57475a25c3b8becfe8f1be244bccef2abc05a026e557bb147e7f67"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 692989,
+      "sha256": "d9e5cdd53b3c76cb3dcbc7b512484e262c3afec8ddfae7b335ab612f7156f627"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 494383,
+      "sha256": "f392f9e0ba3966332d6b7c7e291a69aac69316b7dc38dd15aa266e4ef9dac76d"
+    }
+  }
+}

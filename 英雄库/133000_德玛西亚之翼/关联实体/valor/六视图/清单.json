@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "133000",
+  "name": "奎因",
+  "title": "德玛西亚之翼",
+  "sourceSHA256": "c3044bc94ccd7f2c5ff6386042ca7ef7100de09da5fb76df1ec87a961ea5c265",
+  "visible": [
+    "Base_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "valor",
+  "siteLabel": "Valor",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 207529,
+      "sha256": "c3ce05ddf4ea7841038e67d6ad11347c99d2ff14bfd26e6a1270b096216588b3"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 236737,
+      "sha256": "5814f1fabe154c5f2a76236ca3d1a1fc4b85c4eca05258eac95ef04f4eeaa2d2"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 126987,
+      "sha256": "4fc951868143d932d36b37792fdca68eedfdff6b4ed2808fcc6bd19a5c937ffb"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 123743,
+      "sha256": "78c3fd042fbe66cf791ca9db3b754d8c6194ad8bc0da8ddd9799c5cb742811e4"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 543065,
+      "sha256": "6b3afb27c30318ac743afc23228e9f887109c02a8a32eb98cdc8f47772b97da0"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 440802,
+      "sha256": "9904e14d3d267ddfa8056c0600e57028a64825493f1b2a914c4709a283028408"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 237655,
+      "sha256": "0b82df0a22ce5207386dea12ef7914ec32a098e53740aa8f8a3cefae212c2f6e"
+    }
+  }
+}

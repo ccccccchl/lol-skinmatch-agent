@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "154000",
+  "name": "扎克",
+  "title": "生化魔人",
+  "sourceSHA256": "fc6690f5e5ef0a93659ddae58701d3c4fe788f1b2d9e197e5c2bcbe4e907ddf1",
+  "visible": [
+    "Body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "split",
+  "siteLabel": "Bloblet",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 295382,
+      "sha256": "939e47baabce4e8bc16537c4d2e1c361c94e3c28ec5aa0cf70e8c149aa7a1830"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 219552,
+      "sha256": "d9dbbcc06f49c5d44fd09708dfa78a36b2a0453b919c8f817114a97fb8cc636a"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 299674,
+      "sha256": "2810b5a4f8487febe06295797f73f01aeac04dcdc4795d82d1b71dc78a418934"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 276507,
+      "sha256": "a53b23c7d3d28b6f8dd5a0fcc5f9bc6466fe127a02b236749903e7e1b2d99653"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 594692,
+      "sha256": "c638c8c0023793793d55e053a8463bef72e7edc9f68abea779aedc09b2cf6534"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 326953,
+      "sha256": "d2608c021f66d9270629e8c7996168012834eec5afa55efb4057dc9d500259b6"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 353564,
+      "sha256": "6b1101a4dc84220f45568f69359caa6eb77f1eef72f59761966fe0dac04d2ecf"
+    }
+  }
+}

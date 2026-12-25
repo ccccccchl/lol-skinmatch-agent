@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "115000",
+  "name": "吉格斯",
+  "title": "爆破鬼才",
+  "sourceSHA256": "5faf4921b511dd21002edfc5eb4ff4e44aab98189ac80f6ad5474e70065d608e",
+  "visible": [
+    "lambert1"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1436403,
+      "sha256": "e5165daebf1820d31cf07663610573ebe8b70e788e17fefb5aadba71f0bb3133"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1063229,
+      "sha256": "586af97c8f6b908eb6b8d750f6b55665e08e42e8b73372dd83a9a5a894d5a6c5"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1236765,
+      "sha256": "2a4302143ee7176f27a3896db6c83e79b95dc324555d023dfa1aa6726cb6f72b"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1183027,
+      "sha256": "66aa04150898d379d45c8d21d41b5c416da2117d810b68bae1dd045eb08e039d"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1256753,
+      "sha256": "b9190aa4e1280eb0a3f0ab4875aae79ba10e1c27daa5c87bae91d72ec9142362"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 779652,
+      "sha256": "f7e053f33a2c89aecff3dc001df190eee65e6bcd042c32a40d058d600e669884"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 852303,
+      "sha256": "bc7822aeac2f606029e4a5b5a72ebb765c8c29ed6ae933b5a47be587e20e9e11"
+    }
+  }
+}

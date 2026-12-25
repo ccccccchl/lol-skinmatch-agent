@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "131000",
+  "name": "黛安娜",
+  "title": "皎月女神",
+  "sourceSHA256": "a12dd83b58387dfd88cd0be72066c0479bcf0ab01ebeec5ffaa37c7b67d671ae",
+  "visible": [
+    "diana_base_MD_diana_base2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 883001,
+      "sha256": "2479f382beb4768a21008b8d276458fd71b0efdfc4137f18f66dda4f5844f867"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 780268,
+      "sha256": "619989e46f1ec16267426cac885d67dcc7aff766fdc29ff92691233e0f1054e0"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 521783,
+      "sha256": "91ffa907ba017c88a7e57f19d85acdcfc37be00f8cc591e28ccca7490a12d553"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 525911,
+      "sha256": "5e137b4e674c6831e1b29e28139ae406b867485682a1ae9acfce27247cb37ce0"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 423628,
+      "sha256": "7bdd1d1d17d9efaccecfeb19c09274e1c2575c7e597c5d04ff47421064a79571"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 310303,
+      "sha256": "65e2e354bb784a536fb2e6d71530200a8a42ce91e9cd714424e8fb78fbdcdb5f"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 387511,
+      "sha256": "b4d3ec7948596fbc5e8402c294bc84e9377c0a3137a811d32a31f7d36a2d77e5"
+    }
+  }
+}

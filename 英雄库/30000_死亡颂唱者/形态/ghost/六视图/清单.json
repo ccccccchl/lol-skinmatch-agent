@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "skinId": "30000",
+  "name": "卡尔萨斯",
+  "title": "死亡颂唱者",
+  "sourceSHA256": "b9604699ca41a59591cbdb31654010450c786a62092b2a4c1dd16f10e8400299",
+  "visible": [
+    "Karthus",
+    "Karthus_Body"
+  ],
+  "pose": {
+    "animation": "Idle_Passive",
+    "seconds": 0.68,
+    "label": "Idle_Passive  ·  0.68 s",
+    "note": "被动待机隐藏法杖，Death 不作为灵体动作"
+  },
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "ghost",
+  "siteLabel": "Idle_Passive",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 731792,
+      "sha256": "5533be2fe7a316aa5b68db840c4032f50f8e61f9d5285d36010d78fc7aab2199"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 810301,
+      "sha256": "32f22b560fd7ee047913b8a130aeed5df74f27c8043f6079dcc29679b3c50fc5"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 714136,
+      "sha256": "6659afc9efeab4c2e9e66b0374e08da4b18f4f12d81777f6ec83c13b83863b1a"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 721020,
+      "sha256": "baca2dd5165c59c41b26517d7cff0300899aa10a80055e774d267bf13de0ef8a"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 834776,
+      "sha256": "b522547935fb66d517a5db963e7737b7e23f3eb88324e0a3f9bab18bce278bae"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 497860,
+      "sha256": "a0601508f566c87390c50e498e86f09b87302ca9aaa4a30f1bc841b17c5161f9"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 579717,
+      "sha256": "b391db72b6689cbba585e2a0fbcdc3294be87671221ceadcb971064b8e2b4642"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "86000",
+  "name": "盖伦",
+  "title": "德玛西亚之力",
+  "sourceSHA256": "797ce5964e59a24827737ade9ae37b959d1419c7b0cae888663ff810f0e8e473",
+  "visible": [
+    "Garen_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1162324,
+      "sha256": "d1436fdfc4a7dbaeb449842f0ff106919f18748eafee0b9ec37f276465e7fa11"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1012430,
+      "sha256": "1b3ff09c58cf13c1607c73e26ef70c274304222829d23d37db503d3d088c1222"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 627215,
+      "sha256": "06d54f7191886bbcae3f2cbe17f6310bfda5d1dcf56fb9cc3763a4aad69bc01d"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 616310,
+      "sha256": "36465e659d7cb6cbed5d6efa540837dc16b039f53932f46616833be99415a1d5"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 698526,
+      "sha256": "ef854df6d560702c8526604a06549aaeb7e1a5e393406c3b737aaaa02eaf7163"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 482137,
+      "sha256": "e13297995d4a7f59f8e892b374a9329b9b17efe2ab12533502eb7aff48eb9ca9"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 578628,
+      "sha256": "2b63100c7e3229863315291ab617c0c7b63aedea32b10536eb789fdd7d3f47a4"
+    }
+  }
+}

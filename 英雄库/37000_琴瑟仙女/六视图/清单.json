@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "37000",
+  "name": "娑娜",
+  "title": "琴瑟仙女",
+  "sourceSHA256": "80e91ae97e7081f722a6693a442b6618d2d8b7c962a21df2cb66a46cf99e2cf0",
+  "visible": [
+    "Base_Texture1",
+    "lambert1"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1103466,
+      "sha256": "4f99e1f136f3d1eb516b764cf28ac93553337992aabaf8d2780e7acf4783b87e"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1193074,
+      "sha256": "abef74d7240f9ea2171f287b8ca3a4490134473cf48935a23887e7d859befe19"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 860119,
+      "sha256": "e1262090f32e30683be8c68defb979cfbf24054ec100b0e60f98f53675dc356a"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 868079,
+      "sha256": "40648b8004f5980c864ea7e2f7c2ef0eba795b67992897f9d71698a0501b314a"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1758917,
+      "sha256": "5bf3df577e43ff438ee9f928bc9a819f6206e98571035e11beb59eedfdb30950"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 792416,
+      "sha256": "97130a87448563fc949087e3cfcb2adfaa97c3ea4e7095e44746579fbf8e7488"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 818398,
+      "sha256": "b8d7d92fe9c9b31d7c0d5ab11c7aefc7787a9e3cff4ea86e5c722873e21d439b"
+    }
+  }
+}

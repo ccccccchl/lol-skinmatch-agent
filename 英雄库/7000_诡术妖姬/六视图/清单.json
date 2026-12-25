@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "7000",
+  "name": "乐芙兰",
+  "title": "诡术妖姬",
+  "sourceSHA256": "c8632c5ac0b93c872546539468f2509187d0dc04633db06065ebffcd2e6b9251",
+  "visible": [
+    "Body",
+    "Cape",
+    "Legs",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 775476,
+      "sha256": "dbc76fa3f9cbfc83a3bbb8c91dba082c219e5815cd65ddbe8b9b95ffcf723a85"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 534754,
+      "sha256": "b790989d4e147773ce62f736dc1238727672da2369c74b61dc6957f4d9845dae"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 605220,
+      "sha256": "f63fcd64aa04e54636dc275fbda850479e305e34948ca5becccddf9e46d65c11"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 631578,
+      "sha256": "84c2a3700f1119a21182263682d70bd283f01414261aa1b4532cd191946b59ac"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 768815,
+      "sha256": "c381eeecfbb497351a8d9d2c8f5022db55b2fdaca61b958b6a04ee1360f8b802"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 672272,
+      "sha256": "3d3b76bc227e4d921336432fcf43757ca5bb08eb702fd808aa6da418c8965e9a"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 506555,
+      "sha256": "b05c6320404d336cf7498a0eabeb315f7e8d7026752521fc3fdfb145f3c9cde3"
+    }
+  }
+}

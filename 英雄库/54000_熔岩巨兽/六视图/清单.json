@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "54000",
+  "name": "墨菲特",
+  "title": "熔岩巨兽",
+  "sourceSHA256": "37fb8963cf33efecb70c01235d1168d670df9a58ae5aed9320ae0442aea81de7",
+  "visible": [
+    "MAT_malphite"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 2157881,
+      "sha256": "4e4fc3bc21523a7253edb297569b475ff51f2bafa13ced536174b5f81ea8bcab"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 2009993,
+      "sha256": "b2a079bf211c605f99642877b49496a8befdf23d4cac2405108c30dd76a135e6"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1399590,
+      "sha256": "8f6908227c379dcc291b3c2553f6ae1c7100325aea392bb8c7aa484400ea0a65"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1421014,
+      "sha256": "743c07895c08412263549be5084018480e04a6e2e9266a91f6a2aae5dff571ee"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1713422,
+      "sha256": "996cac16539af21179fbb362f81b3ad4e81536c2cc94e9dcd6a67885b4450824"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 1291402,
+      "sha256": "58a421bad45aea5b5afbb424c6958b8ede7c20a2bbf28708bf66d561b4aeeeb1"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 976523,
+      "sha256": "485092fa95dd3bd1afb8654a893c21425fbb7151f2c13558e8a33e761ca2ff31"
+    }
+  }
+}

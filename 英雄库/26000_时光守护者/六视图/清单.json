@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "26000",
+  "name": "基兰",
+  "title": "时光守护者",
+  "sourceSHA256": "10ffbeb430b4b2d8f749f8a3868b87581ffff6372e69722e4870ef444c21a646",
+  "visible": [
+    "MAT_zilean"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1374223,
+      "sha256": "13a4ac23d8d85c6ee99950c2969acf17fe0bae365b3db9bdd972419335c25149"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1344674,
+      "sha256": "45fe47069ebe2e786884191e9b07ed908bfb345018decfff6bb3d8e0d3334681"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1008179,
+      "sha256": "db884008cd40d0b6fec92b687961a4ea6863820797a4d04f00e23904684f95c7"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 977414,
+      "sha256": "54ab2c31e0b438a227ffdaea841810f6735e71fbf73dcbad6b3e481a7b28d237"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 738524,
+      "sha256": "299046097d1cb419e01004f77025290b3934ad165962fea069601a92dcb99d6c"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 615941,
+      "sha256": "5e3d3d134d29787aa4ce8af84d31bfcb628db000bc18e6bca53efaf9d03f7635"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 757473,
+      "sha256": "afac8da14ed0d21b5fc6951c2122e9a80e3fb6d2f41db52cacdddd512809613a"
+    }
+  }
+}

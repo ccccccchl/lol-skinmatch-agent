@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "498000",
+  "name": "霞",
+  "title": "逆羽",
+  "sourceSHA256": "0215fbc5d625c1fc47bf955a5411503b17cbc368d13a1387f993f806908eba24",
+  "visible": [
+    "Xayah_Base_Mat",
+    "Xayah_Base_Weapon_Mat",
+    "Xayah_Base_Wing_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 781572,
+      "sha256": "6156397a375a4a1c716362778ed9c7aaa56026a499aa75181565ebd801f3dd2e"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 731056,
+      "sha256": "d3891e2ef3159488811bcce83a6243b5d3dde488f34c2ad95b9bd6fe9ee70bbc"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 446660,
+      "sha256": "3035ea9f08d8ed547d22628a10f1fa5e9c6415bb6511fe97d1e49d7d9d9086b3"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 478668,
+      "sha256": "e2f09cb29a38695eb5977d8cb0436cf918ca4f33d0761c342e2cdc1dabddd6f5"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 975621,
+      "sha256": "8f079278a61e850b9031a4a3a7e55dc5c6784f18a6da7205bd387c9b3084a080"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 704483,
+      "sha256": "63cab0ac6596ea3cfbb0d81eadd91d85a11349f8a97ac0f0451cb93f0ead3538"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 444326,
+      "sha256": "e559c4bfc8d546ac261bf862562a45eb1676ae557a302445dba0bb5f3150baee"
+    }
+  }
+}

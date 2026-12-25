@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "38000",
+  "name": "卡萨丁",
+  "title": "虚空行者",
+  "sourceSHA256": "5c4b4559adda5a86f0b07c8a6f23c62b2042265cb84266bbca9e28ce261336f8",
+  "visible": [
+    "Kassadin_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1515562,
+      "sha256": "f03ef2bb98b256ef5cf0576bebd07102810cc84b904871813bba77de9bbe78eb"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1396657,
+      "sha256": "b7069d26dcbf5b1b01b94ca774b473b1c6ead4a2179b1c5b141a334599d18078"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 963996,
+      "sha256": "7e07fdbaecb8cf117935bab6e8ebd4b2b7c305eed5b7e6b3ee8cdfb8281af475"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 959467,
+      "sha256": "59deda08a2b9a9929ac848c55cbcf22765bf51a2bb2b5c33e054e2b7b8d01bf2"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 901508,
+      "sha256": "882b46f9bcc0241b71289e9e4c61faae8ff2eb158c70620ba902a29dd4f9fd93"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 370157,
+      "sha256": "d86ef12eaa43bdf87e2cb165e95b261005d8950fd9b7d20d15caf426ba0aad34"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 731944,
+      "sha256": "e497a8b632d32ef4cfcb18808688cdade4a60d6f723bc1b98c08c69bae9a4558"
+    }
+  }
+}

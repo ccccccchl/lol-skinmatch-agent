@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "875000",
+  "name": "瑟提",
+  "title": "腕豪",
+  "sourceSHA256": "361e13ff7eab0d7a1a5c317f38697b4a266b4d610e81101ac4396d9f6eea74ca",
+  "visible": [
+    "Sett_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1058763,
+      "sha256": "8bd69932da93674c207fdbd2163675f4234784863f048759eaab2addfad2037e"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 914012,
+      "sha256": "16ef4710d3ea2c196f810377ea6c962b3324a3a0810d88a5a0e1ddd7142eeb63"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 679674,
+      "sha256": "7ca09ee362fca371c416dfe2a1f4909ceef41bf52c35f095fb26b24e33f7d9f8"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 694032,
+      "sha256": "6010ff80e8c72f5308f1f3ec829772f930fd294bfde2f38819517a9bef5d6596"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 625478,
+      "sha256": "efd3b890ef23ddcdfd34d5d738331652a3a7b33e0de786b59c4722f027266682"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 415755,
+      "sha256": "89bd237b63abc2132b22341907136462476fee27c6dcea68ea29242a79e31acc"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 510417,
+      "sha256": "48749d0d5eded666c801404cea4c0847acb040896a00a4a4e1336f763b97c2d5"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "33000",
+  "name": "拉莫斯",
+  "title": "披甲龙龟",
+  "sourceSHA256": "2315655a0d12f790db92e8240fe5d1aad306f199cefbe371696a5ee3052ad9d5",
+  "visible": [
+    "riotRig:MAT_rammus"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1491145,
+      "sha256": "0ca467fbf4958c5ff6f3f59a4adc55ced7adbeaed33d3ab7ea08a2db6beffbe6"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1170030,
+      "sha256": "19c199db84a72cb0ca7102276591eeb0efd1cfbc25bb3e8605aab20f6398db4f"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1452657,
+      "sha256": "1713b4ecfadbc62c68dac64adbcbc3174d4a356b00f865f005feea26334d085f"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1485205,
+      "sha256": "aadd6cd692e731b218c82ac479bdaffb82e8608cfe3469667b30ad6527a14c13"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1550537,
+      "sha256": "1c546ca9fac7d2d54433ca7a35d3cd2c8732f88a37c1161fa4ea162c11f44ec9"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 1051206,
+      "sha256": "64e2ebc004149321dd17913d93af2df01d12c2717655fa238644db704f1eae11"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 984281,
+      "sha256": "503639d2ff5a0ba05d503a40cdc9ffa8c5e59b30971d21f22648a9054a7ea882"
+    }
+  }
+}

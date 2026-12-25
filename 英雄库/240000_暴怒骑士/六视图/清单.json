@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "240000",
+  "name": "克烈",
+  "title": "暴怒骑士",
+  "sourceSHA256": "e25778a134e877fd6e7e7d63e3c4d26dc79fef8cf5604ca19903f133efb40d91",
+  "visible": [
+    "KledMount_Base_Mat",
+    "KledRider_base_mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1094038,
+      "sha256": "ba7fc561bae034e7d9dc76515982b9ed7aa29514c2ed41b17d95f102cfabd867"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1032088,
+      "sha256": "8fece13b47bbb991211344ff9413ee990243b18412199fac1ed9ef8ee5a32200"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1053333,
+      "sha256": "fcaa9859901fb0d72132cfdfde0b1b3c6ea2cbbaac005ddf719aaf2ef4f60fd7"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1035468,
+      "sha256": "3f2f796d03d03a59ca00173d23722541a7351fb86d31cf1a95e8b191230fe722"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 949110,
+      "sha256": "33d84a4df76f4becd69005817bed2370728ec483324a02863b67b0f7d744c94a"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 828627,
+      "sha256": "6aea4867a01b26a4cdf6c2f99db30a6f93bd426b6aece35e2173fc316d8ec5ff"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 659287,
+      "sha256": "7bf08afe6fcec6489408983bac124e99d5b4e99dbc96e52428600abde8589911"
+    }
+  }
+}

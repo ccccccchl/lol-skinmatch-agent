@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "6000",
+  "name": "厄加特",
+  "title": "无畏战车",
+  "sourceSHA256": "29fb52859827d4e7d1434c2894f30a49c224a803a7abfda1ef25887e13bceacb",
+  "visible": [
+    "Urgot_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1026479,
+      "sha256": "4157ffcd6ac4bbf3713053f955802aef3942d69bca43fa31fddebcf68c5e7ab0"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 977627,
+      "sha256": "e7eded24045a2c915b3babc7ce66b1329e93905f397d9304a17413fe9b37ee51"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 799566,
+      "sha256": "c49daa6b9609ffcad218771b9260572a39058300f140abec2c81f06ae28030fb"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 816927,
+      "sha256": "1c5b22ad8641ebfd5e5bd668707c72eb726afdca14ad312481c51381c960e4cc"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1589908,
+      "sha256": "7ed50222470f7e2f888d091cdb477a3dddccf799101664f6b9b65f9576b6b7f6"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 989235,
+      "sha256": "b928f38b4613644ae8c3a9bda217e65dd6b542f4afa9b3e5c89fbedfcf9402e0"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 671671,
+      "sha256": "f126505015ce7188025640a95b51f41031bf7f01c0efc555983324f76151d189"
+    }
+  }
+}

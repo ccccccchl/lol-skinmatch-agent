@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "350000",
+  "name": "悠米",
+  "title": "魔法猫咪",
+  "sourceSHA256": "36efeb37bd8972b4c58fa5408574889dc8c973a779011dece0c09db984697de0",
+  "visible": [
+    "Body",
+    "Book_Cover",
+    "Book_Page"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 469117,
+      "sha256": "75d2d5888bb236c9194f958598b0cad4b3121b211f21fe63b71f156efa3ccc60"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 427785,
+      "sha256": "e7415a748a60584714a7ef4ceb572ac27747606ea27e115b1f700789fc383f3a"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 529698,
+      "sha256": "b657bfdc0c4423125dbc67d7eb57c55e2cd4f49632e5318bf72a593adabd73d0"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 555558,
+      "sha256": "8c4cf3c69d869887bd0e89617a9d7fddea4949cd6235152564b9f2034867cf4f"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 713816,
+      "sha256": "0cd03641bbea8a14e960c10a99dea337f584f990776b00afbd5c698590ef4234"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 670969,
+      "sha256": "ab2cea9cb0a94cd7806eafe2996d7ee672144c402f9de33ad9ccd58819f9943d"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 428130,
+      "sha256": "edee72b822ec9e55e32e71e310feeee064c7c3059f0c9943f2beb91610b46eeb"
+    }
+  }
+}

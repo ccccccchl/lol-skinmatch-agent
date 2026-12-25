@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "223000",
+  "name": "塔姆",
+  "title": "河流之王",
+  "sourceSHA256": "feef46ee9e8b8c9e78a1395b7de51ed6b21583b51fa86a478a8445845d05b8ae",
+  "visible": [
+    "Body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 887837,
+      "sha256": "155613ae9b06788af8ed4d463ecbf9e991765d92a95599a8614b8ab8f878cf22"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 842861,
+      "sha256": "6eb9b56d7f787dc24331b39bfb2e452e7f975958d7a1ab48e6315305fa38ebe5"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 704757,
+      "sha256": "a34a62df05161f5a2d0ae6a7a06e06be5f918909ac32f3516a5126155f04c5fe"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 715267,
+      "sha256": "40b284d8df945b0f2fb4e97b51df83b8235c2a2d78bc74c3de4f15bdb5fa05b6"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1096976,
+      "sha256": "cf35a29b08f56f76e00c2d0dd41757958ab4a33be8f16c35949150287c1f525e"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 758336,
+      "sha256": "3c5516c79c867f51faddb8ab57152d50e2508791956b58a2586a2b5c71f2f896"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 625435,
+      "sha256": "b235712e027610a6afbb35694b4b4abde0f5689d96d87bf71c773858c685fde1"
+    }
+  }
+}

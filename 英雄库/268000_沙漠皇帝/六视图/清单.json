@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "268000",
+  "name": "阿兹尔",
+  "title": "沙漠皇帝",
+  "sourceSHA256": "7a05079f3f7141207572aeb18bd51f51d20d6eac97e82a8dfb22d8b1be062a54",
+  "visible": [
+    "Azir_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 588398,
+      "sha256": "07bf836eb82257c45b822f69821a2383e58f872b762cd689eaf6cd31b3230e49"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 552221,
+      "sha256": "a402a468beb44b3716b77004aeab962345260cbcdbddd5e95c7030feb001a438"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 649178,
+      "sha256": "b7797f3cb96da31fba21b80e44cba5cd700efd16ede34cec77e37f25cbcb87a0"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 641913,
+      "sha256": "e953837c00e7fc4821a032970c1187b73462b1607160e208546110b2869558e7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 487407,
+      "sha256": "136c0ed9dcc998db23f9eb92d5f9fa7dfe7481f647461cdeb3e5269341a4c22d"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 371472,
+      "sha256": "0d4df6b23c1e22f4fc25d03137701b9ba43e92402ece35991767d0e879ff5f4e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 437953,
+      "sha256": "48ca772b0a23146d5aedcac044f8a01853299d82b40d9e6b55eb18b7ac89a76c"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "skinId": "10000",
+  "name": "凯尔",
+  "title": "正义天使",
+  "sourceSHA256": "36524b148cd4b2b342539159bfbe04bb39a40472b955d215a16511cbedec7eba",
+  "visible": [
+    "Kayle_Base_Body_Mat",
+    "level1",
+    "sword_blade_combined",
+    "sword_hilt_combined",
+    "wings_bot",
+    "wings_up"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "stage1",
+  "siteLabel": "Lvl. 6",
+  "opaqueMaterials": [
+    "Kayle_Base_Body_Mat",
+    "level1"
+  ],
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 630084,
+      "sha256": "c565658898392848248ae6d16f7e95f1329171e9c7d167b001be713296f1edc2"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 625885,
+      "sha256": "a24b5e7a8b85d230462cebbf3914f31742b107e2d24aa1bd65582e0d5ef8113b"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 467224,
+      "sha256": "96fb3b09a14a15ffc84a94b71b7cc07d496b3be2af9f11c036f07143bbae3e35"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 471099,
+      "sha256": "88325c395662211ef9d699730abee3091cdcd2fafb396307b7f370e4e3341091"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 286924,
+      "sha256": "251fe29524330d347cdf4190f14a145c3668404d3a61074d3b3799eca68ca4b9"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 248411,
+      "sha256": "e18aee9981bf66a6b825c79fc612178d845d12b8ea0ca8e68e748897d40a777f"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 349745,
+      "sha256": "f23cc17d0b57086943ecde7d921d67401b353eab009ee10c722deb9114bb7c3d"
+    }
+  }
+}

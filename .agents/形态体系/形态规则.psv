@@ -1,0 +1,36 @@
+代号|基准形态|形态键|附加形态|类型|触发槽|进入条件|退出规则|覆盖域|模型线索正则
+Nidalee|人形|cougar|美洲狮|变身|R|施放切换|再次切换|身体,部件,移动,普攻,Q,W,E|cougar
+Elise|人形|spider|蜘蛛|变身|R|施放切换|再次切换|身体,部件,移动,普攻,Q,W,E,关联实体|spiderform
+Gnar|小型纳尔|mega|巨型纳尔|变身|P|怒气满足变形条件|巨型阶段结束|身体,部件,移动,普攻,Q,W,E,R|mega|revert|rage
+Shyvana|人形|dragon|魔龙|变身|R|施放魔龙降世|魔龙阶段结束|身体,部件,移动,普攻,Q,W,E|dragon|spell4_cast
+Kayn|未抉择|assassin|影流刺客|分支|P|选择影流路线|对局内锁定|身体,部件,移动,动作,技能|assassin
+Kayn|未抉择|slayer|暗裔杀手|分支|P|选择暗裔路线|对局内锁定|身体,部件,移动,动作,技能|slayer
+Kayle|起始阶段|stage1|第一次登神|成长|P|达到首个成长节点|进入下一阶段|羽翼,普攻,动作|evolve1|attackranged
+Kayle|起始阶段|stage2|第二次登神|成长|P|完成第二次进阶|进入下一阶段|羽翼,武器,普攻,动作|evolve2|level11
+Kayle|起始阶段|stage3|第三次登神|成长|P|完成第三次进阶|对局内锁定|羽翼,普攻,特效|evolve3|wings_bot
+Kled|骑乘|foot|离骑步行|装配|P|斯嘎尔逃离|恢复骑乘|坐骑,身体,移动,普攻,Q,E,R|dismount|unmounted
+Rell|骑乘|armor|披甲步行|装配|W|化马为甲|化甲为马|坐骑,身体,部件,移动,普攻,W|biped|dismount|armor_
+Quinn|地面|flight|与华洛合体飞行|装配|R|引导完成|解除联合飞行|身体,移动,待机,伴侣,R|spell4_run|spell4_idle
+RekSai|地表|burrow|遁地|姿态|W|遁入地下|破土而出|轮廓,移动,感知,Q,W,E|burrow
+Jayce|锤形态|cannon|炮形态|姿态|R|切至墨丘利之炮|切回锤形态|武器,移动,普攻,Q,W,E,R|ranged
+Udyr|中立起势|q|狂暴爪击姿态|姿态|Q|施放 Q|切换其他姿态|手臂,待机,移动,普攻,Q|spell1_(idle|run|attack)|beararms
+Udyr|中立起势|w|坚铁甲胄姿态|姿态|W|施放 W|切换其他姿态|手臂,待机,移动,普攻,W|spell2_(idle|run|attack)|boararms
+Udyr|中立起势|e|踏火蛮冲姿态|姿态|E|施放 E|切换其他姿态|手臂,待机,移动,普攻,E|spell3_(idle|run|attack)|ramarms
+Udyr|中立起势|r|极凌飓风姿态|姿态|R|施放 R|切换其他姿态|手臂,待机,移动,普攻,R|spell4_(idle|run|attack)|phoenixarms
+KSante|常态|allout|全盛姿态|姿态|R|进入全盛姿态|姿态结束|武器,移动,普攻,Q,W,E|allout
+Yunara|常态|transcendent|超凡形态|姿态|R|施放定圣诀|超凡结束|动作,普攻,Q,W,E|spell4_(w|e|move)
+Briar|受缚|frenzy|解枷血狂|姿态|WR|W 或 R 进入追猎|脱离血狂|头部,武器,控制权,移动,普攻|frenzy|spell4_transform
+Belveth|常态|true|真实形态|变身|R|消耗珊瑚残片|真实形态结束|身体,移动,普攻,技能动作|_ult
+Swain|人形|demon|恶魔形态|变身|R|施放恶魔升华|维持条件终止|身体,羽翼,移动,R|demon
+Aatrox|常态|worldender|大灭恶魔形态|变身|R|施放大灭|大灭结束|羽翼,轮廓,待机,普攻,技能动作|wings|_ult
+DrMundo|常态|overdose|极限剂量身体|变身|R|施放极限剂量|药剂效果结束|身体,武器,部件,移动|bodyult|weaponult|capacitorult|spell4_run
+Evelynn|常态|shade|恶魔魅影|变身|P|脱战进入魅影|解除魅影|头部,材质,待机,移动,E|stealth|mask_mat
+Senna|常态|wraith|黑雾幽魂|变身|E|自身化为幽魂|脱离幽魂状态|身体,显示,移动|wraith|vfx_body|spell3
+Yone|肉身|spirit|离体灵体|变身|E|灵体离开身体|强制或主动归体|主体绑定,移动,材质,关联实体,E|spell3_(body|spirit|run)
+Anivia|凤凰|egg|凤凰蛋|生命|P|被动可用时受到致命伤害|孵化或蛋被击破|身体,可操作性,受击,复生|egg|rebirth
+Sion|生前|revenant|死后回光返照|生命|P|被击杀后触发被动|生命耗尽|移动,普攻,技能,死亡|passive_
+Karthus|生前|ghost|死后灵体|生命|P|死亡触发被动|灵体消散|移动,施法,死亡|_passive
+KogMaw|生前|detonate|死亡后自爆体|生命|P|死亡进入倒计时|爆炸|移动,普攻,技能,死亡|runde[a]d
+Zac|完整身体|split|分裂重组期|生命|P|被动可用时受到致命伤害|重组或全部细胞消失|身体,控制权,关联实体,复生|death_passive
+Neeko|本体|disguise|伪装目标引用|动态|P|选择允许假扮的目标|伪装解除|外观引用,动作引用|jg_run|animal|jungle_transform
+Viego|本体|possession|夺舍目标引用|动态|P|占据可用的敌方躯体|离体或时限结束|外观引用,动作引用,Q,W,E,装备引用|posses|takeover

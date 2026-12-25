@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "74000",
+  "name": "黑默丁格",
+  "title": "大发明家",
+  "sourceSHA256": "e87281adc668dfb66abcf3396e4fffee6cb142bc9c7e2babcc10238fd7e85e3f",
+  "visible": [
+    "Heimerdinger_Body",
+    "Heimerdinger_L_Weapon",
+    "Heimerdinger_R_Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1467087,
+      "sha256": "f2a0c14d34edcc7960965ce70bf842bc0e88f1058c8be35e75db0db7190972f1"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1427326,
+      "sha256": "3182ef981162f1b555e180ebdd38c5d01abfe655d00663b12efa1922e87e36b3"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1240495,
+      "sha256": "955e2b46c91b0b0a167b07c8896dae78f39a2fb1502e4cc63364070f7648fdc4"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1217627,
+      "sha256": "70c59604744dc7035aaf1c8b35d76414969370fa866ce1195bd6014d5f15149b"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1119118,
+      "sha256": "6b87f41725cf7b9d88212c2c7b16df04f5484fa892de7a5e641d288e6524a1ce"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 892037,
+      "sha256": "1370801db3a55c9d7d629483ff7ab0c448bbe3f172e81d2cb26c543eec3b6c59"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 904400,
+      "sha256": "25202ce0ac710e217324a75832f2e2527c5e526bb9977e9f0848c5f306014cb5"
+    }
+  }
+}

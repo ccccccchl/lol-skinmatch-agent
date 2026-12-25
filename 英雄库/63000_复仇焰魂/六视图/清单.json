@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "63000",
+  "name": "布兰德",
+  "title": "复仇焰魂",
+  "sourceSHA256": "d6215f349bc687d80be9fc3b1b6f529a3049972df5210c7b6dd7cbd7afca00ea",
+  "visible": [
+    "riotRig:lambert4"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1103610,
+      "sha256": "37e53e3639ad98dd66e74fe16081114b246a59aa07487335064c10accc5114d9"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1055814,
+      "sha256": "33f8f080d45594d780ceb6af03e7c1b094e9c12d55ab1706ef44da44779bb39c"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1197401,
+      "sha256": "e0459eb2d876d9545533db3e6e2d9af4406932502328c45bc981ff996b29a32d"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1251159,
+      "sha256": "69f6a3f0e32c541115b67147028e5cdac1473fd549d450aae13f58997d93cc54"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 816862,
+      "sha256": "edaa3bbc8684dda7c28bc02ea0b95b6b72a120ee99ec5e54c1956590cdb15496"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 579188,
+      "sha256": "74a41a633e8d256c5494d09d6dc6c76d294292d4d1e22eead07f288424c29a16"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 612067,
+      "sha256": "20a7bde98db95e08b0c588bea653b66618d215cca8ecddd87e8d8b62d5953c04"
+    }
+  }
+}

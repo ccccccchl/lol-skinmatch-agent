@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "96000",
+  "name": "克格莫",
+  "title": "深渊巨口",
+  "sourceSHA256": "438ade2774cc7027e76944b1d93a3dcc9427528744eba39f62d5c217f97c9fbe",
+  "visible": [
+    "riotRig:MAT_KOGMAW"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1433361,
+      "sha256": "173155d226c8d68015601ac51f53043ae6c7628f3796d75bbd410c80607f6143"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1257920,
+      "sha256": "ea45241fff410dc7166d43fdc62cd947b0b8297be618257c7266763b8d1b3a5d"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1543998,
+      "sha256": "96658072119902d1790f8a218fc2d2bdbfe7dff04c2c4868141fb651a1a0cc01"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1581697,
+      "sha256": "a93b6e1e1871a3468fc90f17a68d6eb8f48845af51e18b8c40f4e39ecdb567d5"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1556922,
+      "sha256": "f05ea66967a8af09cc474069e57be23e9380a7a60fca004d8ef299e00f0f4357"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 1015838,
+      "sha256": "18fb24f6984d7144a31c67cdf5e0b14b391aeb61a38d15e59b189d2326cc5dae"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 932965,
+      "sha256": "3f61cd61e306c0afe3ab68be65eff1c1f24b48942c28f1b0709b5f3fd26d05f6"
+    }
+  }
+}

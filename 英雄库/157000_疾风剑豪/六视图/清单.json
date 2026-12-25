@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "157000",
+  "name": "亚索",
+  "title": "疾风剑豪",
+  "sourceSHA256": "3854e6c80930be6a32c7ba1e770effe515dbcbfd0d8ae4c62466ee611d4a13f7",
+  "visible": [
+    "Yasuo_Base_Mat",
+    "Yasuo_Base_Weapon_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 942260,
+      "sha256": "c1f8276da250b3f388b759f9bfba4822e573d71f50125d1b80bf5ffaa7abdc97"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 874049,
+      "sha256": "834e52d6de8a2c816ce73f52ee3b13fa8e74e74feca620bf9d646a8e2056890d"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 900283,
+      "sha256": "1bc8040e697f4e4eabfa628b4163bb2d68d2a4ecfbe00167bcf06a47b2ebbb8f"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 810054,
+      "sha256": "d422059b06e35575d1f63187e588a78606d5bddc87710719ba84e3c6d72fda08"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 555119,
+      "sha256": "43abe7760af1f3c2a5b712cf90fbd8e66d4b9fb8419249580cf91c351b16f3d9"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 414850,
+      "sha256": "68bf83874bdfc5f8db6ee059ff4995623b9c390dc049f41949a959e4e5526f1a"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 560837,
+      "sha256": "8d3391c6c4d18809c89f30a87780fa70ea5bb6a4806b79eba179d6937f74b868"
+    }
+  }
+}

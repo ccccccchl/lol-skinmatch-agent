@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "112000",
+  "name": "维克托",
+  "title": "奥术先驱",
+  "sourceSHA256": "c261a9d25d586a0e182122918cdcd72b7ba0337340d3a515dcc8fcb86a38768d",
+  "visible": [
+    "Body",
+    "Cape",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 710472,
+      "sha256": "47db44b966f5b33f352b4f741994c565c9c91436d53b6d13b43b6faf5484e19b"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 677130,
+      "sha256": "759715961644e73ce1dee42f43c0c3f24ec6d1446acb1a693b093168ffd2e0fd"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 607456,
+      "sha256": "ae5b9f05f5d18c8a9243e555b3e1ff1a443b0a515f754afde4cad605443c0271"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 608632,
+      "sha256": "491490f8157587502fa6ac0c0e46f39bc611910ece62bff7bdd692b15d6bd4ce"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 584840,
+      "sha256": "6315f33eeedbd4bd73db4fead97ec2151d267d436a98e16df7fcb4e5c4c7150a"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 435357,
+      "sha256": "85ba1b45260f5ab8e38d5e53ed9310b9569e3f75aaab8fd42d0ddd77350be632"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 417411,
+      "sha256": "f0099233821b081b8aad88041b731d72fb0ab80f6dce0b2852d3c9ea32b45674"
+    }
+  }
+}

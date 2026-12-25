@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "910000",
+  "name": "彗",
+  "title": "异画师",
+  "sourceSHA256": "81988878bc96b36a62b6b197ee212479c2b484d12a0d13e0de007824c9a71186",
+  "visible": [
+    "Body",
+    "Brush",
+    "Hair",
+    "PaletteA"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1040720,
+      "sha256": "45d33cb61adf393e767158a18c72d9e1d7116bb919a59935b78766fc89f7e6b4"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 947266,
+      "sha256": "078264af9a961100bea8e893f298968137dea4b5ff3509d869d5ab4d2895fab2"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 702858,
+      "sha256": "70c3a01529d43f4128afdb417f9bf8b449ac38d4d834bb3f520dcb94d3e47300"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 736046,
+      "sha256": "f685bad7028dfe89c60949aafb84cdd457bb0d51526c0472b2c14ed126dc0062"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 705086,
+      "sha256": "19b453c7f596e9c4f37008123c0896364d1a14a3b691be8b05ff2c30a40d89e9"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 513627,
+      "sha256": "2a4976aa1843c342188e9195b6d54bdefd674fbb3fe8700c4785da8fb7c7224e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 516337,
+      "sha256": "9a1ee978e292446066fdb7c3c13af1625a376469f64b5016d3278644b3ecb759"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "skinId": "154000",
+  "title": "生化魔人",
+  "slug": "zac",
+  "url": "https://3d.buguoguo.cn/model-viewer?id=154000&alias=zacrebirthbloblet",
+  "formKey": "split",
+  "formName": "分裂重组期",
+  "siteLabel": "Bloblet",
+  "alias": "zacrebirthbloblet",
+  "name": "扎克",
+  "initial": [
+    "Idle1"
+  ],
+  "clips": [
+    {
+      "name": "初始姿势",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "生化魔人.mp4",
+      "seconds": 0.0,
+      "selected": "初始姿势",
+      "source": "卡达录制 MP4，截取一秒",
+      "cameraWheel": 145,
+      "raw": {
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": 55.0,
+        "duration": 1.4,
+        "codec": "h264"
+      },
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.0,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 15,
+      "visibleFrames": 15,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 145,
+      "file": "动作/001_初始姿势.mp4",
+      "sha256": "adecfcd25153df714a208f954f3b98391da89d669c546d2bed7f1a1e3a7bcd23",
+      "bytes": 47214,
+      "time": "2026-12-24T15:00:52"
+    },
+    {
+      "name": "Death",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "生化魔人.mp4",
+      "seconds": 1.5,
+      "selected": "Death",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 450,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 1.5,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 23,
+      "visibleFrames": 23,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 450,
+      "file": "动作/002_Death.mp4",
+      "sha256": "336d72ee787ad71e258ca9777bb88200eb6872edf8fba012a11e3fdac9632fba",
+      "bytes": 283391,
+      "time": "2026-12-24T15:00:59"
+    },
+    {
+      "name": "Idle1",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "生化魔人.mp4",
+      "seconds": 2.0,
+      "selected": "Idle1",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 2.0,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 30,
+      "visibleFrames": 30,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 270,
+      "file": "动作/003_Idle1.mp4",
+      "sha256": "61279faa87c6f68bd0c9fa9247f9cdcffa4a6bf042886a86168f51153da999d0",
+      "bytes": 387159,
+      "time": "2026-12-24T15:00:55"
+    },
+    {
+      "name": "Run",
+      "tag": "",
+      "fx": false,
+      "group": false,
+      "original": "生化魔人.mp4",
+      "seconds": 0.67,
+      "selected": "Run",
+      "source": "卡达原生导出 MP4",
+      "cameraWheel": 270,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "duration": 0.68,
+      "codec": "h264",
+      "edgeFrames": 0,
+      "checkedFrames": 10,
+      "visibleFrames": 10,
+      "firstVisibleSample": 0,
+      "lastCameraWheel": 270,
+      "file": "动作/004_Run.mp4",
+      "sha256": "9a9e1b4779aa3928aa5b80f930ccfc86861f996deb4ba2e44ddceefb6581252b",
+      "bytes": 195175,
+      "time": "2026-12-24T15:01:02"
+    }
+  ],
+  "model": {
+    "meshes": 1,
+    "materials": 1,
+    "images": 1,
+    "textures": 1,
+    "skins": 1,
+    "animations": 3,
+    "animationNames": [
+      "Death",
+      "Idle1",
+      "Run"
+    ],
+    "materialNames": [
+      "Body"
+    ],
+    "siteParts": [
+      {
+        "name": "Body",
+        "visible": true
+      }
+    ],
+    "partsVerified": true,
+    "original": "生化魔人.glb",
+    "source": "卡达完整文件 全部动画",
+    "removeHiddenMeshes": false,
+    "note": "GLB 不保证包含网页运行时的粒子特效，需结合视频核对",
+    "file": "完整模型.glb",
+    "sha256": "fc6690f5e5ef0a93659ddae58701d3c4fe788f1b2d9e197e5c2bcbe4e907ddf1",
+    "bytes": 144332,
+    "time": "2026-12-24T14:19:14"
+  },
+  "unmatched": []
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "skinId": "429000",
+  "name": "卡莉丝塔",
+  "title": "复仇之矛",
+  "sourceSHA256": "3143e75459388261179278f202cb1e1218d44942dfb42ffcfef4844edcff6caa",
+  "visible": [
+    "Kalista",
+    "Spear"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "opaqueMaterials": [
+    "Spear"
+  ],
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 582896,
+      "sha256": "af538731b7a759ff7a6158c47c396a37c65cdba1f80f46351880a9af6a8d05c2"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 539915,
+      "sha256": "eaeb8788f7d050f1870e0e6f1c6028e5b3bcf7680ba4a5e46076689cdbe5f269"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 576612,
+      "sha256": "fc127d139d79c5b20954599d0feb49085a627f00bcff228c14eb8084fd9517d0"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 575098,
+      "sha256": "5361d8b5dd448ac6d37ab9d5e3d4d6b78f018b907250a88a0a2e049c89352f47"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 399084,
+      "sha256": "e91d962cca43413b2db783eee7261077caad8a64363ffd4d5b08d2da07cdd375"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 361948,
+      "sha256": "970e84e1dc8a28c2bc4dd3592727847261b6ac4ceaf741a1be873a5d2360dc88"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 389910,
+      "sha256": "ef5bdceaccd6899d10630dd0ef33ee625d5082d5c4dda3ee6b72885bcb5232d9"
+    }
+  }
+}

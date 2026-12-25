@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "266000",
+  "name": "亚托克斯",
+  "title": "暗裔剑魔",
+  "sourceSHA256": "3574783469e73194465c870e46575cc3d9a5df84b0cf50d547549d7581df67d5",
+  "visible": [
+    "Banner",
+    "Body",
+    "Shoulder",
+    "Sword"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 882612,
+      "sha256": "d2f71758baacfdb153789d3fb4c39492ffa225bbd1993a931ccaea132a134726"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 689757,
+      "sha256": "92effae233997226166031577ae3712915fdf7f838e319516423d65ce3ca5e4b"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 756776,
+      "sha256": "4501f8fe8e6fe084728134399eb92fe69ca87fb1ab2f3b8550c998eb31d12e3d"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 787170,
+      "sha256": "45b0c1952289a41a155ed511d2e42fbdcb18fb815d3fc0de5d0457d4f7296be5"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 679300,
+      "sha256": "e92c53c248bfbc25dddd44d18ba423f3f977e84711363cf14128765ae9394186"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 554030,
+      "sha256": "994918cb73ccb5d1c4b19b5a131962911539ff1515499ee537dad56621f85b80"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 565059,
+      "sha256": "1cd8573882d77fd85dcf9c924ec878bab4af4a6b67bbb676fdc9c7e7ccbba4cc"
+    }
+  }
+}

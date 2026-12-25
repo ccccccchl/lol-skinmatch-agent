@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "56000",
+  "name": "魔腾",
+  "title": "永恒梦魇",
+  "sourceSHA256": "41ee7f6edf26b43e45dde9f1b79b286a811ab068fdf6914683a8bc75e276e220",
+  "visible": [
+    "riotRig:lambert2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 682120,
+      "sha256": "b1de5fddec965a94057d8275daa54a69866d50a64b13640dd79d36912d83e4db"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 627618,
+      "sha256": "2ff616a1d165ee8841de57b920988bae58f6023f3a0cca59af6a5b78e09302dd"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 600470,
+      "sha256": "07c6550ad82a0444dfb953fa9b6b16a74d2052bd7a099980b19168afdb324afb"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 613278,
+      "sha256": "3e80ca67d06429723063a651f4ed67fed4274f5be2914097fdf787b6fa6f7b5b"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1320761,
+      "sha256": "aaec63f5cab70a56dbef9a90afaa4789a9071ec986bea71dec91cf536297b0e6"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 1097252,
+      "sha256": "3ddea27c09fb354afe61627ddcfae4f9aa735b2e58ec50b18d1d294f19d52571"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 585320,
+      "sha256": "01ceaa923c95f35a773c5a42edbeef083c89ee8033ccc03f845a2018f6f57568"
+    }
+  }
+}

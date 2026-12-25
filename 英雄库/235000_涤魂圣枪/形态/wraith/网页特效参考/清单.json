@@ -1,0 +1,63 @@
+{
+  "url": "https://3d.buguoguo.cn/model-viewer?id=235000",
+  "skinId": "235000",
+  "animation": "Spell3_Idle",
+  "seconds": 1.3,
+  "sourceIndex": 73,
+  "sourceSHA256": "db317c31220f7a50d73dc624076b0e158a85ca8e4ca0fe6bf3eb16ac45d4c88f",
+  "projection": "perspective",
+  "fov": 30,
+  "shadow": false,
+  "source": "卡达网页直接导出透明 PNG，1:1，关闭空白裁剪",
+  "note": "网页黑雾六方向参考。正下方有异常色带，仰视采用斜下方约 63°。不用于正交测量。",
+  "files": [
+    {
+      "file": "正视图.png",
+      "sha256": "b4d884a12a0069d0c2f972a60a6558bf77808f8c6d4558b2fae7b9482e96cd5c",
+      "size": [
+        1986,
+        1986
+      ]
+    },
+    {
+      "file": "后视图.png",
+      "sha256": "da8bbf1fefc57f060bac982d090550016e96b05e6f7d31e5c8db35b9cd50c1df",
+      "size": [
+        1986,
+        1986
+      ]
+    },
+    {
+      "file": "左视图.png",
+      "sha256": "fa18d17ce2db419c72b603cb1fc4bbb9eba16e6a839206b686b084bf51256b12",
+      "size": [
+        1986,
+        1986
+      ]
+    },
+    {
+      "file": "右视图.png",
+      "sha256": "8d1d1a57efc6c332f18d1b8cbfd6f23a1bcad2420a85bfbf0ebd6d8d965818d9",
+      "size": [
+        1986,
+        1986
+      ]
+    },
+    {
+      "file": "俯视图.png",
+      "sha256": "1c4c38b66b8dfa1e52150d5ab18ef8585999640f86947222daeceecf6c4a2a14",
+      "size": [
+        1986,
+        1986
+      ]
+    },
+    {
+      "file": "仰视图.png",
+      "sha256": "059eaf06f79fffeb458829e3ddd96a4bd09b213f7afbe35703e78e3d3b976fa8",
+      "size": [
+        1986,
+        1986
+      ]
+    }
+  ]
+}

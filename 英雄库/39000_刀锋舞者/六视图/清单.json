@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "39000",
+  "name": "艾瑞莉娅",
+  "title": "刀锋舞者",
+  "sourceSHA256": "6bc79e52b861ff6889cfab87d23e71af57315d8439b2992fedfb526976845d9d",
+  "visible": [
+    "Irelia_Base_Mat",
+    "Irelia_Skin05_Mat",
+    "blades"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 909837,
+      "sha256": "b01b6b7df26d0dddb1f7fd6f05824c95cd4ab1d36750c846d43190491954d57c"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 823625,
+      "sha256": "665a904ea4f1e2dfc413f8f161afd17a2c57e5e6a4111603b832b34eb08145e3"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 774317,
+      "sha256": "afb69df12fcbc163e251446798234beb11c508eec50a5ebf362cb6e60d73709a"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 759886,
+      "sha256": "ee739882fe1081289799b15a451a1bed519cfc0412162c7012e4913805efd7b7"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 593763,
+      "sha256": "1eb5a6b1f1ba1a6ad2cf4adebb211c0eafb0c8622abf390588679690a39ac2a3"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 415522,
+      "sha256": "53d52211b4f09c7d4e6097674eea9a2b6109f0cc19a6c9c71fcc04fa042c6b14"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 515011,
+      "sha256": "802d9022bb30b45eaeca6c2684e9818710011bed3f43035be6aca911ae27874a"
+    }
+  }
+}

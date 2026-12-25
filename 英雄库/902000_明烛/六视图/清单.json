@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "skinId": "902000",
+  "name": "米利欧",
+  "title": "明烛",
+  "sourceSHA256": "64e1ee5e90531fce7b47abb7b0cd80e207f7740e0d423a0547b48ca2042cbfa7",
+  "visible": [
+    "Backpack",
+    "Body",
+    "FireBuddy_Eye_Left",
+    "FireBuddy_Eye_Right",
+    "FireBuddy_Mouth"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1302959,
+      "sha256": "0638cdda607105b12b0474fc560af51eaf1341794657fc8f9bde616ec93667a6"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1293501,
+      "sha256": "d7c81f2d03432efb51755ae9f4370c8dda13f3a40518857b57ac8da89f1b7aab"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1469153,
+      "sha256": "275f5c8c9d609409107257480fa7182e88edb3be71a117c439d02b19acec37b3"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1472315,
+      "sha256": "7ec4ada43a1003ca4c6ece199d669038194a18c6ff80ecc0efaa6ea360afb23c"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1421989,
+      "sha256": "8cf2c963f4ffc2b5ea9e3306f791ff0022515e3a3b5e9f8fd1b7ec74f939f462"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 719310,
+      "sha256": "6c738b4c93a6dd194c95122d65306644ed3d86fb4ceaea6d2403fc77638599b0"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 828920,
+      "sha256": "41eb61c15bda05ba70d59b3b48ba03f52e699e7b3507c52153229d786e8033d1"
+    }
+  }
+}

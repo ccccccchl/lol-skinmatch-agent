@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "127000",
+  "name": "丽桑卓",
+  "title": "冰霜女巫",
+  "sourceSHA256": "105ebf5a71d3b6caa05cb03f98dd3cb8320619c8e5486d5fa7b2b1c8eaaa7c30",
+  "visible": [
+    "Lissandra_Death_subm",
+    "Lissandra_Model_Lissandra1"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 823043,
+      "sha256": "cbad484e7f641a5ad9fa6f7ff365fb84030f06eedff9577a22d97e12a2b5821f"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 782375,
+      "sha256": "99c029e555d4a2197bf418889ff920d6c0fd6d18a89878014f230c534155d570"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 678158,
+      "sha256": "54bd1642351e29c74d1ca16bc2252d415d9ca6b34cc48d818984ed0f1e4b90f6"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 631455,
+      "sha256": "0bc8ea7dc853129e518197b7071135f20941c4a48a42faca05f918c62fab1497"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 464097,
+      "sha256": "0cb664a665ad84e6061db615fa64ddad347a7e88f70fb7d2458f777a17c55ecb"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 253813,
+      "sha256": "a84604c5c79b351e2885a9e5b0d3f5cdbd990dbfd798ec9a6b588d59db73d859"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 441379,
+      "sha256": "9da524fa63fd294c60dad2b5dd291761987e8ddbb284074e10d8b27a9660abfe"
+    }
+  }
+}

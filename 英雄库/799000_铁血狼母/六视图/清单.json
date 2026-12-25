@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "799000",
+  "name": "安蓓萨",
+  "title": "铁血狼母",
+  "sourceSHA256": "f63b2ab45a96465b5a9fb9dd6b3bed97885c2d2b31c6ff5afb74b5506da31360",
+  "visible": [
+    "Body",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 383443,
+      "sha256": "3765893e24cdea9a04691052ac0542a45309d4c44397cd80553bacc67f86bc0a"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 344607,
+      "sha256": "5a6b1266d3d8fecca2b4125ca4efa7cbbec1e9898b3d2a2f4096a3dc039a1fe9"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 271237,
+      "sha256": "37caf7659b570bf97e6574108eba512cd96c16fb226e02b0175f41474956a256"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 266542,
+      "sha256": "f03494bbcd006eb2089ab721481e24e07b4d60999cfc5ce88834e78c061d4a73"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 268248,
+      "sha256": "168a000e9515e13af3fc744f19c34a672b355de382f1dc475e1d2e92a8a7953c"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 246041,
+      "sha256": "02090e29b0b24678d1b25c05b7c4b190958b50d7aa4243f287125583b28d9eb0"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 209436,
+      "sha256": "cd36970ca0c13856223478888f4c96506ddc624dbc7a17a68b06672b065ce931"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "29000",
+  "name": "图奇",
+  "title": "瘟疫之源",
+  "sourceSHA256": "225b06edc08c8ce2d0515381f94817320246696833ed9652e68c67006ede5b72",
+  "visible": [
+    "pasted__twitch"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 780079,
+      "sha256": "a4619ccf3e8b9126397b1a41692e1a5f3319c85e3be00db28d43bbf44e905195"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 746659,
+      "sha256": "4a99d1b671d3c3e33853b24c893f3f291be6f4a7336122a852bf8ae020c9220f"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 687131,
+      "sha256": "084945d524a2ca29fb1c74230837a5a19de23b601dbfb246d8ec3cf11589fa74"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 668592,
+      "sha256": "19610a49b34caa48690038189413f852e32b7a21a1505994e38faee434afa14f"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 889365,
+      "sha256": "80ce1332487e33f9f65dfc71e31539b4c622dd89e7ef4e4d5546cf52895b1b22"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 707871,
+      "sha256": "8f088178b4a8bbfc4e95efb2e103db492d7cee04e53db95e549ee803ddf99f5a"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 498109,
+      "sha256": "8b6e541066d232fceb1ed8afb62c17de51f8a4ed1840562267513fa4a8418209"
+    }
+  }
+}

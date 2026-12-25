@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "91000",
+  "name": "泰隆",
+  "title": "刀锋之影",
+  "sourceSHA256": "ca2e1b39189478c745928855692935464e816b55842ced939b3c8473b8743702",
+  "visible": [
+    "lambert5"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1290282,
+      "sha256": "4001072db92661b10595567f24e98007fd4588fb4f951024f6ef2c5b0f095871"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1328780,
+      "sha256": "78d4e01779dbb017ffe1ee273e687662fb58e9b02199ed1aaac8ae2c7b6a2e5c"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 752428,
+      "sha256": "1723627052d53a4448674c150e69be867edbe345449002092c322baf1c36a28a"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 774920,
+      "sha256": "55ebd79f3c5a3f2966ebafbb790d89e30acc77b999183e849a3cfca6977771df"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 735318,
+      "sha256": "c176538d7af2b674d46f3d5e868089ddee0037193b40e47926facf0351bf1cf1"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 505903,
+      "sha256": "2c7c558ca9d605c974cf7139fb92e74f161238f51dbd999209be8d062748018a"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 642584,
+      "sha256": "cfb67600e25dfdcd876d91daa1a78074f85aac02be7d7c1fae12734cb2795d92"
+    }
+  }
+}

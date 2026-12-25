@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "107000",
+  "name": "雷恩加尔",
+  "title": "傲之追猎者",
+  "sourceSHA256": "525e510c39f3f31c077609f9922f09209a5dadf608ec9f79e0423db458dc57a5",
+  "visible": [
+    "Rengar_Base_MD_Material"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 987566,
+      "sha256": "2c1ab2de3608bbf34ca6a62e8334417ab5a062c77723c1d847de3ac2e3ea40c9"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 861147,
+      "sha256": "208a3cf329142b27d8fddeb7a052de02e9602dc7701771c0280bcb1f3e64336a"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 829675,
+      "sha256": "b84323c6f4bdced1b403833e055f94ea3641c03a3c059fa4f2536c38094e85f3"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 791555,
+      "sha256": "ea7c04455976ffb64b95a15b6d8a7428ff928d4894005f69a7d08be342332103"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 732646,
+      "sha256": "0edf30de3972c9a63377b4e4f4e34629189d70911159dfb774900c97e135c241"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 581390,
+      "sha256": "317b719a0b4c6ef12c6963981a25c2e01f05de7f430e6e6efeebd98982b58173"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 554590,
+      "sha256": "c443c7dbd55290d3e806ea0246d62ebf9e97a1e5301ad99a8e1d23123be1b376"
+    }
+  }
+}

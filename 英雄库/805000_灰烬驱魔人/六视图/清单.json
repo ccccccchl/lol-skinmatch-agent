@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "skinId": "805000",
+  "name": "洛克",
+  "title": "灰烬驱魔人",
+  "sourceSHA256": "1bd2df0126dd962fc3853eb181b00123ecb0457b31239dd2246ef17408eb2fd6",
+  "visible": [
+    "Body",
+    "Case",
+    "Glasses",
+    "Hair",
+    "Head",
+    "Nailbelt",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1016527,
+      "sha256": "1297e7a5d621de4d8a8a1824935ecdf2e194657f4146004d07decaf24f31da1b"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1084016,
+      "sha256": "76642bc5e339483d60d3124d33816789ba952c08c24192a059b1fd8e2cfb0b50"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 773406,
+      "sha256": "6ce84be2c07b2241fa88327e3f1333d86862b589d0a48e2cb614b81f9271900d"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 798309,
+      "sha256": "f851e5f6d48870348d801f651050f3d378d6f5c5fc9323a7c3e9d81c0fd6cef3"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 825620,
+      "sha256": "65304b5c38c09b9e7e690cf21e260dedc51b103770ce2851ba81e4f4eade60f5"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 512252,
+      "sha256": "7a1301305521c2109007323c73ae6919b9b16f876903e72467552c94ea3e5069"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 583582,
+      "sha256": "d60399b020b0858ed50dd2c968671a9140eaaf9104c55dc06605ce9dc5b427bc"
+    }
+  }
+}

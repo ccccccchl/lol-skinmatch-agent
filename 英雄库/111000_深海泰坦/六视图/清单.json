@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "111000",
+  "name": "诺提勒斯",
+  "title": "深海泰坦",
+  "sourceSHA256": "1fe9cebdd12d13aaab209bb0010266f4828bd1e5225ad60dd35d7cff84da3d6d",
+  "visible": [
+    "anchor",
+    "blinn1"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 813897,
+      "sha256": "4a6b7d5d1422ed7bd271c488d052b844721d6fdc032317ac0ccfeeccfa4c658d"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 778445,
+      "sha256": "59ed4c7b66aa9302351a1b6afcd552e8da807e099ecc43304da5db0177901d65"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 427358,
+      "sha256": "2816aeeda96a29d96a319579b73bc6fe004ec22f95c01dd7cc020c96060afd0a"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 436732,
+      "sha256": "f60345d251e425727a3c63820eb96251cf05e194f89f947a33d409406b67def5"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 421152,
+      "sha256": "f0f8eba5f831282df270089aac3eaa6f76f4e47e46f50855a5e160d3b33dcef1"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 397235,
+      "sha256": "c6dfb8d9b24b6cc8bb5fae52a3320b4ebd7e3470629f1c52d7bca9d5e790893d"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 376996,
+      "sha256": "c484a699772e8e4b86df3426ad07adf587f36bc10876d9aa5e249925cb9efefc"
+    }
+  }
+}

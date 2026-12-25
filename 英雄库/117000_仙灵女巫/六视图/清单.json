@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "117000",
+  "name": "璐璐",
+  "title": "仙灵女巫",
+  "sourceSHA256": "b1367701fbca512dcb4870ed910802de85b7622c456e1dabdf89c34b90e12e49",
+  "visible": [
+    "Base_MAT"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1167522,
+      "sha256": "32e70cd76648250ca5902d9cd3f846081214b7363296c50456aecee1192146b5"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 911592,
+      "sha256": "1cb260d2dde7481bf166a0d8710e551489f8d435c9a6aaf68b7be01bdb3f93b6"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1101982,
+      "sha256": "8574c5919b978b5a0875866d2937fbfcd497c14c6730701e6ac41bbf72ba9483"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1120421,
+      "sha256": "1b98992e3a3dc4daffa709177707f0db57a3ebd5645959739068de143b0f690a"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1142372,
+      "sha256": "ccb0155ce8aae03eba50b9887b1710315e6173ef9d3a54b03d01c9bfbe09dc79"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 819851,
+      "sha256": "1d87ed41d07bafaec417d48ad17010159519af3bcdb239d556ec17a30e096bb0"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 745679,
+      "sha256": "abc23936c83fd80c3e71f5c11592eed15590a1d848c677149890eca2221d46cd"
+    }
+  }
+}

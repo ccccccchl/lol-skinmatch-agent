@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "421000",
+  "name": "雷克塞",
+  "title": "虚空遁地兽",
+  "sourceSHA256": "17833421fd9879179ee5fc347109e5edffe3927f1a8405851680a44943693439",
+  "visible": [
+    "Body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 711993,
+      "sha256": "1d11de285064eafb617443da0493377e8f6aad875234ce0827fffa357335888f"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 627489,
+      "sha256": "2f8cd631fc66f634a63c4d402bd6b0de32c8cbce50e7e992641d4bc9dd4a9128"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 692957,
+      "sha256": "56fc1de30b32e8f10f0ffc1a32636d7603bd432c5bf49f15b36429a6b890447c"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 707344,
+      "sha256": "6dd95885130790c1de1e757f903c6c6f4ee85b9f1e4e42e34b14b510fcdde168"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 954324,
+      "sha256": "c9e012c09b0d0db2b0ced16062bd264c6d9b5545dfbdf4bbe435d66cd2ce2cf5"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 742596,
+      "sha256": "eb31bea896a66dae909e62058a1bdb07d0739c41cbee1f5f4fe04cabefcac21a"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 544428,
+      "sha256": "3af272fe67c1bc4d7eeb713c71c06d489f52355b35684c556e796dc82027a37b"
+    }
+  }
+}

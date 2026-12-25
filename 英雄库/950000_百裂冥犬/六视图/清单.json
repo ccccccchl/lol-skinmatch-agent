@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "950000",
+  "name": "纳亚菲利",
+  "title": "百裂冥犬",
+  "sourceSHA256": "19fe7a4074c2127c888c62ff4488c40b08f2a195ca49348bbae5129e88922452",
+  "visible": [
+    "Blades",
+    "Body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 435607,
+      "sha256": "78d3ae8be6f38e2bbb3a631f2424f32902830a871c18dfe1024a835b359c346f"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 413687,
+      "sha256": "b32bc232acad4a4e9fe6c48f28a7506ef69d92e4fad47e2e4273bb22641275c4"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 796603,
+      "sha256": "7f7885b3306a5b8fad6d36c436013e0c041f60da60ff78f9629b15aa578dc9eb"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 793563,
+      "sha256": "dd7aea2a91a7b36ff88848510032e148fe1162f0a169669234d00304185f7c59"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 721306,
+      "sha256": "dbabd468000bab8d9a87f700919f26520eb86c87923163ff5c3263391ce49e97"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 621981,
+      "sha256": "7440519842e3d5e930c7f970068b6dde551243be0fb1e3827db6474dd50d4de5"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 413357,
+      "sha256": "c46576e71aeaab0a3724546d53689cdbf6a70daf846870f9025451c31607b332"
+    }
+  }
+}

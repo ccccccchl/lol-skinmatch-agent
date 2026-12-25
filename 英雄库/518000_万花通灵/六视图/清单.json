@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "518000",
+  "name": "妮蔻",
+  "title": "万花通灵",
+  "sourceSHA256": "0f3ee677fb9a30bf3cc896c3cd2f1603e517fd5cb7153284006a980745de37bd",
+  "visible": [
+    "HeadQuills",
+    "Neeko_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 637082,
+      "sha256": "b43a5df0688995f8cb4a5990dddd3445d2701281ac593a33ec6dbe1081665776"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 588132,
+      "sha256": "09d9263d123de32bcaa329c513f5e4d1818227fa5e6248ffbd6ac962d612d639"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 512922,
+      "sha256": "707bbf46c755f99eee1103bb3ddf01b77ec209a3eda0f0094022bc4e666dd1ff"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 502522,
+      "sha256": "d41a40ec5e10920ed6955f28e9f54d5c87eee8faf1f2d157218d3abdbf9d6271"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 421074,
+      "sha256": "b4bde601184f3b2c9f02759ee5a5961f9117c0d1c53f38dfdf9478abde14e6d6"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 311805,
+      "sha256": "5474f052cc9894a9d19c930ae58ffdb5151c11cb9cfbe5404ec2856997f458b0"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 328151,
+      "sha256": "71ac71aa414fed256797ea6c53599d4288dae190a463c124a78ebead75108115"
+    }
+  }
+}

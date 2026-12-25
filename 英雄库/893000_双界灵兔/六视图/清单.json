@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "skinId": "893000",
+  "name": "阿萝拉",
+  "title": "双界灵兔",
+  "sourceSHA256": "f6dfafddbe27e4d3c041dd8687ff6280cf4a2301a066db6d117e3d74c5eeb251",
+  "visible": [
+    "Base",
+    "Hat",
+    "Legs",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 893442,
+      "sha256": "40f3773f578dc9126acf77cc6116e8088886c67e32046c34447973e029f3bc16"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 751929,
+      "sha256": "57c2c272f3b5b8bbdf2127cdf85e88cdaf4d0885725087cdb87d7fbc1bc6252c"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 663541,
+      "sha256": "02fec1648d7514643750460a1aae0407108d78104e68af92eb84f25c61f37bf0"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 666728,
+      "sha256": "0527fb1631754ccdd3c7a01bef2499d7597ca6741f3384e733677092252cd492"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 382651,
+      "sha256": "8fdbbd68e3b9586675c23ce66aa4f28d0d3c20d0db20d5ad206c5db863e6e0c6"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 333679,
+      "sha256": "f5bb5fe7619c259bc8a51666816d0facd44b1b7a6b40a4dbb670da9a09758c7e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 417617,
+      "sha256": "2323611bc6f190610aca8e0c286ead797cb82b1b6d61c23d7af2fc01b967e2a8"
+    }
+  }
+}

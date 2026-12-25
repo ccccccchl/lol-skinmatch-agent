@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "15000",
+  "name": "希维尔",
+  "title": "战争女神",
+  "sourceSHA256": "3677e594b7f271a88007fa68539af51802da515fd73d95240cb760aa1a00658e",
+  "visible": [
+    "pasted__pasted__Sivir_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1037672,
+      "sha256": "0780a9feb8ccf26c9509a3d74edb8ba341214441be628f361e83e390e9641cc5"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 908847,
+      "sha256": "1976d995f81387b02976e4c47ed77c1e2626e6ecfb9d9569c1e78e89f24802be"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1105394,
+      "sha256": "702a0152eaf815615abcf3bf084e66c2849b891ba6cc4916f80d412445fb3f62"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1054397,
+      "sha256": "1ea9740f2e9ddb8e5ed55dc68da4c3ca1b00ded6c39813f353635219bd301fae"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 568975,
+      "sha256": "36ddbc2bc0bd7998752b62a2d5bcde2c423cbbf15a653bbf11eedb5b321b26a2"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 463092,
+      "sha256": "4010a095d1640c239c67f752433a4dc5abbe07c05f290c7b803f1ab04ebb7dc4"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 647288,
+      "sha256": "44c01f0aa73ee49f18b1d14a3b530f0ea6509cb7b09df6ff65883bf386f7b015"
+    }
+  }
+}

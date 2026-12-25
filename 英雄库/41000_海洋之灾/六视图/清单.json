@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "41000",
+  "name": "普朗克",
+  "title": "海洋之灾",
+  "sourceSHA256": "d372debbdab21977a136123917a0accba7de43756b3149357ee6b0bfebdfe666",
+  "visible": [
+    "Body"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1043454,
+      "sha256": "bb5d228ab9fd80544b8038d7af73f0e606364061d32961254a1a8726e8fbae54"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 947831,
+      "sha256": "5784f8add2e9aa1aa7659f839eebb47c459ca87c51edf591ed6a0ca871c0be8b"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 584979,
+      "sha256": "83fab3b8049af51b7bb31adc956c4fea8faa01acb04954f649c98d965c63b184"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 602073,
+      "sha256": "79ed3b6a56108ffcf101ec7bc127fa0c501883c6aa5aa1dd0c27306b348aa720"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 559762,
+      "sha256": "1a096bd8ddfe80b27197259fce539b4a071797d47ebb07bb56fab14141a1a5ec"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 378471,
+      "sha256": "4328a470df81d1171decf2a7f6df9a65e42ea76ecd40cec4c04aba4dd2fb9f6e"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 489685,
+      "sha256": "22be3c3e83373faf6d2170f954be99501eba62ee3f890236acf1cd81ea04091e"
+    }
+  }
+}

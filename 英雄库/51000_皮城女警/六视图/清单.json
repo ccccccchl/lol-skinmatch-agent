@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "51000",
+  "name": "凯特琳",
+  "title": "皮城女警",
+  "sourceSHA256": "8c7b299878931045ac390ab71cf4668c74e58e547efac14116bdf3318e5165d9",
+  "visible": [
+    "Body",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 759369,
+      "sha256": "4374cd91883170598f3a4a534abaaabcca0c2fb9465575e6c6c81965ed4f0c1c"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 675237,
+      "sha256": "1de4b0519dcf2b9a9a505c3c33df16a47b8c0d1ae90c0e196980c9256cef0bdb"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 651375,
+      "sha256": "ce3bed372b0025ef4ee8dcbfa3015c3fd62a0add21e41dd3ff10ff4af1971f0b"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 653831,
+      "sha256": "9d0106ff51c09e411f98ba014b24ad2c3206821b9c9a86811fa5340882f88808"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 367969,
+      "sha256": "cb17f10550e0c0050cc9da51bdc0884f7f812945935df6abb26ee9ac385086b6"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 321996,
+      "sha256": "373f346816b8b26db3f6f52fde13311eb1ac59baa36007dcf731148f5d28cd50"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 399651,
+      "sha256": "8b1985d48a474cc55fbb159a85f1170ac1b2a7a4ed35b166aee1fe4bf30fe265"
+    }
+  }
+}

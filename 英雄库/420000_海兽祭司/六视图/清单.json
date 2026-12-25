@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "420000",
+  "name": "俄洛伊",
+  "title": "海兽祭司",
+  "sourceSHA256": "999b32d41b60d0f9c256db8a61f939aef7e7a733e34723492c4c301b81abf6ec",
+  "visible": [
+    "Tentacle_Mat",
+    "base_mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 266552,
+      "sha256": "236c53ba07a7fb8ecd32cb05cd8ca085fac5018a9c01ca89927f7c80245d7583"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 233663,
+      "sha256": "96f1df83045ea9f192d8be9fd00c98bb6c861d31ee6725933d203e3f7f9eb1fe"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 376501,
+      "sha256": "6a39d475f3010d5805000b31ce609106cadfd1fc71869afe88d2caa8a6d33118"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 377173,
+      "sha256": "fa370cc83c44aead07cb2e4d057eb74aad47985257f32bfd40a09fa4a5f48acd"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 334160,
+      "sha256": "2ef51d79a3cf810b43df332159eacd31cbb549c7e7f1d1d53b5816698438e3eb"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 301345,
+      "sha256": "ed2064490b21f8e6a3480c26ed2826c368cbda05ee827370a2842b460d05d25d"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 258506,
+      "sha256": "5d06752c87fee088c0b587f5436df5050e5884620b0f85e200df911d55228908"
+    }
+  }
+}

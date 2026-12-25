@@ -1,0 +1,237 @@
+﻿英雄,形态,动作号,动作名,L1复核类型,L1复核槽,L1复核事件,当前事件,关联状态,同槽事件或状态,现有阶段,L1与L2,原片
+黛安娜,base,v030,Spell4,技能演示复核,E,E1,E1,,E,E 月神冲刺 · 冲刺末段持刃悬空,同槽已关联,英雄库/131000_皎月女神/动作/030_Spell4.mp4
+奎因,base,v034,Spell2,技能演示复核,W,W1,W1,,W,W 敏锐感知 · 计时子技能复用抬弩动作,同槽已关联,英雄库/133000_德玛西亚之翼/动作/034_Spell2.mp4
+奥莉安娜,base,v018,Spell1,技能演示复核,Q,Q1,Q1,,Q,Q 指令：攻击 · 右手施法变体,同槽已关联,英雄库/61000_发条魔灵/动作/018_Spell1.mp4
+奥莉安娜,base,v019,Spell1B,技能演示复核,Q,Q1,Q1,,Q,Q 指令：攻击 · 左手施法变体,同槽已关联,英雄库/61000_发条魔灵/动作/019_Spell1B.mp4
+奥莉安娜,base,v020,Spell2,技能演示复核,W,W1,W1,,W,W · 腾起抬臂发动脉冲,同槽已关联,英雄库/61000_发条魔灵/动作/020_Spell2.mp4
+奥莉安娜,base,v021,Spell3,技能演示复核,E,E1,E1,,E,E 指令：防卫 · 起跳转身施法主片,同槽已关联,英雄库/61000_发条魔灵/动作/021_Spell3.mp4
+奥莉安娜,base,v022,Spell3B,技能演示复核,E,,,,,E 指令：防卫 · 复用 Spell3 主片（v021）,复用或占位，保留不挂事件,英雄库/61000_发条魔灵/动作/022_Spell3B.mp4
+乌迪尔,base,v071,Spell2 To Idle,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转待机,同槽已关联,英雄库/77000_兽灵行者/动作/071_Spell2 To Idle.mp4
+乌迪尔,base,v072,Spell2 To Run,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转跑动,同槽已关联,英雄库/77000_兽灵行者/动作/072_Spell2 To Run.mp4
+乌迪尔,e,e.v071,Spell2 To Idle,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转待机,同槽已关联,英雄库/77000_兽灵行者/形态/e/动作/071_Spell2 To Idle.mp4
+乌迪尔,e,e.v072,Spell2 To Run,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转跑动,同槽已关联,英雄库/77000_兽灵行者/形态/e/动作/072_Spell2 To Run.mp4
+乌迪尔,q,q.v071,Spell2 To Idle,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转待机,同槽已关联,英雄库/77000_兽灵行者/形态/q/动作/071_Spell2 To Idle.mp4
+乌迪尔,q,q.v072,Spell2 To Run,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转跑动,同槽已关联,英雄库/77000_兽灵行者/形态/q/动作/072_Spell2 To Run.mp4
+乌迪尔,r,r.v071,Spell2 To Idle,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转待机,同槽已关联,英雄库/77000_兽灵行者/形态/r/动作/071_Spell2 To Idle.mp4
+乌迪尔,r,r.v072,Spell2 To Run,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转跑动,同槽已关联,英雄库/77000_兽灵行者/形态/r/动作/072_Spell2 To Run.mp4
+乌迪尔,w,w.v054,Spell2 Attack,动作复核,W,,W1,,W,坚铁甲胄 · 常规普攻,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/054_Spell2 Attack.mp4
+乌迪尔,w,w.v055,Spell2 Attack To Idle,动作复核,W,,W1,,W,坚铁甲胄 · 常规普攻后转待机,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/055_Spell2 Attack To Idle.mp4
+乌迪尔,w,w.v056,Spell2 Attack To Run,动作复核,W,,W1,,W,坚铁甲胄 · 常规普攻后转跑动,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/056_Spell2 Attack To Run.mp4
+乌迪尔,w,w.v057,Spell2 Attack1 To Run,动作复核,W,,W1、W2,,W,坚铁甲胄 · 普通 W 与觉醒 W 共用 · 第一次强化普攻后转跑动,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/057_Spell2 Attack1 To Run.mp4
+乌迪尔,w,w.v058,Spell2 Attack2 To Run,动作复核,W,,W1、W2,,W,坚铁甲胄 · 普通 W 与觉醒 W 共用 · 第二次强化普攻后转跑动,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/058_Spell2 Attack2 To Run.mp4
+乌迪尔,w,w.v059,Spell2 Enhanced Attack1,动作复核,W,,W1、W2,,W,坚铁甲胄 · 普通 W 与觉醒 W 共用 · 第一次强化普攻,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/059_Spell2 Enhanced Attack1.mp4
+乌迪尔,w,w.v060,Spell2 Enhanced Attack2,动作复核,W,,W1、W2,,W,坚铁甲胄 · 普通 W 与觉醒 W 共用 · 第二次强化普攻,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/060_Spell2 Enhanced Attack2.mp4
+乌迪尔,w,w.v061,Spell2 Enhancedattack1 To Idle,动作复核,W,,W1、W2,,W,坚铁甲胄 · 普通 W 与觉醒 W 共用 · 第一次强化普攻后转待机,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/061_Spell2 Enhancedattack1 To Idle.mp4
+乌迪尔,w,w.v062,Spell2 Enhancedattack2 To Idle,动作复核,W,,W1、W2,,W,坚铁甲胄 · 普通 W 与觉醒 W 共用 · 第二次强化普攻后转待机,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/062_Spell2 Enhancedattack2 To Idle.mp4
+乌迪尔,w,w.v063,Spell2 Idle,动作复核,W,,W1,,W,坚铁甲胄 · 甲胄姿态待机,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/063_Spell2 Idle.mp4
+乌迪尔,w,w.v064,Spell2 Idle In,动作复核,W,,W1,,W,坚铁甲胄 · 甲胄姿态跑停转待机,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/064_Spell2 Idle In.mp4
+乌迪尔,w,w.v065,Spell2 Recast,动作复核,W,,W2,,W,坚铁甲胄 · 觉醒重施,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/065_Spell2 Recast.mp4
+乌迪尔,w,w.v066,Spell2 Recast To Idle,动作复核,W,,W2,,W,坚铁甲胄 · 觉醒重施后转待机,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/066_Spell2 Recast To Idle.mp4
+乌迪尔,w,w.v067,Spell2 Recast To Run,动作复核,W,,W2,,W,坚铁甲胄 · 觉醒重施后转跑动,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/067_Spell2 Recast To Run.mp4
+乌迪尔,w,w.v068,Spell2 Run,动作复核,W,,W1,,W,坚铁甲胄 · 甲胄姿态跑动,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/068_Spell2 Run.mp4
+乌迪尔,w,w.v069,Spell2 Run Fast,动作复核,W,,W1,,W,坚铁甲胄 · 甲胄姿态快跑,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/069_Spell2 Run Fast.mp4
+乌迪尔,w,w.v070,Spell2 Run1,动作复核,W,,W1,,W,坚铁甲胄 · 甲胄姿态跑动,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/070_Spell2 Run1.mp4
+乌迪尔,w,w.v071,Spell2 To Idle,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转待机,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/071_Spell2 To Idle.mp4
+乌迪尔,w,w.v072,Spell2 To Run,动作复核,W,,W1,,W,坚铁甲胄 · 普通施放后转跑动,同槽已关联,英雄库/77000_兽灵行者/形态/w/动作/072_Spell2 To Run.mp4
+纳尔,mega,mega.v051,Spell2 Back,技能演示复核,W,W2,W2,,W,W · 巨型纳尔痛殴后摆,同槽已关联,英雄库/150000_迷失之牙/形态/mega/动作/051_Spell2 Back.mp4
+纳尔,mega,mega.v052,Spell2 BASE,技能演示复核,W,W2,W2,,W,W · 巨型纳尔痛殴主动作,同槽已关联,英雄库/150000_迷失之牙/形态/mega/动作/052_Spell2 BASE.mp4
+纳尔,mega,mega.v053,Spell2 Tran,技能演示复核,W,W2,W2,,W,W · 痛殴过渡,同槽已关联,英雄库/150000_迷失之牙/形态/mega/动作/053_Spell2 Tran.mp4
+纳尔,mega,mega.v054,Spell2 Tran Base,技能演示复核,W,W2,W2,,W,W · 痛殴过渡基础片,同槽已关联,英雄库/150000_迷失之牙/形态/mega/动作/054_Spell2 Tran Base.mp4
+崔斯特,base,v031,Spell3,技能演示复核,R,R2,R2,,R,R 命运 · 再次施放传送起手,同槽已关联,英雄库/4000_卡牌大师/动作/031_Spell3.mp4
+崔斯特,base,v032,Spell4,技能演示复核,R,R2,R2,,R,R · 低头收臂引导传送,同槽已关联,英雄库/4000_卡牌大师/动作/032_Spell4.mp4
+乐芙兰,base,v027,Spell1 To Idle,技能演示复核,Q,Q1、R1,Q1、R1,,Q、R,Q 恶意魔印 / R 复制 Q · 收杖转待机,同槽已关联,英雄库/7000_诡术妖姬/动作/027_Spell1 To Idle.mp4
+乐芙兰,base,v028,Spell1 To Run,技能演示复核,Q,Q1、R1,Q1、R1,,Q、R,Q 恶意魔印 / R 复制 Q · 收杖转跑动,同槽已关联,英雄库/7000_诡术妖姬/动作/028_Spell1 To Run.mp4
+易,base,v043,Spell1,技能演示复核,,,,,,Spell1 · 复用普攻挥剑动作占位,未指定技能槽,英雄库/11000_无极剑圣/动作/043_Spell1.mp4
+希维尔,base,v033,Spell3,技能演示复核,,,,,,共用或占位 · 持刃待机共用片,未指定技能槽,英雄库/15000_战争女神/动作/033_Spell3.mp4
+希维尔,base,v034,Spell4,技能演示复核,W,W1,W1,,W,W 弹射 · 标记相关动作,同槽已关联,英雄库/15000_战争女神/动作/034_Spell4.mp4
+提莫,base,v055,Spell2 To Run,技能演示复核,W,W2,W2,,W,W · 主动加速后转跑动,同槽已关联,英雄库/17000_迅捷斥候/动作/055_Spell2 To Run.mp4
+崔丝塔娜,base,v032,Spell1,技能演示复核,,,,,,共用或占位 · 静态持炮姿势,未指定技能槽,英雄库/18000_麦林炮手/动作/032_Spell1.mp4
+崔丝塔娜,base,v037,Spell2 Spell3,技能演示复核,E,E1,E1,,E,W 火箭跳跃途中接 E 爆炸火花 · 炮口动作,同槽已关联,英雄库/18000_麦林炮手/动作/037_Spell2 Spell3.mp4
+崔丝塔娜,base,v038,Spell2 Spell4,技能演示复核,R,R1,R1,,R,W 火箭跳跃途中接 R 毁灭射击 · 炮口动作,同槽已关联,英雄库/18000_麦林炮手/动作/038_Spell2 Spell4.mp4
+沃里克,base,v052,Spell1 · Turn,技能演示复核,Q,Q1,Q1,,Q,Q · 撕咬衔接转身,同槽已关联,英雄库/19000_祖安怒兽/动作/052_Spell1 · Turn.mp4
+厄运小姐,base,v025,Spell2,技能演示复核,,,,,,Spell2 · 复用 Spell1 双枪动作占位,未指定技能槽,英雄库/21000_赏金猎人/动作/025_Spell2.mp4
+基兰,base,v016,Spell2,技能演示复核,Q,Q1,Q1,,Q,Q 定时炸弹 · 投出与附着的辅助配置,同槽已关联,英雄库/26000_时光守护者/动作/016_Spell2.mp4
+图奇,base,v032,Spell4,技能演示复核,R,R1,R1,,R,R · 强化十字弩穿透射击,同槽已关联,英雄库/29000_瘟疫之源/动作/032_Spell4.mp4
+科加斯,base,v006,Crit,技能演示复核,E,E2,E2,恐惧之刺强化,E,E · 恐惧之刺强化普攻，双爪合击,同槽已关联,英雄库/31000_虚空恐惧/动作/006_Crit.mp4
+科加斯,base,v020,Spell1,技能演示复核,W,W1,W1,,W,W · 野性尖叫，张口向前咆哮,同槽已关联,英雄库/31000_虚空恐惧/动作/020_Spell1.mp4
+科加斯,base,v021,Spell2,技能演示复核,R,R1,R1,,R,R · 盛宴，俯身吞咬目标,同槽已关联,英雄库/31000_虚空恐惧/动作/021_Spell2.mp4
+科加斯,base,v022,Spell3,技能演示复核,,,,,,废弃方案 · 双爪上举后向两侧下压,未指定技能槽,英雄库/31000_虚空恐惧/动作/022_Spell3.mp4
+科加斯,base,v023,Spell4,技能演示复核,Q,Q1,Q1,,Q,Q · 破裂，选定地面后扬身施法,同槽已关联,英雄库/31000_虚空恐惧/动作/023_Spell4.mp4
+阿木木,base,v016,Spell3,技能演示复核,E,E2,E2,,E,E · 抬头张臂释放范围伤害,同槽已关联,英雄库/32000_殇之木乃伊/动作/016_Spell3.mp4
+拉莫斯,base,v015,Spell2,技能演示复核,,,,,,Spell2 · 复用 Spell3 收身动作占位,未指定技能槽,英雄库/33000_披甲龙龟/动作/015_Spell2.mp4
+拉莫斯,base,v016,Spell3,技能演示复核,,,,,,Spell3 · 与 Spell2 共用的收身主片,未指定技能槽,英雄库/33000_披甲龙龟/动作/016_Spell3.mp4
+蒙多医生,base,v025,Idle In Passive,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动转待机,同槽已关联,英雄库/36000_祖安狂人/动作/025_Idle In Passive.mp4
+蒙多医生,base,v039,Run Passive -90,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动转向（-90）,同槽已关联,英雄库/36000_祖安狂人/动作/039_Run Passive -90.mp4
+蒙多医生,base,v040,Run Passive 0,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动循环,同槽已关联,英雄库/36000_祖安狂人/动作/040_Run Passive 0.mp4
+蒙多医生,base,v041,Run Passive 90,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动转向（90）,同槽已关联,英雄库/36000_祖安狂人/动作/041_Run Passive 90.mp4
+蒙多医生,base,v042,Run Passive Trans,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动转举刀跑动,同槽已关联,英雄库/36000_祖安狂人/动作/042_Run Passive Trans.mp4
+蒙多医生,overdose,overdose.v025,Idle In Passive,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动转待机,同槽已关联,英雄库/36000_祖安狂人/形态/overdose/动作/025_Idle In Passive.mp4
+蒙多医生,overdose,overdose.v039,Run Passive -90,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动转向（-90）,同槽已关联,英雄库/36000_祖安狂人/形态/overdose/动作/039_Run Passive -90.mp4
+蒙多医生,overdose,overdose.v040,Run Passive 0,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动循环,同槽已关联,英雄库/36000_祖安狂人/形态/overdose/动作/040_Run Passive 0.mp4
+蒙多医生,overdose,overdose.v041,Run Passive 90,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动转向（90）,同槽已关联,英雄库/36000_祖安狂人/形态/overdose/动作/041_Run Passive 90.mp4
+蒙多医生,overdose,overdose.v042,Run Passive Trans,动作复核,P,,,垂刀姿态,P,想去哪就去哪 · 垂刀跑动转举刀跑动,同槽已关联,英雄库/36000_祖安狂人/形态/overdose/动作/042_Run Passive Trans.mp4
+娑娜,base,v017,Spell1,技能演示复核,Q,Q1,Q1,,Q,Q 英勇赞美诗 · 转身拨弦,同槽已关联,英雄库/37000_琴瑟仙女/动作/017_Spell1.mp4
+娑娜,base,v018,Spell2,技能演示复核,W,W1,W1,,W,W 坚毅咏叹调 · 双手抬起，琴身升高,同槽已关联,英雄库/37000_琴瑟仙女/动作/018_Spell2.mp4
+娑娜,base,v019,Spell3,技能演示复核,E,E1,E1,,E,E 迅捷奏鸣曲 · 琴身快速反向侧倾后回正,同槽已关联,英雄库/37000_琴瑟仙女/动作/019_Spell3.mp4
+库奇,base,v030,Spell4,技能演示复核,R,R1,R1,,R,R · 机身后坐发射导弹,同槽已关联,英雄库/42000_英勇投弹手/动作/030_Spell4.mp4
+卡尔玛,base,v030,Spell3 Base,技能演示复核,R,R1,R1,,R,R 梵咒 · 施放时抬手,同槽已关联,英雄库/43000_天启者/动作/030_Spell3 Base.mp4
+斯维因,base,v024,Passive,技能演示复核,E,E3,E3,,E,E · 人形拉回目标,同槽已关联,英雄库/50000_诺克萨斯统领/动作/024_Passive.mp4
+斯维因,base,v025,Passive Idle,技能演示复核,E,E3,E3,,E,E · 原地拉回目标,同槽已关联,英雄库/50000_诺克萨斯统领/动作/025_Passive Idle.mp4
+斯维因,base,v026,Passive Run,技能演示复核,E,E3,E3,,E,E · 移动中拉回目标,同槽已关联,英雄库/50000_诺克萨斯统领/动作/026_Passive Run.mp4
+斯维因,demon,demon.v015,Passive,技能演示复核,E,E3,E3,,E,E · 恶魔形态拉回目标,同槽已关联,英雄库/50000_诺克萨斯统领/形态/demon/动作/015_Passive.mp4
+凯特琳,base,v025,Passive,技能演示复核,P,P1,P1,,P,P · 爆头射击,同槽已关联,英雄库/51000_皮城女警/动作/025_Passive.mp4
+凯特琳,base,v026,Passive To Idle,技能演示复核,P,P1,P1,,P,P · 爆头转待机,同槽已关联,英雄库/51000_皮城女警/动作/026_Passive To Idle.mp4
+凯特琳,base,v027,Passive To Run,技能演示复核,P,P1,P1,,P,P · 爆头转跑动,同槽已关联,英雄库/51000_皮城女警/动作/027_Passive To Run.mp4
+布里茨,base,v016,Spell2,技能演示复核,Q,,,,,Q 机械飞爪 · 动作复用占位,复用或占位，保留不挂事件,英雄库/53000_蒸汽机器人/动作/016_Spell2.mp4
+墨菲特,base,v018,Spell1 Attack,技能演示复核,W,W1,W1,,W,W · 雷霆拍击双拳下砸,同槽已关联,英雄库/54000_熔岩巨兽/动作/018_Spell1 Attack.mp4
+墨菲特,base,v019,Spell1 Attack Low,技能演示复核,W,W1,W1,,W,W · 雷霆拍击双拳下砸,同槽已关联,英雄库/54000_熔岩巨兽/动作/019_Spell1 Attack Low.mp4
+卡特琳娜,base,v024,Spell2 Throw,技能演示复核,W,W1,W1,,W,W · 向上抛匕首,同槽已关联,英雄库/55000_不祥之刃/动作/024_Spell2 Throw.mp4
+卡特琳娜,base,v026,Spell4,技能演示复核,R,R1,R1,,R,R · 展开双刃连续旋转,同槽已关联,英雄库/55000_不祥之刃/动作/026_Spell4.mp4
+嘉文四世,base,v023,Spell4,技能演示复核,R,R1,R1,,R,R · 持枪跃起落地围困,同槽已关联,英雄库/59000_德玛西亚皇子/动作/023_Spell4.mp4
+嘉文四世,base,v024,Spell6,技能演示复核,R,R1,R1,,R,R · 持枪跃起落地围困,同槽已关联,英雄库/59000_德玛西亚皇子/动作/024_Spell6.mp4
+孙悟空,base,v006,Crit,技能演示复核,Q,Q1、W2,Q1、W2,,Q、W,Q · 粉碎打击强化攻击，举棍下砸,同槽已关联,英雄库/62000_齐天大圣/动作/006_Crit.mp4
+孙悟空,base,v019,Spell1,技能演示复核,E,E1,E1,,E,E · 腾云突击飞行中持棍前伸,同槽已关联,英雄库/62000_齐天大圣/动作/019_Spell1.mp4
+孙悟空,base,v020,Spell2,技能演示复核,W,W1,W1,,W,W · 举棍翻转留下分身,同槽已关联,英雄库/62000_齐天大圣/动作/020_Spell2.mp4
+孙悟空,base,v022,Spell4,技能演示复核,R,R1,R1,,R,R · 横棍连续旋转,同槽已关联,英雄库/62000_齐天大圣/动作/022_Spell4.mp4
+波比,base,v031,Spell1,技能演示复核,Q,Q1,Q1,,Q,Q · 腾起举锤砸地,同槽已关联,英雄库/78000_圣锤之毅/动作/031_Spell1.mp4
+波比,base,v032,Spell1 To Idle TRAN,技能演示复核,Q,Q1,Q1,,Q,Q · 砸地后转待机,同槽已关联,英雄库/78000_圣锤之毅/动作/032_Spell1 To Idle TRAN.mp4
+波比,base,v033,Spell1 To Run TRAN,技能演示复核,Q,Q1,Q1,,Q,Q · 砸地后转跑动,同槽已关联,英雄库/78000_圣锤之毅/动作/033_Spell1 To Run TRAN.mp4
+波比,base,v036,Spell3,技能演示复核,E,E1,E1,,E,E · 俯身持锤冲撞,同槽已关联,英雄库/78000_圣锤之毅/动作/036_Spell3.mp4
+古拉加斯,base,v002,Attack Passive,技能演示复核,W,W2,W2,,W,W · 饮酒后举桶重击,同槽已关联,英雄库/79000_酒桶/动作/002_Attack Passive.mp4
+古拉加斯,base,v022,Spell3,技能演示复核,E,E1,E1,,E,E · 挺腹向前冲撞,同槽已关联,英雄库/79000_酒桶/动作/022_Spell3.mp4
+阿卡丽,base,v082,Spell3 To Idle,技能演示复核,E,E1,E1,,E,E · 后翻投掷后转待机,同槽已关联,英雄库/84000_离群之刺/动作/082_Spell3 To Idle.mp4
+阿卡丽,base,v083,Spell3 To Idle Passive,技能演示复核,E,E1,E1,潜龙印就绪,P、E,E · 隼舞后翻落地转旋镰待机,同槽已关联,英雄库/84000_离群之刺/动作/083_Spell3 To Idle Passive.mp4
+阿卡丽,base,v084,Spell3 To Passive Run 135 -135 180 -180,技能演示复核,E,E1,E1,潜龙印就绪,P、E,E · 隼舞后翻落地转旋镰方向跑动,同槽已关联,英雄库/84000_离群之刺/动作/084_Spell3 To Passive Run 135 -135 180 -180.mp4
+阿卡丽,base,v085,Spell3 To Run,技能演示复核,E,E1,E1,,E,E · 后翻投掷后转跑动,同槽已关联,英雄库/84000_离群之刺/动作/085_Spell3 To Run.mp4
+阿卡丽,base,v086,Spell3 To Run Passive,技能演示复核,E,E1,E1,潜龙印就绪,P、E,E · 隼舞后翻落地转旋镰跑动,同槽已关联,英雄库/84000_离群之刺/动作/086_Spell3 To Run Passive.mp4
+凯南,base,v016,Spell2,技能演示复核,W,W2,W2,,W,W 奥义！电刃 · 第五次普攻强化手里剑,同槽已关联,英雄库/85000_狂暴之心/动作/016_Spell2.mp4
+玛尔扎哈,base,v016,Spell1,技能演示复核,Q,Q1,Q1,,Q,Q · 双臂展开召出两道传送门,同槽已关联,英雄库/90000_虚空先知/动作/016_Spell1.mp4
+玛尔扎哈,base,v019,Spell4,技能演示复核,R,R1,R1,,R,R · 悬浮俯身持续压制,同槽已关联,英雄库/90000_虚空先知/动作/019_Spell4.mp4
+慎,base,v027,Spell2,技能演示复核,,,,,,Spell2 · 复用 Spell1 举手动作占位,未指定技能槽,英雄库/98000_暮光之眼/动作/027_Spell2.mp4
+慎,base,v028,Spell3,技能演示复核,E,E1,E1,,E,E · 压低身体向前影缚,同槽已关联,英雄库/98000_暮光之眼/动作/028_Spell3.mp4
+泽拉斯,base,v019,Spell2,技能演示复核,E,E1,E1,,E,E 冲击法球 · 弹道辅助动作,同槽已关联,英雄库/101000_远古巫灵/动作/019_Spell2.mp4
+希瓦娜,base,v057,Spell4 Recast,技能演示复核,R,R1,R1,,R,R · 魔龙降世展翼起飞共用片,同槽已关联,英雄库/102000_龙血武姬/动作/057_Spell4 Recast.mp4
+菲兹,base,v021,Spell2,技能演示复核,,,,,,共用或占位 · 持三叉戟待机共用片,未指定技能槽,英雄库/105000_潮汐海灵/动作/021_Spell2.mp4
+雷恩加尔,base,v035,Spell5,技能演示复核,P,P1、R2,P1、R2,,P、R,P 无形掠食者 · 跃击，含 R 期间的跃击,同槽已关联,英雄库/107000_傲之追猎者/动作/035_Spell5.mp4
+雷恩加尔,base,v036,Spell6,技能演示复核,,,,,,共用或占位 · 原地持刃待机共用片,未指定技能槽,英雄库/107000_傲之追猎者/动作/036_Spell6.mp4
+诺提勒斯,base,v025,Spell1 Dash,技能演示复核,Q,Q2、Q3,Q2、Q3,,Q,Q · 疏通航道命中后沿锚链位移,同槽已关联,英雄库/111000_深海泰坦/动作/025_Spell1 Dash.mp4
+诺提勒斯,base,v026,Spell1 Idle,技能演示复核,Q,Q1,Q1,,Q,Q · 出锚后持链等待,同槽已关联,英雄库/111000_深海泰坦/动作/026_Spell1 Idle.mp4
+瑟庄妮,base,v002,Aphelios Critto Run2No Jump Spell1B To Run,技能演示复核,,,,,,共用或占位 · 五帧空白占位,未指定技能槽,英雄库/113000_北地之怒/动作/002_Aphelios Critto Run2No Jump Spell1B To Run.mp4
+瑟庄妮,base,v051,Spell3,技能演示复核,Q,Q2,Q2,,Q,Q · 极寒突袭碰撞后坐骑抬身,同槽已关联,英雄库/113000_北地之怒/动作/051_Spell3.mp4
+赫卡里姆,base,v025,Spell3run,技能演示复核,E,E1,E1,,E,E · 毁灭冲锋加速奔跑,同槽已关联,英雄库/120000_战争之影/动作/025_Spell3run.mp4
+辛德拉,base,v034,Spell4 Cast,技能演示复核,R,R1,R1,,R,R · 驱动暗黑法球连续射出,同槽已关联,英雄库/134000_暗黑元首/动作/034_Spell4 Cast.mp4
+辛德拉,base,v035,Spell4 Start,技能演示复核,R,R1,R1,,R,R · 能量倾泻抬臂起手,同槽已关联,英雄库/134000_暗黑元首/动作/035_Spell4 Start.mp4
+奥瑞利安·索尔,base,v026,Passive,技能演示复核,P,P1,P1,,P,P 星海焕然 · 星尘相关抬头翻身,同槽已关联,英雄库/136000_铸星龙王/动作/026_Passive.mp4
+阿克尚,base,v094,Spell3 To Idle,技能演示复核,E,E1,E1,,E,E 骄行荡寇 · 钩绳回收转待机,同槽已关联,英雄库/166000_影哨/动作/094_Spell3 To Idle.mp4
+阿克尚,base,v095,Spell3 To Idle (2),技能演示复核,E,E1,E1,,E,E 骄行荡寇 · 摆荡射击后收枪转待机,同槽已关联,英雄库/166000_影哨/动作/095_Spell3 To Idle (2).mp4
+烬,base,v032,Run Passive,技能演示复核,P,P3,P3,最后一发,P,被动 · 低语第四发就绪时持枪跑动,同槽已关联,英雄库/202000_戏命师/动作/032_Run Passive.mp4
+千珏,base,v002,Attack Passive,技能演示复核,,,,,,共用或占位 · T 形参考姿势占位,未指定技能槽,英雄库/203000_永猎双子/动作/002_Attack Passive.mp4
+千珏,base,v034,Spell2 Idle,技能演示复核,W,W1、R1,W1、R1,,W、R,W 狼灵狂热 / R 羊灵生息 · 静止施法,同槽已关联,英雄库/203000_永猎双子/动作/034_Spell2 Idle.mp4
+千珏,base,v035,Spell2 Movement,技能演示复核,W,W1、R1,W1、R1,,W、R,W 狼灵狂热 / R 羊灵生息 · 移动施法,同槽已关联,英雄库/203000_永猎双子/动作/035_Spell2 Movement.mp4
+千珏,base,v038,Spell4,技能演示复核,R,R1,R1,,R,R · 羊灵生息起手,同槽已关联,英雄库/203000_永猎双子/动作/038_Spell4.mp4
+泽丽,base,v014,Backpack Passive,技能演示复核,P,P2,P2,火花充能,P,被动 · 内能迁转，火花背包充能,同槽已关联,英雄库/221000_祖安花火/动作/014_Backpack Passive.mp4
+泽丽,base,v032,Passive,技能演示复核,Q,Q1,Q1,,Q,Q · 超限状态下电火迸射,同槽已关联,英雄库/221000_祖安花火/动作/032_Passive.mp4
+塔姆,base,v026,Run Spell4,技能演示复核,R,R1,R1,,R,R · 吞下敌方英雄后减速跑动,同槽已关联,英雄库/223000_河流之王/动作/026_Run Spell4.mp4
+塔姆,base,v027,Run Spell4 Fast,技能演示复核,R,R2,R2,,R,R · 吞下友方英雄后加速跑动,同槽已关联,英雄库/223000_河流之王/动作/027_Run Spell4 Fast.mp4
+塔姆,base,v040,Spell4 Alt Long,技能演示复核,R,R1,R1,,R,R · QR 远距离吞入,同槽已关联,英雄库/223000_河流之王/动作/040_Spell4 Alt Long.mp4
+塔姆,base,v041,Spell4 Alt Short,技能演示复核,R,R1,R1,,R,R · QR 近距离吞入,同槽已关联,英雄库/223000_河流之王/动作/041_Spell4 Alt Short.mp4
+塔姆,base,v042,Spell4 Cast2,技能演示复核,R,R3,R3,,R,R · R 二段吐出,同槽已关联,英雄库/223000_河流之王/动作/042_Spell4 Cast2.mp4
+塔姆,base,v043,Spell4 Long,技能演示复核,R,R1、R2,R1、R2,,R,R · 直接 R 较远距离吞入,同槽已关联,英雄库/223000_河流之王/动作/043_Spell4 Long.mp4
+塔姆,base,v044,Spell4 Short,技能演示复核,R,R1、R2,R1、R2,,R,R · 直接 R 近距离吞入,同槽已关联,英雄库/223000_河流之王/动作/044_Spell4 Short.mp4
+贝蕾亚,base,v093,Spell2 Attack,技能演示复核,W,,,,,复用预览 · 血莽中 W 噬击,复用或占位，保留不挂事件,英雄库/233000_狂厄蔷薇/动作/093_Spell2 Attack.mp4
+贝蕾亚,base,v094,Spell2 Attack (2),技能演示复核,W,,,,,复用预览 · 血莽中 W 噬击短片,复用或占位，保留不挂事件,英雄库/233000_狂厄蔷薇/动作/094_Spell2 Attack (2).mp4
+贝蕾亚,frenzy,frenzy.v093,Spell2 Attack,技能演示复核,W,W2,W2,,W,W · 血莽中重施噬击,同槽已关联,英雄库/233000_狂厄蔷薇/形态/frenzy/动作/093_Spell2 Attack.mp4
+贝蕾亚,frenzy,frenzy.v094,Spell2 Attack (2),技能演示复核,W,W2,W2,,W,W · 血莽中重施噬击短片,同槽已关联,英雄库/233000_狂厄蔷薇/形态/frenzy/动作/094_Spell2 Attack (2).mp4
+佛耶戈,base,v032,Passive Attack,技能演示复核,P,P2,P2,,P,P · 附身时化为幽魂,同槽已关联,英雄库/234000_破败之王/动作/032_Passive Attack.mp4
+佛耶戈,base,v033,Passive Attack2,技能演示复核,P,P2,P2,,P,P · 附身时化为幽魂变体,同槽已关联,英雄库/234000_破败之王/动作/033_Passive Attack2.mp4
+佛耶戈,base,v034,Passive Ranged Attack,技能演示复核,P,P2,P2,,P,P · 远程附身时化为幽魂,同槽已关联,英雄库/234000_破败之王/动作/034_Passive Ranged Attack.mp4
+赛娜,base,v002,Attack Passive1,技能演示复核,P,P2,P2,,P,P · 攻击灵魂收取黑雾,同槽已关联,英雄库/235000_涤魂圣枪/动作/002_Attack Passive1.mp4
+赛娜,base,v003,Attack Passive1 Out,技能演示复核,P,P2,P2,,P,P · 收魂后收枪,同槽已关联,英雄库/235000_涤魂圣枪/动作/003_Attack Passive1 Out.mp4
+赛娜,base,v004,Attack Passive1 To Idle,技能演示复核,P,P2,P2,,P,P · 收魂转待机,同槽已关联,英雄库/235000_涤魂圣枪/动作/004_Attack Passive1 To Idle.mp4
+赛娜,base,v005,Attack Passive1 To Run,技能演示复核,P,P2,P2,,P,P · 收魂转跑动,同槽已关联,英雄库/235000_涤魂圣枪/动作/005_Attack Passive1 To Run.mp4
+赛娜,base,v062,Spell1,技能演示复核,Q,Q1,Q1,,Q,Q · 瞄准发射光束,同槽已关联,英雄库/235000_涤魂圣枪/动作/062_Spell1.mp4
+赛娜,base,v063,Spell1 Out,技能演示复核,Q,Q1,Q1,,Q,Q · 光束结束收枪,同槽已关联,英雄库/235000_涤魂圣枪/动作/063_Spell1 Out.mp4
+赛娜,base,v064,Spell1 To Idle,技能演示复核,Q,Q1,Q1,,Q,Q · 光束结束转待机,同槽已关联,英雄库/235000_涤魂圣枪/动作/064_Spell1 To Idle.mp4
+劫,base,v037,Raw Spell2 LB,动作复核,W,,W3,,W,W 首次施放 · 本体挥臂放出影分身,同槽已关联,英雄库/238000_影流之主/动作/037_Raw Spell2 LB.mp4
+劫,base,v049,Spell2,动作复核,W,,W3,,W,W · 人物飞行,同槽已关联,英雄库/238000_影流之主/动作/049_Spell2.mp4
+劫,base,v050,Spell2 Cast,动作复核,W,,W3,,W,W 首次施放 · 本体挥臂放出影分身,同槽已关联,英雄库/238000_影流之主/动作/050_Spell2 Cast.mp4
+劫,base,v051,Spell3,动作复核,E,,E1,,E,E 鬼斩 · 转身展开双刃环斩并收势,同槽已关联,英雄库/238000_影流之主/动作/051_Spell3.mp4
+劫,base,v058,Zed Spell3,动作复核,E,,E1,,E,E 鬼斩 · 转身展开双刃环斩并收势,同槽已关联,英雄库/238000_影流之主/动作/058_Zed Spell3.mp4
+艾克,base,v016,Hookup Full Spellhero,技能演示复核,Q,Q2,Q2,,Q,Q · 站立接回时光手雷,同槽已关联,英雄库/245000_时间刺客/动作/016_Hookup Full Spellhero.mp4
+蔚,base,v038,Spell2,技能演示复核,E,E1,E1,,E,E · 透体之劲强化普攻，单拳前击,同槽已关联,英雄库/254000_皮城执法官/动作/038_Spell2.mp4
+蔚,base,v039,Spell2 A,技能演示复核,E,E1,E1,,E,E · 透体之劲强化普攻，双拳合击变体,同槽已关联,英雄库/254000_皮城执法官/动作/039_Spell2 A.mp4
+蔚,base,v040,Spell3,技能演示复核,Q,Q1,Q1,,Q,Q · 蓄力后前冲出拳,同槽已关联,英雄库/254000_皮城执法官/动作/040_Spell3.mp4
+亚托克斯,base,v030,Death INTO Passive Idle,技能演示复核,,,,,,旧版大灭复活遗留 · 起身转被动待机,未指定技能槽,英雄库/266000_暗裔剑魔/动作/030_Death INTO Passive Idle.mp4
+亚托克斯,base,v031,Death INTO Passive Run,技能演示复核,,,,,,旧版大灭复活遗留 · 起身转被动跑动,未指定技能槽,英雄库/266000_暗裔剑魔/动作/031_Death INTO Passive Run.mp4
+亚托克斯,base,v098,Spell4End,技能演示复核,R,R4,R4,,R,R · 大灭结束，剑刃形态恢复（推断）,同槽已关联,英雄库/266000_暗裔剑魔/动作/098_Spell4End.mp4
+亚托克斯,worldender,worldender.v030,Death INTO Passive Idle,技能演示复核,,,,,,旧版大灭复活遗留 · 起身转被动待机,未指定技能槽,英雄库/266000_暗裔剑魔/形态/worldender/动作/030_Death INTO Passive Idle.mp4
+亚托克斯,worldender,worldender.v031,Death INTO Passive Run,技能演示复核,,,,,,旧版大灭复活遗留 · 起身转被动跑动,未指定技能槽,英雄库/266000_暗裔剑魔/形态/worldender/动作/031_Death INTO Passive Run.mp4
+亚托克斯,worldender,worldender.v098,Spell4End,技能演示复核,R,R4,R4,,R,R · 大灭结束，剑刃形态恢复（推断）,同槽已关联,英雄库/266000_暗裔剑魔/形态/worldender/动作/098_Spell4End.mp4
+娜美,base,v042,Spell2 BASE,技能演示复核,W,W1、W2,W1、W2,,W,W · 举杖施放冲击之潮,同槽已关联,英雄库/267000_唤潮鲛姬/动作/042_Spell2 BASE.mp4
+阿兹尔,base,v049,Spell1,技能演示复核,Q,Q1,Q1,,Q,Q · 挥杖指令沙兵突进,同槽已关联,英雄库/268000_沙漠皇帝/动作/049_Spell1.mp4
+莎弥拉,base,v052,Passive,技能演示复核,P,P4,P4,,P,P · 对受控目标连续射击延长击飞,同槽已关联,英雄库/360000_沙漠玫瑰/动作/052_Passive.mp4
+莎弥拉,base,v054,Passive Into Idle,技能演示复核,P,P4,P4,,P,P · 连续射击后转待机,同槽已关联,英雄库/360000_沙漠玫瑰/动作/054_Passive Into Idle.mp4
+莎弥拉,base,v098,Spell2 (2),技能演示复核,W,W1,W1,,W,W · 腾身旋刃格挡,同槽已关联,英雄库/360000_沙漠玫瑰/动作/098_Spell2 (2).mp4
+锤石,base,v057,Spell1 · Pull2,技能演示复核,Q,Q1,Q1,,Q,Q · 锁链命中后第二次拉拽,同槽已关联,英雄库/412000_魂锁典狱长/动作/057_Spell1 · Pull2.mp4
+锤石,base,v058,Spell1 · Pull2 2,技能演示复核,Q,Q1,Q1,,Q,Q · 锁链命中后第二次拉拽,同槽已关联,英雄库/412000_魂锁典狱长/动作/058_Spell1 · Pull2 2.mp4
+锤石,base,v069,Spell3 · P-180,技能演示复核,E,E2,E2,,E,E · 厄运钟摆反向挥链,同槽已关联,英雄库/412000_魂锁典狱长/动作/069_Spell3 · P-180.mp4
+俄洛伊,base,v020,Passive,技能演示复核,P,P1,P1,,P,P 古神先知 · 触手生成相关的本体姿势,同槽已关联,英雄库/420000_海兽祭司/动作/020_Passive.mp4
+雷克塞,burrow,burrow.v031,Reksai Spell2,技能演示复核,,,,,,共用或占位 · 地表遁地片在地下形态的副本,未指定技能槽,英雄库/421000_虚空遁地兽/形态/burrow/动作/031_Reksai Spell2.mp4
+雷克塞,burrow,burrow.v045,Spell2,技能演示复核,,,,,,共用或占位 · 地表遁地片在地下形态的副本,未指定技能槽,英雄库/421000_虚空遁地兽/形态/burrow/动作/045_Spell2.mp4
+艾翁,base,v063,Spell4,技能演示复核,R,R1,R1,,R,R · 起跳挥手召唤小菊,同槽已关联,英雄库/427000_翠神/动作/063_Spell4.mp4
+巴德,base,v024,Float Spell2,技能演示复核,E,E1,E1,,E,E · 漂浮时向前开启隧道,同槽已关联,英雄库/432000_星界游神/动作/024_Float Spell2.mp4
+巴德,base,v025,Float Spell3,技能演示复核,W,W1,W1,,W,W · 漂浮时抬手放置圣坛,同槽已关联,英雄库/432000_星界游神/动作/025_Float Spell3.mp4
+妮蔻,base,v028,Passive Attack,技能演示复核,W,W2,W2,,W,W · 第三次攻击尾击,同槽已关联,英雄库/518000_万花通灵/动作/028_Passive Attack.mp4
+妮蔻,base,v029,Passive Celebration,技能演示复核,P,P1,P1,,P,P 天生幻魅 · 伪装相关庆祝动作,同槽已关联,英雄库/518000_万花通灵/动作/029_Passive Celebration.mp4
+薇古丝,base,v072,Spell4 Attack,技能演示复核,R,R2,R2,,R,R · 暗影扑到目标后显形,同槽已关联,英雄库/711000_愁云使者/动作/072_Spell4 Attack.mp4
+薇古丝,base,v073,Spell4 Attack Into Idle,技能演示复核,R,R2,R2,,R,R · 扑击后转待机,同槽已关联,英雄库/711000_愁云使者/动作/073_Spell4 Attack Into Idle.mp4
+薇古丝,base,v074,Spell4 Attack Into Run,技能演示复核,R,R2,R2,,R,R · 扑击后转跑动,同槽已关联,英雄库/711000_愁云使者/动作/074_Spell4 Attack Into Run.mp4
+安蓓萨,base,v083,Spell1a (2),技能演示复核,Q,Q1,Q1,,Q,Q · 第一段横扫收势,同槽已关联,英雄库/799000_铁血狼母/动作/083_Spell1a (2).mp4
+安蓓萨,base,v086,Spell1A Out,技能演示复核,Q,Q1,Q1,,Q,Q · 第一段横扫结束衔接,同槽已关联,英雄库/799000_铁血狼母/动作/086_Spell1A Out.mp4
+安蓓萨,base,v089,Spell1b (2),技能演示复核,Q,Q2,Q2,,Q,Q · 第二段猛砸收势,同槽已关联,英雄库/799000_铁血狼母/动作/089_Spell1b (2).mp4
+安蓓萨,base,v092,Spell1B Out,技能演示复核,Q,Q2,Q2,,Q,Q · 第二段猛砸结束衔接,同槽已关联,英雄库/799000_铁血狼母/动作/092_Spell1B Out.mp4
+安蓓萨,base,v093,Spell1B To Idle,技能演示复核,Q,Q2,Q2,,Q,Q · 第二段猛砸转待机,同槽已关联,英雄库/799000_铁血狼母/动作/093_Spell1B To Idle.mp4
+洛克,base,v062,Spell3 Dash,技能演示复核,E,E2,E2,,E,E · 传送后下一次攻击向前冲刺,同槽已关联,英雄库/805000_灰烬驱魔人/动作/062_Spell3 Dash.mp4
+格温,base,v030,Passive Attack To Passive Run 0,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化攻击后转跑动,同槽已关联,英雄库/887000_灵罗娃娃/动作/030_Passive Attack To Passive Run 0.mp4
+格温,base,v031,Passive Attack1 -179,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化普攻方向变体 -179,同槽已关联,英雄库/887000_灵罗娃娃/动作/031_Passive Attack1 -179.mp4
+格温,base,v032,Passive Attack1 -90,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化普攻方向变体 -90,同槽已关联,英雄库/887000_灵罗娃娃/动作/032_Passive Attack1 -90.mp4
+格温,base,v033,Passive Attack1 0,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化普攻,同槽已关联,英雄库/887000_灵罗娃娃/动作/033_Passive Attack1 0.mp4
+格温,base,v034,Passive Attack1 179,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化普攻方向变体 179,同槽已关联,英雄库/887000_灵罗娃娃/动作/034_Passive Attack1 179.mp4
+格温,base,v035,Passive Attack1 90,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化普攻方向变体 90,同槽已关联,英雄库/887000_灵罗娃娃/动作/035_Passive Attack1 90.mp4
+格温,base,v036,Passive Crit,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化暴击动作,同槽已关联,英雄库/887000_灵罗娃娃/动作/036_Passive Crit.mp4
+格温,base,v037,Passive Idle,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化待机,同槽已关联,英雄库/887000_灵罗娃娃/动作/037_Passive Idle.mp4
+格温,base,v038,Passive Idlein,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 进入强化待机,同槽已关联,英雄库/887000_灵罗娃娃/动作/038_Passive Idlein.mp4
+格温,base,v039,Passive Run,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化跑动,同槽已关联,英雄库/887000_灵罗娃娃/动作/039_Passive Run.mp4
+格温,base,v040,Passive To Base Idle,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 退出强化姿势转普通待机,同槽已关联,英雄库/887000_灵罗娃娃/动作/040_Passive To Base Idle.mp4
+格温,base,v041,Passive To Baserun,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 退出强化姿势转普通跑动,同槽已关联,英雄库/887000_灵罗娃娃/动作/041_Passive To Baserun.mp4
+格温,base,v042,Passive To Home Guard Run,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化姿势转家园卫士跑动,同槽已关联,英雄库/887000_灵罗娃娃/动作/042_Passive To Home Guard Run.mp4
+格温,base,v043,Passiveattack To Passiveidle,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化攻击后转强化待机,同槽已关联,英雄库/887000_灵罗娃娃/动作/043_Passiveattack To Passiveidle.mp4
+格温,base,v044,Passiveattack To Passiverun -179,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化攻击后转跑动方向变体 -179,同槽已关联,英雄库/887000_灵罗娃娃/动作/044_Passiveattack To Passiverun -179.mp4
+格温,base,v045,Passiveattack To Passiverun -90,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化攻击后转跑动方向变体 -90,同槽已关联,英雄库/887000_灵罗娃娃/动作/045_Passiveattack To Passiverun -90.mp4
+格温,base,v046,Passiveattack To Passiverun 179,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化攻击后转跑动方向变体 179,同槽已关联,英雄库/887000_灵罗娃娃/动作/046_Passiveattack To Passiverun 179.mp4
+格温,base,v047,Passiveattack To Passiverun 90,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化攻击后转跑动方向变体 90,同槽已关联,英雄库/887000_灵罗娃娃/动作/047_Passiveattack To Passiverun 90.mp4
+格温,base,v059,Run Base Passive,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 强化跑动,同槽已关联,英雄库/887000_灵罗娃娃/动作/059_Run Base Passive.mp4
+格温,base,v061,Run Ooc Homeguard Passive,动作复核,E,,E1,断续疾走 · E 强化形态,E,E 断续疾走 · 家园卫士期间的特殊持剪跑动,同槽已关联,英雄库/887000_灵罗娃娃/动作/061_Run Ooc Homeguard Passive.mp4
+格温,base,v077,Spell1 C To Idle Passive,动作复核,Q,,Q1,,Q,快刀剪乱 · 衔接待机,同槽已关联,英雄库/887000_灵罗娃娃/动作/077_Spell1 C To Idle Passive.mp4
+格温,base,v081,Spell2 To Passiveidle,动作复核,W,,W1,,W,丝缕缠流 · 衔接待机,同槽已关联,英雄库/887000_灵罗娃娃/动作/081_Spell2 To Passiveidle.mp4
+格温,base,v082,Spell2 To Passiverun,动作复核,W,,W1,,W,丝缕缠流 · 衔接跑动,同槽已关联,英雄库/887000_灵罗娃娃/动作/082_Spell2 To Passiverun.mp4
+格温,base,v084,Spell3 Dash,动作复核,E,,E1,,E,断续疾走 · 位移段,同槽已关联,英雄库/887000_灵罗娃娃/动作/084_Spell3 Dash.mp4
+格温,base,v085,Spell3 Into IDLE,动作复核,E,,E1,,E,断续疾走 · 衔接待机,同槽已关联,英雄库/887000_灵罗娃娃/动作/085_Spell3 Into IDLE.mp4
+格温,base,v086,Spell3 INTO Run,动作复核,E,,E1,,E,断续疾走 · 衔接跑动,同槽已关联,英雄库/887000_灵罗娃娃/动作/086_Spell3 INTO Run.mp4
+格温,base,v087,Spell4 -90,动作复核,R,,R1,,R,引针簇射 · 首次施放 · 投针方向变体 -90,同槽已关联,英雄库/887000_灵罗娃娃/动作/087_Spell4 -90.mp4
+格温,base,v088,Spell4 0,动作复核,R,,R1,,R,引针簇射 · 首次施放 · 投针,同槽已关联,英雄库/887000_灵罗娃娃/动作/088_Spell4 0.mp4
+格温,base,v089,Spell4 180,动作复核,R,,R1,,R,引针簇射 · 首次施放 · 投针方向变体 180,同槽已关联,英雄库/887000_灵罗娃娃/动作/089_Spell4 180.mp4
+格温,base,v090,Spell4 90,动作复核,R,,R1,,R,引针簇射 · 首次施放 · 投针方向变体 90,同槽已关联,英雄库/887000_灵罗娃娃/动作/090_Spell4 90.mp4
+格温,base,v091,Spell4 To Idle,动作复核,R,,R1,,R,引针簇射 · 首次施放的收势 · 转待机,同槽已关联,英雄库/887000_灵罗娃娃/动作/091_Spell4 To Idle.mp4
+格温,base,v092,Spell4 To Passive Idle,动作复核,R,,R1,,R,引针簇射 · 首次施放的收势 · 转 E 强化待机姿势,同槽已关联,英雄库/887000_灵罗娃娃/动作/092_Spell4 To Passive Idle.mp4
+格温,base,v093,Spell4 To Passive Run,动作复核,R,,R1,,R,引针簇射 · 首次施放的收势 · 转 E 强化跑动姿势,同槽已关联,英雄库/887000_灵罗娃娃/动作/093_Spell4 To Passive Run.mp4
+格温,base,v094,Spell4 To Run,动作复核,R,,R1,,R,引针簇射 · 首次施放的收势 · 转跑动,同槽已关联,英雄库/887000_灵罗娃娃/动作/094_Spell4 To Run.mp4
+格温,base,v095,Spell4 Unique -90,动作复核,R,,R2、R3,,R,引针簇射 · 第二、第三次施放共用 · 投针方向变体 -90,同槽已关联,英雄库/887000_灵罗娃娃/动作/095_Spell4 Unique -90.mp4
+格温,base,v096,Spell4 Unique 0,动作复核,R,,R2、R3,,R,引针簇射 · 第二、第三次施放共用 · 投针,同槽已关联,英雄库/887000_灵罗娃娃/动作/096_Spell4 Unique 0.mp4
+格温,base,v097,Spell4 Unique 180,动作复核,R,,R2、R3,,R,引针簇射 · 第二、第三次施放共用 · 投针方向变体 180,同槽已关联,英雄库/887000_灵罗娃娃/动作/097_Spell4 Unique 180.mp4
+格温,base,v098,Spell4 Unique 90,动作复核,R,,R2、R3,,R,引针簇射 · 第二、第三次施放共用 · 投针方向变体 90,同槽已关联,英雄库/887000_灵罗娃娃/动作/098_Spell4 Unique 90.mp4
+格温,base,v099,Spell4 Unique To Idle,动作复核,R,,R2、R3,,R,引针簇射 · 第二、第三次施放共用的收势 · 转待机,同槽已关联,英雄库/887000_灵罗娃娃/动作/099_Spell4 Unique To Idle.mp4
+彗,base,v080,Spell1e (2),技能演示复核,Q,Q4,Q4,,Q,Q · 连皴山横向挥笔收势,同槽已关联,英雄库/910000_异画师/动作/080_Spell1e (2).mp4
+彗,base,v102,Spell2q,技能演示复核,W,W2,W2,,W,W · 飞染站立施法,同槽已关联,英雄库/910000_异画师/动作/102_Spell2q.mp4
+彗,base,v103,Spell2Q To Run Fast,技能演示复核,W,W2,W2,,W,W · 飞染后快速转跑,同槽已关联,英雄库/910000_异画师/动作/103_Spell2Q To Run Fast.mp4
+彗,base,v124,Spell3w (2),技能演示复核,E,E3,E3,,E,E · 滞涩幽瞳举笔施放,同槽已关联,英雄库/910000_异画师/动作/124_Spell3w (2).mp4

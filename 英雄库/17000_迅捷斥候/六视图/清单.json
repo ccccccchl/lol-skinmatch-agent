@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "17000",
+  "name": "提莫",
+  "title": "迅捷斥候",
+  "sourceSHA256": "3e29399696770af1d18aaf345059093987ccc66af4a435db6fa6a42ffc7e775b",
+  "visible": [
+    "Bag",
+    "Body",
+    "Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1281203,
+      "sha256": "bad09e58991872807e751a737c52f6d6ac1e7fc5feac9fd680b6795f27114400"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1177456,
+      "sha256": "9c098f5d66d3a7b46f7115a02936c47851821b62c768f75a2914fd2ba099ac50"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1301667,
+      "sha256": "a8806563ecdbeb594d97bd402af0784f89ce0374284930ced7a50e52cffd690c"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1335536,
+      "sha256": "f7f1777ff743d1488aeb543b8a1f7ebe7a1a98aa80a1c59ab5c5c6a164c500f2"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1159425,
+      "sha256": "ae2f4f42c8f53cda751d2f90d911b65744bf352a742f749a27883fc3cd17fcc7"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 874304,
+      "sha256": "4b68acbf40c5f539ac0605a21275a3d76004b917f944d3c04577a6168593e880"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 788480,
+      "sha256": "d49bd9ed9592ed180607f7d4af77b81663e4edd43b37d36a22e1a40cb2fb7659"
+    }
+  }
+}

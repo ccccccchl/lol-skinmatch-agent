@@ -1,0 +1,877 @@
+﻿英雄,形态,动作号,入口,选中链末项,复核分类,原同名候选,保留符号后候选,站点秒,新候选模型秒,绝对时差秒,抽帧相对英雄特征子目录,时差筛查
+厄加特,base,v013,Counter Anim -179,Counter Anim -179,保留符号后唯一,CounterAnim_-179、CounterAnim_179,CounterAnim_-179,0.13,0.0,0.13,抽帧/base/v013.jpg,优先核对时长
+厄加特,base,v014,Counter Anim -45,Counter Anim -45,保留符号后唯一,CounterAnim_-45、CounterAnim_45,CounterAnim_-45,0.13,0.0,0.13,抽帧/base/v014.jpg,优先核对时长
+厄加特,base,v016,Counter Anim 179,Counter Anim 179,保留符号后唯一,CounterAnim_-179、CounterAnim_179,CounterAnim_179,0.13,0.0,0.13,抽帧/base/v016.jpg,优先核对时长
+厄加特,base,v017,Counter Anim 45,Counter Anim 45,保留符号后唯一,CounterAnim_-45、CounterAnim_45,CounterAnim_45,0.13,0.0,0.13,抽帧/base/v017.jpg,优先核对时长
+阿克尚,base,v060,Spell3 Counter Swing R -180,Spell3 Counter Swing R -180,保留符号后唯一,Spell3_Counter_Swing_R_180、Spell3_Counter_Swing_R_-180,Spell3_Counter_Swing_R_-180,0.37,0.0,0.37,抽帧/base/v060.jpg,优先核对时长
+阿克尚,base,v062,Spell3 Counter Swing R 180,Spell3 Counter Swing R 180,保留符号后唯一,Spell3_Counter_Swing_R_180、Spell3_Counter_Swing_R_-180,Spell3_Counter_Swing_R_180,0.37,0.0,0.37,抽帧/base/v062.jpg,优先核对时长
+阿克尚,base,v086,Spell3 Swing R 180,Spell3 Swing R 180,保留符号后唯一,spell3_swing_r_180、Spell3_Swing_R_-180,spell3_swing_r_180,0.4,0.0,0.4,抽帧/base/v086.jpg,优先核对时长
+莉莉娅,base,v004,Attack1 Run -180,Attack1 Run -180,保留符号后唯一,Attack1_Run_-180、Attack1_Run_180,Attack1_Run_-180,0.8,0.8,0.0,抽帧/base/v004.jpg,时差不超过0.1秒
+莉莉娅,base,v005,Attack1 Run -90,Attack1 Run -90,保留符号后唯一,Attack1_Run_90、Attack1_Run_-90,Attack1_Run_-90,0.8,0.8,0.0,抽帧/base/v005.jpg,时差不超过0.1秒
+莉莉娅,base,v007,Attack1 Run 180,Attack1 Run 180,保留符号后唯一,Attack1_Run_-180、Attack1_Run_180,Attack1_Run_180,0.8,0.8,0.0,抽帧/base/v007.jpg,时差不超过0.1秒
+莉莉娅,base,v008,Attack1 Run 90,Attack1 Run 90,保留符号后唯一,Attack1_Run_90、Attack1_Run_-90,Attack1_Run_90,0.8,0.8,0.0,抽帧/base/v008.jpg,时差不超过0.1秒
+莉莉娅,base,v011,Attack1 Short Run -180,Attack1 Short Run -180,保留符号后唯一,Attack1_Short_Run_180、Attack1_Short_Run_-180,Attack1_Short_Run_-180,0.8,0.8,0.0,抽帧/base/v011.jpg,时差不超过0.1秒
+莉莉娅,base,v012,Attack1 Short Run -90,Attack1 Short Run -90,保留符号后唯一,Attack1_Short_Run_90、Attack1_Short_Run_-90,Attack1_Short_Run_-90,0.8,0.8,0.0,抽帧/base/v012.jpg,时差不超过0.1秒
+莉莉娅,base,v014,Attack1 Short Run 180,Attack1 Short Run 180,保留符号后唯一,Attack1_Short_Run_180、Attack1_Short_Run_-180,Attack1_Short_Run_180,0.8,0.8,0.0,抽帧/base/v014.jpg,时差不超过0.1秒
+莉莉娅,base,v015,Attack1 Short Run 90,Attack1 Short Run 90,保留符号后唯一,Attack1_Short_Run_90、Attack1_Short_Run_-90,Attack1_Short_Run_90,0.8,0.8,0.0,抽帧/base/v015.jpg,时差不超过0.1秒
+莉莉娅,base,v040,Run Passive -180,Run Passive -180,保留符号后唯一,Run_Passive_180、Run_Passive_-180,Run_Passive_-180,0.53,0.53333,0.00333,抽帧/base/v040.jpg,时差不超过0.1秒
+莉莉娅,base,v041,Run Passive -90,Run Passive -90,保留符号后唯一,Run_Passive_90、Run_Passive_-90,Run_Passive_-90,0.53,0.53333,0.00333,抽帧/base/v041.jpg,时差不超过0.1秒
+莉莉娅,base,v043,Run Passive 180,Run Passive 180,保留符号后唯一,Run_Passive_180、Run_Passive_-180,Run_Passive_180,0.53,0.53333,0.00333,抽帧/base/v043.jpg,时差不超过0.1秒
+莉莉娅,base,v044,Run Passive 90,Run Passive 90,保留符号后唯一,Run_Passive_90、Run_Passive_-90,Run_Passive_90,0.53,0.53333,0.00333,抽帧/base/v044.jpg,时差不超过0.1秒
+莉莉娅,base,v048,Run2 -30,Run2 -30,保留符号后唯一,Run2_30、Run2_-30,Run2_-30,0.47,0.46667,0.00333,抽帧/base/v048.jpg,时差不超过0.1秒
+莉莉娅,base,v049,Run2 -90,Run2 -90,保留符号后唯一,Run2_-90、Run2_90,Run2_-90,0.43,0.43333,0.00333,抽帧/base/v049.jpg,时差不超过0.1秒
+莉莉娅,base,v051,Run2 30,Run2 30,保留符号后唯一,Run2_30、Run2_-30,Run2_30,0.47,0.46667,0.00333,抽帧/base/v051.jpg,时差不超过0.1秒
+莉莉娅,base,v052,Run2 90,Run2 90,保留符号后唯一,Run2_-90、Run2_90,Run2_90,0.43,0.43333,0.00333,抽帧/base/v052.jpg,时差不超过0.1秒
+莉莉娅,base,v057,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_-90、Spell3_90,Spell3_-90,1.13,1.13333,0.00333,抽帧/base/v057.jpg,时差不超过0.1秒
+莉莉娅,base,v059,Spell3 90,Spell3 90,保留符号后唯一,Spell3_-90、Spell3_90,Spell3_90,1.13,1.13333,0.00333,抽帧/base/v059.jpg,时差不超过0.1秒
+莉莉娅,base,v060,Spell3 Close -90,Spell3 Close -90,保留符号后唯一,Spell3_Close_-90、Spell3_Close_90,Spell3_Close_-90,1.13,1.13333,0.00333,抽帧/base/v060.jpg,时差不超过0.1秒
+莉莉娅,base,v062,Spell3 Close 90,Spell3 Close 90,保留符号后唯一,Spell3_Close_-90、Spell3_Close_90,Spell3_Close_90,1.13,1.13333,0.00333,抽帧/base/v062.jpg,时差不超过0.1秒
+塞拉斯,base,v077,Spell3 INTO Run A -180,Spell3 INTO Run A -180,保留符号后唯一,Spell3_INTO_Run_A_180、Spell3_INTO_Run_A_-180,Spell3_INTO_Run_A_-180,0.77,0.76667,0.00333,抽帧/base/v077.jpg,时差不超过0.1秒
+塞拉斯,base,v078,Spell3 INTO Run A -90,Spell3 INTO Run A -90,保留符号后唯一,Spell3_INTO_Run_A_90、Spell3_INTO_Run_A_-90,Spell3_INTO_Run_A_-90,0.77,0.76667,0.00333,抽帧/base/v078.jpg,时差不超过0.1秒
+塞拉斯,base,v080,Spell3 INTO Run A 180,Spell3 INTO Run A 180,保留符号后唯一,Spell3_INTO_Run_A_180、Spell3_INTO_Run_A_-180,Spell3_INTO_Run_A_180,0.77,0.76667,0.00333,抽帧/base/v080.jpg,时差不超过0.1秒
+塞拉斯,base,v081,Spell3 INTO Run A 90,Spell3 INTO Run A 90,保留符号后唯一,Spell3_INTO_Run_A_90、Spell3_INTO_Run_A_-90,Spell3_INTO_Run_A_90,0.77,0.76667,0.00333,抽帧/base/v081.jpg,时差不超过0.1秒
+凯尔,base,v073,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_-90,3.67,3.66667,0.00333,抽帧/base/v073.jpg,时差不超过0.1秒
+凯尔,base,v074,Spell1 -90enraged,Spell1 -90enraged,保留符号后唯一,Spell1_90enraged、Spell1_-90enraged,Spell1_-90enraged,3.67,3.66667,0.00333,抽帧/base/v074.jpg,时差不超过0.1秒
+凯尔,base,v076,Spell1 90,Spell1 90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_90,3.67,3.66667,0.00333,抽帧/base/v076.jpg,时差不超过0.1秒
+凯尔,base,v077,Spell1 90enraged,Spell1 90enraged,保留符号后唯一,Spell1_90enraged、Spell1_-90enraged,Spell1_90enraged,3.67,3.66667,0.00333,抽帧/base/v077.jpg,时差不超过0.1秒
+凯尔,base,v080,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_-180,1.0,1.0,0.0,抽帧/base/v080.jpg,时差不超过0.1秒
+凯尔,base,v081,Spell2 -180enraged,Spell2 -180enraged,保留符号后唯一,Spell2_180enraged、Spell2_-180enraged,Spell2_-180enraged,1.0,1.0,0.0,抽帧/base/v081.jpg,时差不超过0.1秒
+凯尔,base,v082,Spell2 -90,Spell2 -90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_-90,1.0,1.0,0.0,抽帧/base/v082.jpg,时差不超过0.1秒
+凯尔,base,v083,Spell2 -90enraged,Spell2 -90enraged,保留符号后唯一,Spell2_90enraged、Spell2_-90enraged,Spell2_-90enraged,1.0,1.0,0.0,抽帧/base/v083.jpg,时差不超过0.1秒
+凯尔,base,v086,Spell2 180,Spell2 180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_180,1.0,1.0,0.0,抽帧/base/v086.jpg,时差不超过0.1秒
+凯尔,base,v087,Spell2 180enraged,Spell2 180enraged,保留符号后唯一,Spell2_180enraged、Spell2_-180enraged,Spell2_180enraged,1.0,1.0,0.0,抽帧/base/v087.jpg,时差不超过0.1秒
+凯尔,base,v088,Spell2 90,Spell2 90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_90,1.0,1.0,0.0,抽帧/base/v088.jpg,时差不超过0.1秒
+凯尔,base,v089,Spell2 90enraged,Spell2 90enraged,保留符号后唯一,Spell2_90enraged、Spell2_-90enraged,Spell2_90enraged,1.0,1.0,0.0,抽帧/base/v089.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v073,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_-90,3.67,3.66667,0.00333,抽帧/stage1/v073.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v074,Spell1 -90enraged,Spell1 -90enraged,保留符号后唯一,Spell1_90enraged、Spell1_-90enraged,Spell1_-90enraged,3.67,3.66667,0.00333,抽帧/stage1/v074.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v076,Spell1 90,Spell1 90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_90,3.67,3.66667,0.00333,抽帧/stage1/v076.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v077,Spell1 90enraged,Spell1 90enraged,保留符号后唯一,Spell1_90enraged、Spell1_-90enraged,Spell1_90enraged,3.67,3.66667,0.00333,抽帧/stage1/v077.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v080,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_-180,1.0,1.0,0.0,抽帧/stage1/v080.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v081,Spell2 -180enraged,Spell2 -180enraged,保留符号后唯一,Spell2_180enraged、Spell2_-180enraged,Spell2_-180enraged,1.0,1.0,0.0,抽帧/stage1/v081.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v082,Spell2 -90,Spell2 -90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_-90,1.0,1.0,0.0,抽帧/stage1/v082.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v083,Spell2 -90enraged,Spell2 -90enraged,保留符号后唯一,Spell2_90enraged、Spell2_-90enraged,Spell2_-90enraged,1.0,1.0,0.0,抽帧/stage1/v083.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v086,Spell2 180,Spell2 180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_180,1.0,1.0,0.0,抽帧/stage1/v086.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v087,Spell2 180enraged,Spell2 180enraged,保留符号后唯一,Spell2_180enraged、Spell2_-180enraged,Spell2_180enraged,1.0,1.0,0.0,抽帧/stage1/v087.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v088,Spell2 90,Spell2 90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_90,1.0,1.0,0.0,抽帧/stage1/v088.jpg,时差不超过0.1秒
+凯尔,stage1,stage1.v089,Spell2 90enraged,Spell2 90enraged,保留符号后唯一,Spell2_90enraged、Spell2_-90enraged,Spell2_90enraged,1.0,1.0,0.0,抽帧/stage1/v089.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v073,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_-90,3.67,3.66667,0.00333,抽帧/stage2/v073.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v074,Spell1 -90enraged,Spell1 -90enraged,保留符号后唯一,Spell1_90enraged、Spell1_-90enraged,Spell1_-90enraged,3.67,3.66667,0.00333,抽帧/stage2/v074.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v076,Spell1 90,Spell1 90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_90,3.67,3.66667,0.00333,抽帧/stage2/v076.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v077,Spell1 90enraged,Spell1 90enraged,保留符号后唯一,Spell1_90enraged、Spell1_-90enraged,Spell1_90enraged,3.67,3.66667,0.00333,抽帧/stage2/v077.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v080,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_-180,1.0,1.0,0.0,抽帧/stage2/v080.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v081,Spell2 -180enraged,Spell2 -180enraged,保留符号后唯一,Spell2_180enraged、Spell2_-180enraged,Spell2_-180enraged,1.0,1.0,0.0,抽帧/stage2/v081.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v082,Spell2 -90,Spell2 -90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_-90,1.0,1.0,0.0,抽帧/stage2/v082.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v083,Spell2 -90enraged,Spell2 -90enraged,保留符号后唯一,Spell2_90enraged、Spell2_-90enraged,Spell2_-90enraged,1.0,1.0,0.0,抽帧/stage2/v083.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v086,Spell2 180,Spell2 180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_180,1.0,1.0,0.0,抽帧/stage2/v086.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v087,Spell2 180enraged,Spell2 180enraged,保留符号后唯一,Spell2_180enraged、Spell2_-180enraged,Spell2_180enraged,1.0,1.0,0.0,抽帧/stage2/v087.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v088,Spell2 90,Spell2 90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_90,1.0,1.0,0.0,抽帧/stage2/v088.jpg,时差不超过0.1秒
+凯尔,stage2,stage2.v089,Spell2 90enraged,Spell2 90enraged,保留符号后唯一,Spell2_90enraged、Spell2_-90enraged,Spell2_90enraged,1.0,1.0,0.0,抽帧/stage2/v089.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v073,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_-90,3.67,3.66667,0.00333,抽帧/stage3/v073.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v074,Spell1 -90enraged,Spell1 -90enraged,保留符号后唯一,Spell1_90enraged、Spell1_-90enraged,Spell1_-90enraged,3.67,3.66667,0.00333,抽帧/stage3/v074.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v076,Spell1 90,Spell1 90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_90,3.67,3.66667,0.00333,抽帧/stage3/v076.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v077,Spell1 90enraged,Spell1 90enraged,保留符号后唯一,Spell1_90enraged、Spell1_-90enraged,Spell1_90enraged,3.67,3.66667,0.00333,抽帧/stage3/v077.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v080,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_-180,1.0,1.0,0.0,抽帧/stage3/v080.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v081,Spell2 -180enraged,Spell2 -180enraged,保留符号后唯一,Spell2_180enraged、Spell2_-180enraged,Spell2_-180enraged,1.0,1.0,0.0,抽帧/stage3/v081.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v082,Spell2 -90,Spell2 -90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_-90,1.0,1.0,0.0,抽帧/stage3/v082.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v083,Spell2 -90enraged,Spell2 -90enraged,保留符号后唯一,Spell2_90enraged、Spell2_-90enraged,Spell2_-90enraged,1.0,1.0,0.0,抽帧/stage3/v083.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v086,Spell2 180,Spell2 180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_180,1.0,1.0,0.0,抽帧/stage3/v086.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v087,Spell2 180enraged,Spell2 180enraged,保留符号后唯一,Spell2_180enraged、Spell2_-180enraged,Spell2_180enraged,1.0,1.0,0.0,抽帧/stage3/v087.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v088,Spell2 90,Spell2 90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_90,1.0,1.0,0.0,抽帧/stage3/v088.jpg,时差不超过0.1秒
+凯尔,stage3,stage3.v089,Spell2 90enraged,Spell2 90enraged,保留符号后唯一,Spell2_90enraged、Spell2_-90enraged,Spell2_90enraged,1.0,1.0,0.0,抽帧/stage3/v089.jpg,时差不超过0.1秒
+纳尔,base,v066,Spell1 Mv -180,Spell1 Mv -180,保留符号后唯一,Spell1_mv_180、Spell1_mv_-180,Spell1_mv_-180,1.23,1.23333,0.00333,抽帧/base/v066.jpg,时差不超过0.1秒
+纳尔,base,v068,Spell1 Mv 180,Spell1 Mv 180,保留符号后唯一,Spell1_mv_180、Spell1_mv_-180,Spell1_mv_180,1.23,1.23333,0.00333,抽帧/base/v068.jpg,时差不超过0.1秒
+纳尔,mega,mega.v042,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_-90,1.0,1.0,0.0,抽帧/mega/v042.jpg,时差不超过0.1秒
+纳尔,mega,mega.v044,Spell1 90,Spell1 90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_90,1.0,1.0,0.0,抽帧/mega/v044.jpg,时差不超过0.1秒
+厄加特,base,v012,Counter Anim -135,Counter Anim -135,保留符号后唯一,CounterAnim_-135、CounterAnim_135,CounterAnim_-135,0.1,0.0,0.1,抽帧/base/v012.jpg,时差不超过0.1秒
+厄加特,base,v015,Counter Anim 135,Counter Anim 135,保留符号后唯一,CounterAnim_-135、CounterAnim_135,CounterAnim_135,0.1,0.0,0.1,抽帧/base/v015.jpg,时差不超过0.1秒
+厄加特,base,v070,Spell2fire -179,Spell2fire -179,保留符号后唯一,Spell2fire_-179、Spell2fire_179,Spell2fire_-179,0.4,0.4,0.0,抽帧/base/v070.jpg,时差不超过0.1秒
+厄加特,base,v071,Spell2fire 179,Spell2fire 179,保留符号后唯一,Spell2fire_-179、Spell2fire_179,Spell2fire_179,0.4,0.4,0.0,抽帧/base/v071.jpg,时差不超过0.1秒
+费德提克,base,v006,Attack1 To Run -90,Attack1 To Run -90,保留符号后唯一,Attack1_To_Run_90、Attack1_To_Run_-90,Attack1_To_Run_-90,0.57,0.56667,0.00333,抽帧/base/v006.jpg,时差不超过0.1秒
+费德提克,base,v008,Attack1 To Run 90,Attack1 To Run 90,保留符号后唯一,Attack1_To_Run_90、Attack1_To_Run_-90,Attack1_To_Run_90,0.57,0.56667,0.00333,抽帧/base/v008.jpg,时差不超过0.1秒
+费德提克,base,v013,Attack2 To Run -90,Attack2 To Run -90,保留符号后唯一,Attack2_To_Run_90、Attack2_To_Run_-90,Attack2_To_Run_-90,0.57,0.56667,0.00333,抽帧/base/v013.jpg,时差不超过0.1秒
+费德提克,base,v015,Attack2 To Run 90,Attack2 To Run 90,保留符号后唯一,Attack2_To_Run_90、Attack2_To_Run_-90,Attack2_To_Run_90,0.57,0.56667,0.00333,抽帧/base/v015.jpg,时差不超过0.1秒
+费德提克,base,v055,Spell1 To Run -180,Spell1 To Run -180,保留符号后唯一,Spell1_To_Run_180、Spell1_To_Run_-180,Spell1_To_Run_-180,0.53,0.53333,0.00333,抽帧/base/v055.jpg,时差不超过0.1秒
+费德提克,base,v056,Spell1 To Run -90,Spell1 To Run -90,保留符号后唯一,Spell1_to_Run_90、Spell1_To_Run_-90,Spell1_To_Run_-90,0.53,0.53333,0.00333,抽帧/base/v056.jpg,时差不超过0.1秒
+费德提克,base,v058,Spell1 To Run 180,Spell1 To Run 180,保留符号后唯一,Spell1_To_Run_180、Spell1_To_Run_-180,Spell1_To_Run_180,0.53,0.53333,0.00333,抽帧/base/v058.jpg,时差不超过0.1秒
+费德提克,base,v059,Spell1 To Run 90,Spell1 To Run 90,保留符号后唯一,Spell1_to_Run_90、Spell1_To_Run_-90,Spell1_to_Run_90,0.53,0.53333,0.00333,抽帧/base/v059.jpg,时差不超过0.1秒
+费德提克,base,v071,Spell3 To Run -180,Spell3 To Run -180,保留符号后唯一,spell3_to_run_-180、spell3_to_run_180,spell3_to_run_-180,1.71,1.71429,0.00429,抽帧/base/v071.jpg,时差不超过0.1秒
+费德提克,base,v072,Spell3 To Run -90,Spell3 To Run -90,保留符号后唯一,Spell3_to_Run_-90、Spell3_to_Run_90,Spell3_to_Run_-90,1.71,1.71429,0.00429,抽帧/base/v072.jpg,时差不超过0.1秒
+费德提克,base,v074,Spell3 To Run 180,Spell3 To Run 180,保留符号后唯一,spell3_to_run_-180、spell3_to_run_180,spell3_to_run_180,1.71,1.71429,0.00429,抽帧/base/v074.jpg,时差不超过0.1秒
+费德提克,base,v075,Spell3 To Run 90,Spell3 To Run 90,保留符号后唯一,Spell3_to_Run_-90、Spell3_to_Run_90,Spell3_to_Run_90,1.71,1.71429,0.00429,抽帧/base/v075.jpg,时差不超过0.1秒
+提莫,base,v057,Spell4 -180,Spell4 -180,保留符号后唯一,Spell4_180、Spell4_-180,Spell4_-180,0.47,0.46667,0.00333,抽帧/base/v057.jpg,时差不超过0.1秒
+提莫,base,v058,Spell4 -45,Spell4 -45,保留符号后唯一,spell4_45、spell4_-45,spell4_-45,0.47,0.46667,0.00333,抽帧/base/v058.jpg,时差不超过0.1秒
+提莫,base,v059,Spell4 -90,Spell4 -90,保留符号后唯一,Spell4_90、Spell4_-90,Spell4_-90,0.4,0.4,0.0,抽帧/base/v059.jpg,时差不超过0.1秒
+提莫,base,v061,Spell4 180,Spell4 180,保留符号后唯一,Spell4_180、Spell4_-180,Spell4_180,0.47,0.46667,0.00333,抽帧/base/v061.jpg,时差不超过0.1秒
+提莫,base,v062,Spell4 45,Spell4 45,保留符号后唯一,spell4_45、spell4_-45,spell4_45,0.47,0.46667,0.00333,抽帧/base/v062.jpg,时差不超过0.1秒
+提莫,base,v063,Spell4 90,Spell4 90,保留符号后唯一,Spell4_90、Spell4_-90,Spell4_90,0.47,0.46667,0.00333,抽帧/base/v063.jpg,时差不超过0.1秒
+莫甘娜,base,v004,Attack1 To Run -180,Attack1 To Run -180,保留符号后唯一,Attack1_To_Run_180、Attack1_To_Run_-180,Attack1_To_Run_-180,1.2,1.2,0.0,抽帧/base/v004.jpg,时差不超过0.1秒
+莫甘娜,base,v005,Attack1 To Run -90,Attack1 To Run -90,保留符号后唯一,Attack1_To_Run_90、Attack1_To_Run_-90,Attack1_To_Run_-90,1.2,1.2,0.0,抽帧/base/v005.jpg,时差不超过0.1秒
+莫甘娜,base,v007,Attack1 To Run 180,Attack1 To Run 180,保留符号后唯一,Attack1_To_Run_180、Attack1_To_Run_-180,Attack1_To_Run_180,1.14,1.14286,0.00286,抽帧/base/v007.jpg,时差不超过0.1秒
+莫甘娜,base,v008,Attack1 To Run 90,Attack1 To Run 90,保留符号后唯一,Attack1_To_Run_90、Attack1_To_Run_-90,Attack1_To_Run_90,1.2,1.2,0.0,抽帧/base/v008.jpg,时差不超过0.1秒
+莫甘娜,base,v011,Attack2 To Run -179,Attack2 To Run -179,保留符号后唯一,Attack2_To_Run_-179、Attack2_To_Run_179,Attack2_To_Run_-179,1.4,1.4,0.0,抽帧/base/v011.jpg,时差不超过0.1秒
+莫甘娜,base,v012,Attack2 To Run -90,Attack2 To Run -90,保留符号后唯一,Attack2_To_Run_-90、Attack2_To_Run_90,Attack2_To_Run_-90,1.4,1.4,0.0,抽帧/base/v012.jpg,时差不超过0.1秒
+莫甘娜,base,v014,Attack2 To Run 179,Attack2 To Run 179,保留符号后唯一,Attack2_To_Run_-179、Attack2_To_Run_179,Attack2_To_Run_179,1.4,1.4,0.0,抽帧/base/v014.jpg,时差不超过0.1秒
+莫甘娜,base,v015,Attack2 To Run 90,Attack2 To Run 90,保留符号后唯一,Attack2_To_Run_-90、Attack2_To_Run_90,Attack2_To_Run_90,1.4,1.4,0.0,抽帧/base/v015.jpg,时差不超过0.1秒
+莫甘娜,base,v047,Spell1 -135,Spell1 -135,保留符号后唯一,Spell1_-135、Spell1_135,Spell1_-135,0.77,0.76667,0.00333,抽帧/base/v047.jpg,时差不超过0.1秒
+莫甘娜,base,v048,Spell1 -179,Spell1 -179,保留符号后唯一,Spell1_179、Spell1_-179,Spell1_-179,0.77,0.76667,0.00333,抽帧/base/v048.jpg,时差不超过0.1秒
+莫甘娜,base,v049,Spell1 -45,Spell1 -45,保留符号后唯一,Spell1_45、Spell1_-45,Spell1_-45,0.77,0.76667,0.00333,抽帧/base/v049.jpg,时差不超过0.1秒
+莫甘娜,base,v050,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_-90,0.77,0.76667,0.00333,抽帧/base/v050.jpg,时差不超过0.1秒
+莫甘娜,base,v052,Spell1 135,Spell1 135,保留符号后唯一,Spell1_-135、Spell1_135,Spell1_135,0.77,0.76667,0.00333,抽帧/base/v052.jpg,时差不超过0.1秒
+莫甘娜,base,v053,Spell1 179,Spell1 179,保留符号后唯一,Spell1_179、Spell1_-179,Spell1_179,0.77,0.76667,0.00333,抽帧/base/v053.jpg,时差不超过0.1秒
+莫甘娜,base,v054,Spell1 45,Spell1 45,保留符号后唯一,Spell1_45、Spell1_-45,Spell1_45,0.77,0.76667,0.00333,抽帧/base/v054.jpg,时差不超过0.1秒
+莫甘娜,base,v055,Spell1 90,Spell1 90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_90,0.77,0.76667,0.00333,抽帧/base/v055.jpg,时差不超过0.1秒
+莫甘娜,base,v060,Spell2 To Run -179,Spell2 To Run -179,保留符号后唯一,Spell2_To_Run_179、Spell2_to_Run_-179,Spell2_to_Run_-179,1.4,1.4,0.0,抽帧/base/v060.jpg,时差不超过0.1秒
+莫甘娜,base,v061,Spell2 To Run -90,Spell2 To Run -90,保留符号后唯一,Spell2_To_Run_90、Spell2_To_Run_-90,Spell2_To_Run_-90,1.4,1.4,0.0,抽帧/base/v061.jpg,时差不超过0.1秒
+莫甘娜,base,v063,Spell2 To Run 179,Spell2 To Run 179,保留符号后唯一,Spell2_To_Run_179、Spell2_to_Run_-179,Spell2_To_Run_179,1.4,1.4,0.0,抽帧/base/v063.jpg,时差不超过0.1秒
+莫甘娜,base,v064,Spell2 To Run 90,Spell2 To Run 90,保留符号后唯一,Spell2_To_Run_90、Spell2_To_Run_-90,Spell2_To_Run_90,1.4,1.4,0.0,抽帧/base/v064.jpg,时差不超过0.1秒
+莫甘娜,base,v073,Spell4 Spell1 -179,Spell4 Spell1 -179,保留符号后唯一,Spell4_Spell1_179、Spell4_Spell1_-179,Spell4_Spell1_-179,0.77,0.76667,0.00333,抽帧/base/v073.jpg,时差不超过0.1秒
+莫甘娜,base,v074,Spell4 Spell1 -90,Spell4 Spell1 -90,保留符号后唯一,Spell4_Spell1_90、Spell4_Spell1_-90,Spell4_Spell1_-90,0.77,0.76667,0.00333,抽帧/base/v074.jpg,时差不超过0.1秒
+莫甘娜,base,v076,Spell4 Spell1 179,Spell4 Spell1 179,保留符号后唯一,Spell4_Spell1_179、Spell4_Spell1_-179,Spell4_Spell1_179,0.77,0.76667,0.00333,抽帧/base/v076.jpg,时差不超过0.1秒
+莫甘娜,base,v077,Spell4 Spell1 90,Spell4 Spell1 90,保留符号后唯一,Spell4_Spell1_90、Spell4_Spell1_-90,Spell4_Spell1_90,0.77,0.76667,0.00333,抽帧/base/v077.jpg,时差不超过0.1秒
+蒙多医生,base,v007,Attack1 Out Run -90,Attack1 Out Run -90,保留符号后唯一,Attack1_Out_Run_90、Attack1_Out_Run_-90,Attack1_Out_Run_-90,0.53,0.53333,0.00333,抽帧/base/v007.jpg,时差不超过0.1秒
+蒙多医生,base,v009,Attack1 Out Run 90,Attack1 Out Run 90,保留符号后唯一,Attack1_Out_Run_90、Attack1_Out_Run_-90,Attack1_Out_Run_90,0.53,0.53333,0.00333,抽帧/base/v009.jpg,时差不超过0.1秒
+蒙多医生,base,v012,Attack2 Out Run -90,Attack2 Out Run -90,保留符号后唯一,Attack2_Out_Run_90、Attack2_Out_Run_-90,Attack2_Out_Run_-90,0.53,0.53333,0.00333,抽帧/base/v012.jpg,时差不超过0.1秒
+蒙多医生,base,v014,Attack2 Out Run 90,Attack2 Out Run 90,保留符号后唯一,Attack2_Out_Run_90、Attack2_Out_Run_-90,Attack2_Out_Run_90,0.53,0.53333,0.00333,抽帧/base/v014.jpg,时差不超过0.1秒
+蒙多医生,base,v035,Run -90,Run -90,保留符号后唯一,Run_-90、Run_90,Run_-90,0.37,0.36667,0.00333,抽帧/base/v035.jpg,时差不超过0.1秒
+蒙多医生,base,v037,Run 90,Run 90,保留符号后唯一,Run_-90、Run_90,Run_90,0.47,0.46667,0.00333,抽帧/base/v037.jpg,时差不超过0.1秒
+蒙多医生,base,v039,Run Passive -90,Run Passive -90,保留符号后唯一,Run_Passive_90、Run_Passive_-90,Run_Passive_-90,0.37,0.36667,0.00333,抽帧/base/v039.jpg,时差不超过0.1秒
+蒙多医生,base,v041,Run Passive 90,Run Passive 90,保留符号后唯一,Run_Passive_90、Run_Passive_-90,Run_Passive_90,0.47,0.46667,0.00333,抽帧/base/v041.jpg,时差不超过0.1秒
+蒙多医生,base,v044,Spell1 Run -180,Spell1 Run -180,保留符号后唯一,Spell1_Run_-180、Spell1_Run_180,Spell1_Run_-180,1.4,1.4,0.0,抽帧/base/v044.jpg,时差不超过0.1秒
+蒙多医生,base,v045,Spell1 Run -90,Spell1 Run -90,保留符号后唯一,Spell1_Run_90、Spell1_Run_-90,Spell1_Run_-90,1.4,1.4,0.0,抽帧/base/v045.jpg,时差不超过0.1秒
+蒙多医生,base,v047,Spell1 Run 180,Spell1 Run 180,保留符号后唯一,Spell1_Run_-180、Spell1_Run_180,Spell1_Run_180,1.4,1.4,0.0,抽帧/base/v047.jpg,时差不超过0.1秒
+蒙多医生,base,v048,Spell1 Run 90,Spell1 Run 90,保留符号后唯一,Spell1_Run_90、Spell1_Run_-90,Spell1_Run_90,1.4,1.4,0.0,抽帧/base/v048.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v007,Attack1 Out Run -90,Attack1 Out Run -90,保留符号后唯一,Attack1_Out_Run_90、Attack1_Out_Run_-90,Attack1_Out_Run_-90,0.53,0.53333,0.00333,抽帧/overdose/v007.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v009,Attack1 Out Run 90,Attack1 Out Run 90,保留符号后唯一,Attack1_Out_Run_90、Attack1_Out_Run_-90,Attack1_Out_Run_90,0.53,0.53333,0.00333,抽帧/overdose/v009.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v012,Attack2 Out Run -90,Attack2 Out Run -90,保留符号后唯一,Attack2_Out_Run_90、Attack2_Out_Run_-90,Attack2_Out_Run_-90,0.53,0.53333,0.00333,抽帧/overdose/v012.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v014,Attack2 Out Run 90,Attack2 Out Run 90,保留符号后唯一,Attack2_Out_Run_90、Attack2_Out_Run_-90,Attack2_Out_Run_90,0.53,0.53333,0.00333,抽帧/overdose/v014.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v035,Run -90,Run -90,保留符号后唯一,Run_-90、Run_90,Run_-90,0.37,0.36667,0.00333,抽帧/overdose/v035.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v037,Run 90,Run 90,保留符号后唯一,Run_-90、Run_90,Run_90,0.47,0.46667,0.00333,抽帧/overdose/v037.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v039,Run Passive -90,Run Passive -90,保留符号后唯一,Run_Passive_90、Run_Passive_-90,Run_Passive_-90,0.37,0.36667,0.00333,抽帧/overdose/v039.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v041,Run Passive 90,Run Passive 90,保留符号后唯一,Run_Passive_90、Run_Passive_-90,Run_Passive_90,0.47,0.46667,0.00333,抽帧/overdose/v041.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v044,Spell1 Run -180,Spell1 Run -180,保留符号后唯一,Spell1_Run_-180、Spell1_Run_180,Spell1_Run_-180,1.4,1.4,0.0,抽帧/overdose/v044.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v045,Spell1 Run -90,Spell1 Run -90,保留符号后唯一,Spell1_Run_90、Spell1_Run_-90,Spell1_Run_-90,1.4,1.4,0.0,抽帧/overdose/v045.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v047,Spell1 Run 180,Spell1 Run 180,保留符号后唯一,Spell1_Run_-180、Spell1_Run_180,Spell1_Run_180,1.4,1.4,0.0,抽帧/overdose/v047.jpg,时差不超过0.1秒
+蒙多医生,overdose,overdose.v048,Spell1 Run 90,Spell1 Run 90,保留符号后唯一,Spell1_Run_90、Spell1_Run_-90,Spell1_Run_90,1.4,1.4,0.0,抽帧/overdose/v048.jpg,时差不超过0.1秒
+塔里克,base,v035,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_-180,1.73,1.73333,0.00333,抽帧/base/v035.jpg,时差不超过0.1秒
+塔里克,base,v036,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_-90、Spell3_90,Spell3_-90,1.73,1.73333,0.00333,抽帧/base/v036.jpg,时差不超过0.1秒
+塔里克,base,v038,Spell3 180,Spell3 180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_180,1.73,1.73333,0.00333,抽帧/base/v038.jpg,时差不超过0.1秒
+塔里克,base,v039,Spell3 90,Spell3 90,保留符号后唯一,Spell3_-90、Spell3_90,Spell3_90,1.73,1.73333,0.00333,抽帧/base/v039.jpg,时差不超过0.1秒
+塔里克,base,v040,Spell3 Run -180,Spell3 Run -180,保留符号后唯一,Spell3_Run_180、Spell3_Run_-180,Spell3_Run_-180,1.73,1.73333,0.00333,抽帧/base/v040.jpg,时差不超过0.1秒
+塔里克,base,v041,Spell3 Run -90,Spell3 Run -90,保留符号后唯一,Spell3_Run_-90、Spell3_Run_90,Spell3_Run_-90,1.73,1.73333,0.00333,抽帧/base/v041.jpg,时差不超过0.1秒
+塔里克,base,v043,Spell3 Run 180,Spell3 Run 180,保留符号后唯一,Spell3_Run_180、Spell3_Run_-180,Spell3_Run_180,1.73,1.73333,0.00333,抽帧/base/v043.jpg,时差不超过0.1秒
+塔里克,base,v044,Spell3 Run 90,Spell3 Run 90,保留符号后唯一,Spell3_Run_-90、Spell3_Run_90,Spell3_Run_90,1.73,1.73333,0.00333,抽帧/base/v044.jpg,时差不超过0.1秒
+凯特琳,base,v053,Spell4 -90,Spell4 -90,保留符号后唯一,Spell4_90、Spell4_-90,Spell4_-90,2.27,2.26667,0.00333,抽帧/base/v053.jpg,时差不超过0.1秒
+凯特琳,base,v055,Spell4 90,Spell4 90,保留符号后唯一,Spell4_90、Spell4_-90,Spell4_90,2.27,2.26667,0.00333,抽帧/base/v055.jpg,时差不超过0.1秒
+潘森,base,v066,Spell3 Hit -180,Spell3 Hit -180,保留符号后唯一,Spell3_Hit_-180、Spell3_Hit_180,Spell3_Hit_-180,0.3,0.3,0.0,抽帧/base/v066.jpg,时差不超过0.1秒
+潘森,base,v067,Spell3 Hit -180 To Walk,Spell3 Hit -180 To Walk,保留符号后唯一,Spell3_hit_-180_toWalk、Spell3_Hit_180_ToWalk,Spell3_hit_-180_toWalk,0.67,0.66667,0.00333,抽帧/base/v067.jpg,时差不超过0.1秒
+潘森,base,v068,Spell3 Hit -90,Spell3 Hit -90,保留符号后唯一,Spell3_Hit_-90、Spell3_Hit_90,Spell3_Hit_-90,0.3,0.3,0.0,抽帧/base/v068.jpg,时差不超过0.1秒
+潘森,base,v069,Spell3 Hit -90 To Walk,Spell3 Hit -90 To Walk,保留符号后唯一,Spell3_Hit_-90_ToWalk、Spell3_Hit_90_ToWalk,Spell3_Hit_-90_ToWalk,0.67,0.66667,0.00333,抽帧/base/v069.jpg,时差不超过0.1秒
+潘森,base,v072,Spell3 Hit 180,Spell3 Hit 180,保留符号后唯一,Spell3_Hit_-180、Spell3_Hit_180,Spell3_Hit_180,0.3,0.3,0.0,抽帧/base/v072.jpg,时差不超过0.1秒
+潘森,base,v073,Spell3 Hit 180 To Walk,Spell3 Hit 180 To Walk,保留符号后唯一,Spell3_hit_-180_toWalk、Spell3_Hit_180_ToWalk,Spell3_Hit_180_ToWalk,0.67,0.66667,0.00333,抽帧/base/v073.jpg,时差不超过0.1秒
+潘森,base,v074,Spell3 Hit 90,Spell3 Hit 90,保留符号后唯一,Spell3_Hit_-90、Spell3_Hit_90,Spell3_Hit_90,0.3,0.3,0.0,抽帧/base/v074.jpg,时差不超过0.1秒
+潘森,base,v075,Spell3 Hit 90 To Walk,Spell3 Hit 90 To Walk,保留符号后唯一,Spell3_Hit_-90_ToWalk、Spell3_Hit_90_ToWalk,Spell3_Hit_90_ToWalk,0.67,0.66667,0.00333,抽帧/base/v075.jpg,时差不超过0.1秒
+潘森,base,v082,Spell3 Loop No Move -180,Spell3 Loop No Move -180,保留符号后唯一,Spell3_Loop_NoMove_180、Spell3_Loop_NoMove_-180,Spell3_Loop_NoMove_-180,1.0,1.0,0.0,抽帧/base/v082.jpg,时差不超过0.1秒
+潘森,base,v083,Spell3 Loop No Move -90,Spell3 Loop No Move -90,保留符号后唯一,Spell3_Loop_NoMove_90、Spell3_Loop_NoMove_-90,Spell3_Loop_NoMove_-90,1.0,1.0,0.0,抽帧/base/v083.jpg,时差不超过0.1秒
+潘森,base,v085,Spell3 Loop No Move 180,Spell3 Loop No Move 180,保留符号后唯一,Spell3_Loop_NoMove_180、Spell3_Loop_NoMove_-180,Spell3_Loop_NoMove_180,1.0,1.0,0.0,抽帧/base/v085.jpg,时差不超过0.1秒
+潘森,base,v086,Spell3 Loop No Move 90,Spell3 Loop No Move 90,保留符号后唯一,Spell3_Loop_NoMove_90、Spell3_Loop_NoMove_-90,Spell3_Loop_NoMove_90,1.0,1.0,0.0,抽帧/base/v086.jpg,时差不超过0.1秒
+伊泽瑞尔,base,v036,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_-180、Spell3_180,Spell3_-180,0.5,0.5,0.0,抽帧/base/v036.jpg,时差不超过0.1秒
+伊泽瑞尔,base,v037,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_-90、Spell3_90,Spell3_-90,0.5,0.5,0.0,抽帧/base/v037.jpg,时差不超过0.1秒
+伊泽瑞尔,base,v039,Spell3 180,Spell3 180,保留符号后唯一,Spell3_-180、Spell3_180,Spell3_180,0.5,0.5,0.0,抽帧/base/v039.jpg,时差不超过0.1秒
+伊泽瑞尔,base,v040,Spell3 90,Spell3 90,保留符号后唯一,Spell3_-90、Spell3_90,Spell3_90,0.5,0.5,0.0,抽帧/base/v040.jpg,时差不超过0.1秒
+莫德凯撒,base,v045,Spell1 Torun -180,Spell1 Torun -180,保留符号后唯一,Spell1_Torun_180、Spell1_Torun_-180,Spell1_Torun_-180,1.03,1.03333,0.00333,抽帧/base/v045.jpg,时差不超过0.1秒
+莫德凯撒,base,v046,Spell1 Torun -90,Spell1 Torun -90,保留符号后唯一,Spell1_Torun_90、Spell1_Torun_-90,Spell1_Torun_-90,1.1,1.1,0.0,抽帧/base/v046.jpg,时差不超过0.1秒
+莫德凯撒,base,v047,Spell1 Torun 180,Spell1 Torun 180,保留符号后唯一,Spell1_Torun_180、Spell1_Torun_-180,Spell1_Torun_180,1.03,1.03333,0.00333,抽帧/base/v047.jpg,时差不超过0.1秒
+莫德凯撒,base,v048,Spell1 Torun 90,Spell1 Torun 90,保留符号后唯一,Spell1_Torun_90、Spell1_Torun_-90,Spell1_Torun_90,1.07,1.06667,0.00333,抽帧/base/v048.jpg,时差不超过0.1秒
+阿卡丽,base,v039,Passive Run -135,Passive Run -135,保留符号后唯一,Passive_Run_135、Passive_Run_-135,Passive_Run_-135,0.53,0.53333,0.00333,抽帧/base/v039.jpg,时差不超过0.1秒
+阿卡丽,base,v040,Passive Run -180,Passive Run -180,保留符号后唯一,Passive_Run_180、Passive_Run_-180,Passive_Run_-180,0.53,0.53333,0.00333,抽帧/base/v040.jpg,时差不超过0.1秒
+阿卡丽,base,v041,Passive Run -45,Passive Run -45,保留符号后唯一,Passive_Run_45、Passive_Run_-45,Passive_Run_-45,0.53,0.53333,0.00333,抽帧/base/v041.jpg,时差不超过0.1秒
+阿卡丽,base,v042,Passive Run -90,Passive Run -90,保留符号后唯一,Passive_Run_90、Passive_Run_-90,Passive_Run_-90,0.53,0.53333,0.00333,抽帧/base/v042.jpg,时差不超过0.1秒
+阿卡丽,base,v044,Passive Run 135,Passive Run 135,保留符号后唯一,Passive_Run_135、Passive_Run_-135,Passive_Run_135,0.53,0.53333,0.00333,抽帧/base/v044.jpg,时差不超过0.1秒
+阿卡丽,base,v045,Passive Run 180,Passive Run 180,保留符号后唯一,Passive_Run_180、Passive_Run_-180,Passive_Run_180,0.53,0.53333,0.00333,抽帧/base/v045.jpg,时差不超过0.1秒
+阿卡丽,base,v046,Passive Run 45,Passive Run 45,保留符号后唯一,Passive_Run_45、Passive_Run_-45,Passive_Run_45,0.53,0.53333,0.00333,抽帧/base/v046.jpg,时差不超过0.1秒
+阿卡丽,base,v047,Passive Run 90,Passive Run 90,保留符号后唯一,Passive_Run_90、Passive_Run_-90,Passive_Run_90,0.53,0.53333,0.00333,抽帧/base/v047.jpg,时差不超过0.1秒
+阿卡丽,base,v062,Spell1 -180,Spell1 -180,保留符号后唯一,Spell1_180、Spell1_-180,Spell1_-180,0.8,0.8,0.0,抽帧/base/v062.jpg,时差不超过0.1秒
+阿卡丽,base,v063,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_-90,0.8,0.8,0.0,抽帧/base/v063.jpg,时差不超过0.1秒
+阿卡丽,base,v065,Spell1 180,Spell1 180,保留符号后唯一,Spell1_180、Spell1_-180,Spell1_180,0.8,0.8,0.0,抽帧/base/v065.jpg,时差不超过0.1秒
+阿卡丽,base,v066,Spell1 90,Spell1 90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_90,0.8,0.8,0.0,抽帧/base/v066.jpg,时差不超过0.1秒
+盖伦,base,v041,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_-180,3.0,3.0,0.0,抽帧/base/v041.jpg,时差不超过0.1秒
+盖伦,base,v042,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_-90,3.0,3.0,0.0,抽帧/base/v042.jpg,时差不超过0.1秒
+盖伦,base,v044,Spell3 180,Spell3 180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_180,3.0,3.0,0.0,抽帧/base/v044.jpg,时差不超过0.1秒
+盖伦,base,v045,Spell3 90,Spell3 90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_90,3.0,3.0,0.0,抽帧/base/v045.jpg,时差不超过0.1秒
+维克托,base,v053,Spell3 -135,Spell3 -135,保留符号后唯一,spell3_-135、spell3_135,spell3_-135,1.0,1.0,0.0,抽帧/base/v053.jpg,时差不超过0.1秒
+维克托,base,v054,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_-180,1.0,1.0,0.0,抽帧/base/v054.jpg,时差不超过0.1秒
+维克托,base,v055,Spell3 -45,Spell3 -45,保留符号后唯一,spell3_45、spell3_-45,spell3_-45,1.0,1.0,0.0,抽帧/base/v055.jpg,时差不超过0.1秒
+维克托,base,v056,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_-90,1.0,1.0,0.0,抽帧/base/v056.jpg,时差不超过0.1秒
+维克托,base,v058,Spell3 135,Spell3 135,保留符号后唯一,spell3_-135、spell3_135,spell3_135,1.0,1.0,0.0,抽帧/base/v058.jpg,时差不超过0.1秒
+维克托,base,v059,Spell3 180,Spell3 180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_180,1.0,1.0,0.0,抽帧/base/v059.jpg,时差不超过0.1秒
+维克托,base,v060,Spell3 45,Spell3 45,保留符号后唯一,spell3_45、spell3_-45,spell3_45,1.0,1.0,0.0,抽帧/base/v060.jpg,时差不超过0.1秒
+维克托,base,v061,Spell3 90,Spell3 90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_90,1.0,1.0,0.0,抽帧/base/v061.jpg,时差不超过0.1秒
+瑟庄妮,base,v041,Spell2 A -180,Spell2 A -180,保留符号后唯一,Spell2_A_-180、Spell2_A_180,Spell2_A_-180,0.87,0.86667,0.00333,抽帧/base/v041.jpg,时差不超过0.1秒
+瑟庄妮,base,v042,Spell2 A -90,Spell2 A -90,保留符号后唯一,Spell2_A_-90、Spell2_A_90,Spell2_A_-90,0.87,0.86667,0.00333,抽帧/base/v042.jpg,时差不超过0.1秒
+瑟庄妮,base,v044,Spell2 A 180,Spell2 A 180,保留符号后唯一,Spell2_A_-180、Spell2_A_180,Spell2_A_180,0.87,0.86667,0.00333,抽帧/base/v044.jpg,时差不超过0.1秒
+瑟庄妮,base,v045,Spell2 A 90,Spell2 A 90,保留符号后唯一,Spell2_A_-90、Spell2_A_90,Spell2_A_90,0.87,0.86667,0.00333,抽帧/base/v045.jpg,时差不超过0.1秒
+瑟庄妮,base,v046,Spell2 B -180,Spell2 B -180,保留符号后唯一,Spell2_B_-180、Spell2_B_180,Spell2_B_-180,1.4,1.4,0.0,抽帧/base/v046.jpg,时差不超过0.1秒
+瑟庄妮,base,v047,Spell2 B -90,Spell2 B -90,保留符号后唯一,Spell2_B_-90、Spell2_B_90,Spell2_B_-90,1.4,1.4,0.0,抽帧/base/v047.jpg,时差不超过0.1秒
+瑟庄妮,base,v049,Spell2 B 180,Spell2 B 180,保留符号后唯一,Spell2_B_-180、Spell2_B_180,Spell2_B_180,1.4,1.4,0.0,抽帧/base/v049.jpg,时差不超过0.1秒
+瑟庄妮,base,v050,Spell2 B 90,Spell2 B 90,保留符号后唯一,Spell2_B_-90、Spell2_B_90,Spell2_B_90,1.4,1.4,0.0,抽帧/base/v050.jpg,时差不超过0.1秒
+佐伊,base,v049,Spell1 -180,Spell1 -180,保留符号后唯一,Spell1_-180、Spell1_180,Spell1_-180,0.77,0.76667,0.00333,抽帧/base/v049.jpg,时差不超过0.1秒
+佐伊,base,v050,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_-90,0.77,0.76667,0.00333,抽帧/base/v050.jpg,时差不超过0.1秒
+佐伊,base,v051,Spell1 180,Spell1 180,保留符号后唯一,Spell1_-180、Spell1_180,Spell1_180,0.77,0.76667,0.00333,抽帧/base/v051.jpg,时差不超过0.1秒
+佐伊,base,v052,Spell1 90,Spell1 90,保留符号后唯一,Spell1_-90、Spell1_90,Spell1_90,0.77,0.76667,0.00333,抽帧/base/v052.jpg,时差不超过0.1秒
+佐伊,base,v053,Spell1 B -180,Spell1 B -180,保留符号后唯一,Spell1_B_-180、Spell1_B_180,Spell1_B_-180,0.5,0.5,0.0,抽帧/base/v053.jpg,时差不超过0.1秒
+佐伊,base,v054,Spell1 B -90,Spell1 B -90,保留符号后唯一,Spell1_B_-90、Spell1_B_90,Spell1_B_-90,0.5,0.5,0.0,抽帧/base/v054.jpg,时差不超过0.1秒
+佐伊,base,v055,Spell1 B 180,Spell1 B 180,保留符号后唯一,Spell1_B_-180、Spell1_B_180,Spell1_B_180,0.5,0.5,0.0,抽帧/base/v055.jpg,时差不超过0.1秒
+佐伊,base,v056,Spell1 B 90,Spell1 B 90,保留符号后唯一,Spell1_B_-90、Spell1_B_90,Spell1_B_90,0.5,0.5,0.0,抽帧/base/v056.jpg,时差不超过0.1秒
+佐伊,base,v064,Spell2 Missile -180,Spell2 Missile -180,保留符号后唯一,Spell2_Missile_-180、Spell2_Missile_180,Spell2_Missile_-180,0.53,0.53333,0.00333,抽帧/base/v064.jpg,时差不超过0.1秒
+佐伊,base,v065,Spell2 Missile -90,Spell2 Missile -90,保留符号后唯一,Spell2_Missile_-90、Spell2_Missile_90,Spell2_Missile_-90,0.53,0.53333,0.00333,抽帧/base/v065.jpg,时差不超过0.1秒
+佐伊,base,v066,Spell2 Missile 180,Spell2 Missile 180,保留符号后唯一,Spell2_Missile_-180、Spell2_Missile_180,Spell2_Missile_180,0.53,0.53333,0.00333,抽帧/base/v066.jpg,时差不超过0.1秒
+佐伊,base,v067,Spell2 Missile 90,Spell2 Missile 90,保留符号后唯一,Spell2_Missile_-90、Spell2_Missile_90,Spell2_Missile_90,0.53,0.53333,0.00333,抽帧/base/v067.jpg,时差不超过0.1秒
+佐伊,base,v071,Spell2 Missile2 -180,Spell2 Missile2 -180,保留符号后唯一,Spell2_Missile2_-180、Spell2_Missile2_180,Spell2_Missile2_-180,0.53,0.53333,0.00333,抽帧/base/v071.jpg,时差不超过0.1秒
+佐伊,base,v072,Spell2 Missile2 -90,Spell2 Missile2 -90,保留符号后唯一,Spell2_Missile2_-90、Spell2_Missile2_90,Spell2_Missile2_-90,0.53,0.53333,0.00333,抽帧/base/v072.jpg,时差不超过0.1秒
+佐伊,base,v073,Spell2 Missile2 180,Spell2 Missile2 180,保留符号后唯一,Spell2_Missile2_-180、Spell2_Missile2_180,Spell2_Missile2_180,0.53,0.53333,0.00333,抽帧/base/v073.jpg,时差不超过0.1秒
+佐伊,base,v074,Spell2 Missile2 90,Spell2 Missile2 90,保留符号后唯一,Spell2_Missile2_-90、Spell2_Missile2_90,Spell2_Missile2_90,0.57,0.56667,0.00333,抽帧/base/v074.jpg,时差不超过0.1秒
+卡莎,base,v008,Attack1 -180,Attack1 -180,保留符号后唯一,Attack1_-180、Attack1_180,Attack1_-180,2.63,2.63333,0.00333,抽帧/base/v008.jpg,时差不超过0.1秒
+卡莎,base,v009,Attack1 -90,Attack1 -90,保留符号后唯一,Attack1_-90、Attack1_90,Attack1_-90,2.63,2.63333,0.00333,抽帧/base/v009.jpg,时差不超过0.1秒
+卡莎,base,v011,Attack1 180,Attack1 180,保留符号后唯一,Attack1_-180、Attack1_180,Attack1_180,2.63,2.63333,0.00333,抽帧/base/v011.jpg,时差不超过0.1秒
+卡莎,base,v012,Attack1 90,Attack1 90,保留符号后唯一,Attack1_-90、Attack1_90,Attack1_90,2.63,2.63333,0.00333,抽帧/base/v012.jpg,时差不超过0.1秒
+卡莎,base,v013,Attack2 -180,Attack2 -180,保留符号后唯一,Attack2_-180、Attack2_180,Attack2_-180,2.63,2.63333,0.00333,抽帧/base/v013.jpg,时差不超过0.1秒
+卡莎,base,v014,Attack2 -90,Attack2 -90,保留符号后唯一,Attack2_-90、Attack2_90,Attack2_-90,2.63,2.63333,0.00333,抽帧/base/v014.jpg,时差不超过0.1秒
+卡莎,base,v016,Attack2 180,Attack2 180,保留符号后唯一,Attack2_-180、Attack2_180,Attack2_180,2.63,2.63333,0.00333,抽帧/base/v016.jpg,时差不超过0.1秒
+卡莎,base,v017,Attack2 90,Attack2 90,保留符号后唯一,Attack2_-90、Attack2_90,Attack2_90,2.63,2.63333,0.00333,抽帧/base/v017.jpg,时差不超过0.1秒
+卡莎,base,v018,Attack3 -180,Attack3 -180,保留符号后唯一,Attack3_-180、Attack3_180,Attack3_-180,2.63,2.63333,0.00333,抽帧/base/v018.jpg,时差不超过0.1秒
+卡莎,base,v019,Attack3 -90,Attack3 -90,保留符号后唯一,Attack3_-90、Attack3_90,Attack3_-90,2.63,2.63333,0.00333,抽帧/base/v019.jpg,时差不超过0.1秒
+卡莎,base,v021,Attack3 180,Attack3 180,保留符号后唯一,Attack3_-180、Attack3_180,Attack3_180,2.63,2.63333,0.00333,抽帧/base/v021.jpg,时差不超过0.1秒
+卡莎,base,v022,Attack3 90,Attack3 90,保留符号后唯一,Attack3_-90、Attack3_90,Attack3_90,2.63,2.63333,0.00333,抽帧/base/v022.jpg,时差不超过0.1秒
+卡莎,base,v083,Spell2 -90,Spell2 -90,保留符号后唯一,Spell2_-90、Spell2_90,Spell2_-90,0.73,0.73333,0.00333,抽帧/base/v083.jpg,时差不超过0.1秒
+卡莎,base,v085,Spell2 90,Spell2 90,保留符号后唯一,Spell2_-90、Spell2_90,Spell2_90,0.77,0.76667,0.00333,抽帧/base/v085.jpg,时差不超过0.1秒
+萨勒芬妮,base,v022,P Attack -179,P Attack -179,保留符号后唯一,P_attack_-179、P_attack_179,P_attack_-179,0.73,0.73333,0.00333,抽帧/base/v022.jpg,时差不超过0.1秒
+萨勒芬妮,base,v023,P Attack -90,P Attack -90,保留符号后唯一,P_attack_-90、P_attack_90,P_attack_-90,0.73,0.73333,0.00333,抽帧/base/v023.jpg,时差不超过0.1秒
+萨勒芬妮,base,v025,P Attack 179,P Attack 179,保留符号后唯一,P_attack_-179、P_attack_179,P_attack_179,0.73,0.73333,0.00333,抽帧/base/v025.jpg,时差不超过0.1秒
+萨勒芬妮,base,v026,P Attack 90,P Attack 90,保留符号后唯一,P_attack_-90、P_attack_90,P_attack_90,0.73,0.73333,0.00333,抽帧/base/v026.jpg,时差不超过0.1秒
+萨勒芬妮,base,v029,P Spell1 -90,P Spell1 -90,保留符号后唯一,P_Spell1_-90、P_Spell1_90,P_Spell1_-90,1.0,1.0,0.0,抽帧/base/v029.jpg,时差不超过0.1秒
+萨勒芬妮,base,v032,P Spell1 90,P Spell1 90,保留符号后唯一,P_Spell1_-90、P_Spell1_90,P_Spell1_90,1.0,1.0,0.0,抽帧/base/v032.jpg,时差不超过0.1秒
+萨勒芬妮,base,v034,P Spell3 -179,P Spell3 -179,保留符号后唯一,P_Spell3_-179、P_Spell3_179,P_Spell3_-179,1.0,1.0,0.0,抽帧/base/v034.jpg,时差不超过0.1秒
+萨勒芬妮,base,v035,P Spell3 -90,P Spell3 -90,保留符号后唯一,P_Spell3_90、P_Spell3_-90,P_Spell3_-90,1.0,1.0,0.0,抽帧/base/v035.jpg,时差不超过0.1秒
+萨勒芬妮,base,v037,P Spell3 179,P Spell3 179,保留符号后唯一,P_Spell3_-179、P_Spell3_179,P_Spell3_179,1.0,1.0,0.0,抽帧/base/v037.jpg,时差不超过0.1秒
+萨勒芬妮,base,v038,P Spell3 90,P Spell3 90,保留符号后唯一,P_Spell3_90、P_Spell3_-90,P_Spell3_90,1.0,1.0,0.0,抽帧/base/v038.jpg,时差不超过0.1秒
+萨勒芬妮,base,v064,Spell1 -180,Spell1 -180,保留符号后唯一,Spell1_180、Spell1_-180,Spell1_-180,1.0,1.0,0.0,抽帧/base/v064.jpg,时差不超过0.1秒
+萨勒芬妮,base,v065,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_-90,1.0,1.0,0.0,抽帧/base/v065.jpg,时差不超过0.1秒
+萨勒芬妮,base,v067,Spell1 180,Spell1 180,保留符号后唯一,Spell1_180、Spell1_-180,Spell1_180,1.0,1.0,0.0,抽帧/base/v067.jpg,时差不超过0.1秒
+萨勒芬妮,base,v068,Spell1 90,Spell1 90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_90,1.0,1.0,0.0,抽帧/base/v068.jpg,时差不超过0.1秒
+萨勒芬妮,base,v074,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_-180,0.8,0.8,0.0,抽帧/base/v074.jpg,时差不超过0.1秒
+萨勒芬妮,base,v075,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_-90,0.8,0.8,0.0,抽帧/base/v075.jpg,时差不超过0.1秒
+萨勒芬妮,base,v077,Spell3 180,Spell3 180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_180,0.8,0.8,0.0,抽帧/base/v077.jpg,时差不超过0.1秒
+萨勒芬妮,base,v078,Spell3 90,Spell3 90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_90,0.8,0.8,0.0,抽帧/base/v078.jpg,时差不超过0.1秒
+萨勒芬妮,base,v080,Spell3 To Run -179,Spell3 To Run -179,保留符号后唯一,Spell3_to_Run_179、Spell3_to_Run_-179,Spell3_to_Run_-179,0.9,0.9,0.0,抽帧/base/v080.jpg,时差不超过0.1秒
+萨勒芬妮,base,v081,Spell3 To Run -90,Spell3 To Run -90,保留符号后唯一,Spell3_to_Run_90、Spell3_to_Run_-90,Spell3_to_Run_-90,0.9,0.9,0.0,抽帧/base/v081.jpg,时差不超过0.1秒
+萨勒芬妮,base,v083,Spell3 To Run 179,Spell3 To Run 179,保留符号后唯一,Spell3_to_Run_179、Spell3_to_Run_-179,Spell3_to_Run_179,0.9,0.9,0.0,抽帧/base/v083.jpg,时差不超过0.1秒
+萨勒芬妮,base,v084,Spell3 To Run 90,Spell3 To Run 90,保留符号后唯一,Spell3_to_Run_90、Spell3_to_Run_-90,Spell3_to_Run_90,0.9,0.9,0.0,抽帧/base/v084.jpg,时差不超过0.1秒
+萨勒芬妮,base,v085,Spell4 Cast-135,Spell4 Cast-135,保留符号后唯一,Spell4_Cast135、Spell4_Cast-135,Spell4_Cast-135,2.13,2.13333,0.00333,抽帧/base/v085.jpg,时差不超过0.1秒
+萨勒芬妮,base,v086,Spell4 Cast-179,Spell4 Cast-179,保留符号后唯一,Spell4_Cast179、Spell4_Cast-179,Spell4_Cast-179,2.13,2.13333,0.00333,抽帧/base/v086.jpg,时差不超过0.1秒
+萨勒芬妮,base,v087,Spell4 Cast-45,Spell4 Cast-45,保留符号后唯一,Spell4_Cast45、Spell4_Cast-45,Spell4_Cast-45,2.13,2.13333,0.00333,抽帧/base/v087.jpg,时差不超过0.1秒
+萨勒芬妮,base,v088,Spell4 Cast-90,Spell4 Cast-90,保留符号后唯一,Spell4_Cast90、Spell4_Cast-90,Spell4_Cast-90,2.13,2.13333,0.00333,抽帧/base/v088.jpg,时差不超过0.1秒
+萨勒芬妮,base,v090,Spell4 Cast135,Spell4 Cast135,保留符号后唯一,Spell4_Cast135、Spell4_Cast-135,Spell4_Cast135,2.13,2.13333,0.00333,抽帧/base/v090.jpg,时差不超过0.1秒
+萨勒芬妮,base,v091,Spell4 Cast179,Spell4 Cast179,保留符号后唯一,Spell4_Cast179、Spell4_Cast-179,Spell4_Cast179,2.13,2.13333,0.00333,抽帧/base/v091.jpg,时差不超过0.1秒
+萨勒芬妮,base,v092,Spell4 Cast45,Spell4 Cast45,保留符号后唯一,Spell4_Cast45、Spell4_Cast-45,Spell4_Cast45,2.13,2.13333,0.00333,抽帧/base/v092.jpg,时差不超过0.1秒
+萨勒芬妮,base,v093,Spell4 Cast90,Spell4 Cast90,保留符号后唯一,Spell4_Cast90、Spell4_Cast-90,Spell4_Cast90,2.13,2.13333,0.00333,抽帧/base/v093.jpg,时差不超过0.1秒
+萨勒芬妮,base,v094,Spell4 Start-90,Spell4 Start-90,保留符号后唯一,Spell4_Start90、Spell4_Start-90,Spell4_Start-90,0.5,0.5,0.0,抽帧/base/v094.jpg,时差不超过0.1秒
+萨勒芬妮,base,v099,Spell4 Start90,Spell4 Start90,保留符号后唯一,Spell4_Start90、Spell4_Start-90,Spell4_Start90,0.5,0.5,0.0,抽帧/base/v099.jpg,时差不超过0.1秒
+萨勒芬妮,base,v100,Spell4 To Run-179,Spell4 To Run-179,保留符号后唯一,Spell4_To_Run-179、Spell4_To_Run179,Spell4_To_Run-179,0.93,0.93333,0.00333,抽帧/base/v100.jpg,时差不超过0.1秒
+萨勒芬妮,base,v101,Spell4 To Run-90,Spell4 To Run-90,保留符号后唯一,Spell4_To_Run90、Spell4_To_Run-90,Spell4_To_Run-90,0.93,0.93333,0.00333,抽帧/base/v101.jpg,时差不超过0.1秒
+萨勒芬妮,base,v103,Spell4 To Run179,Spell4 To Run179,保留符号后唯一,Spell4_To_Run-179、Spell4_To_Run179,Spell4_To_Run179,0.93,0.93333,0.00333,抽帧/base/v103.jpg,时差不超过0.1秒
+萨勒芬妮,base,v104,Spell4 To Run90,Spell4 To Run90,保留符号后唯一,Spell4_To_Run90、Spell4_To_Run-90,Spell4_To_Run90,0.93,0.93333,0.00333,抽帧/base/v104.jpg,时差不超过0.1秒
+亚索,base,v052,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_-180,0.97,0.96667,0.00333,抽帧/base/v052.jpg,时差不超过0.1秒
+亚索,base,v053,Spell2 -90,Spell2 -90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_-90,1.0,1.0,0.0,抽帧/base/v053.jpg,时差不超过0.1秒
+亚索,base,v055,Spell2 180,Spell2 180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_180,1.0,1.0,0.0,抽帧/base/v055.jpg,时差不超过0.1秒
+亚索,base,v056,Spell2 90,Spell2 90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_90,0.97,0.96667,0.00333,抽帧/base/v056.jpg,时差不超过0.1秒
+塔莉垭,base,v039,Spell1 -180,Spell1 -180,保留符号后唯一,Spell1_180、Spell1_-180,Spell1_-180,2.0,2.0,0.0,抽帧/base/v039.jpg,时差不超过0.1秒
+塔莉垭,base,v040,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_-90,2.0,2.0,0.0,抽帧/base/v040.jpg,时差不超过0.1秒
+塔莉垭,base,v042,Spell1 180,Spell1 180,保留符号后唯一,Spell1_180、Spell1_-180,Spell1_180,2.0,2.0,0.0,抽帧/base/v042.jpg,时差不超过0.1秒
+塔莉垭,base,v043,Spell1 90,Spell1 90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_90,2.0,2.0,0.0,抽帧/base/v043.jpg,时差不超过0.1秒
+塔莉垭,base,v044,Spell1 B -180,Spell1 B -180,保留符号后唯一,Spell1_B_180、Spell1_B_-180,Spell1_B_-180,1.13,1.13333,0.00333,抽帧/base/v044.jpg,时差不超过0.1秒
+塔莉垭,base,v045,Spell1 B -90,Spell1 B -90,保留符号后唯一,Spell1_B_90、Spell1_B_-90,Spell1_B_-90,1.13,1.13333,0.00333,抽帧/base/v045.jpg,时差不超过0.1秒
+塔莉垭,base,v047,Spell1 B 180,Spell1 B 180,保留符号后唯一,Spell1_B_180、Spell1_B_-180,Spell1_B_180,1.13,1.13333,0.00333,抽帧/base/v047.jpg,时差不超过0.1秒
+塔莉垭,base,v048,Spell1 B 90,Spell1 B 90,保留符号后唯一,Spell1_B_90、Spell1_B_-90,Spell1_B_90,1.13,1.13333,0.00333,抽帧/base/v048.jpg,时差不超过0.1秒
+塔莉垭,base,v051,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_-180,1.3,1.3,0.0,抽帧/base/v051.jpg,时差不超过0.1秒
+塔莉垭,base,v052,Spell2 -90,Spell2 -90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_-90,1.3,1.3,0.0,抽帧/base/v052.jpg,时差不超过0.1秒
+塔莉垭,base,v054,Spell2 180,Spell2 180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_180,1.33,1.33333,0.00333,抽帧/base/v054.jpg,时差不超过0.1秒
+塔莉垭,base,v055,Spell2 90,Spell2 90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_90,1.3,1.3,0.0,抽帧/base/v055.jpg,时差不超过0.1秒
+塔莉垭,base,v057,Spell2 Moving -180,Spell2 Moving -180,保留符号后唯一,Spell2_Moving_180、Spell2_Moving_-180,Spell2_Moving_-180,0.87,0.86667,0.00333,抽帧/base/v057.jpg,时差不超过0.1秒
+塔莉垭,base,v058,Spell2 Moving -90,Spell2 Moving -90,保留符号后唯一,Spell2_Moving_90、Spell2_Moving_-90,Spell2_Moving_-90,0.87,0.86667,0.00333,抽帧/base/v058.jpg,时差不超过0.1秒
+塔莉垭,base,v060,Spell2 Moving 180,Spell2 Moving 180,保留符号后唯一,Spell2_Moving_180、Spell2_Moving_-180,Spell2_Moving_180,0.87,0.86667,0.00333,抽帧/base/v060.jpg,时差不超过0.1秒
+塔莉垭,base,v061,Spell2 Moving 90,Spell2 Moving 90,保留符号后唯一,Spell2_Moving_90、Spell2_Moving_-90,Spell2_Moving_90,0.87,0.86667,0.00333,抽帧/base/v061.jpg,时差不超过0.1秒
+卡蜜尔,base,v033,Spell1 To Haste -180,Spell1 To Haste -180,保留符号后唯一,Spell1_To_Haste_-180、Spell1_To_Haste_180,Spell1_To_Haste_-180,1.43,1.43333,0.00333,抽帧/base/v033.jpg,时差不超过0.1秒
+卡蜜尔,base,v035,Spell1 To Haste 180,Spell1 To Haste 180,保留符号后唯一,Spell1_To_Haste_-180、Spell1_To_Haste_180,Spell1_To_Haste_180,1.43,1.43333,0.00333,抽帧/base/v035.jpg,时差不超过0.1秒
+卡蜜尔,base,v036,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_-180、Spell2_180,Spell2_-180,1.07,1.06667,0.00333,抽帧/base/v036.jpg,时差不超过0.1秒
+卡蜜尔,base,v037,Spell2 -90,Spell2 -90,保留符号后唯一,Spell2_-90、Spell2_90,Spell2_-90,1.07,1.06667,0.00333,抽帧/base/v037.jpg,时差不超过0.1秒
+卡蜜尔,base,v039,Spell2 180,Spell2 180,保留符号后唯一,Spell2_-180、Spell2_180,Spell2_180,1.07,1.06667,0.00333,抽帧/base/v039.jpg,时差不超过0.1秒
+卡蜜尔,base,v040,Spell2 90,Spell2 90,保留符号后唯一,Spell2_-90、Spell2_90,Spell2_90,1.07,1.06667,0.00333,抽帧/base/v040.jpg,时差不超过0.1秒
+卡蜜尔,base,v043,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_-180、Spell3_180,Spell3_-180,0.83,0.83333,0.00333,抽帧/base/v043.jpg,时差不超过0.1秒
+卡蜜尔,base,v044,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_-90、Spell3_90,Spell3_-90,0.83,0.83333,0.00333,抽帧/base/v044.jpg,时差不超过0.1秒
+卡蜜尔,base,v046,Spell3 180,Spell3 180,保留符号后唯一,Spell3_-180、Spell3_180,Spell3_180,0.83,0.83333,0.00333,抽帧/base/v046.jpg,时差不超过0.1秒
+卡蜜尔,base,v047,Spell3 90,Spell3 90,保留符号后唯一,Spell3_-90、Spell3_90,Spell3_90,0.83,0.83333,0.00333,抽帧/base/v047.jpg,时差不超过0.1秒
+卡蜜尔,base,v049,Spell3 Dash1 -180,Spell3 Dash1 -180,保留符号后唯一,Spell3_Dash1_-180、Spell3_Dash1_180,Spell3_Dash1_-180,1.0,1.0,0.0,抽帧/base/v049.jpg,时差不超过0.1秒
+卡蜜尔,base,v051,Spell3 Dash1 180,Spell3 Dash1 180,保留符号后唯一,Spell3_Dash1_-180、Spell3_Dash1_180,Spell3_Dash1_180,1.0,1.0,0.0,抽帧/base/v051.jpg,时差不超过0.1秒
+阿克尚,base,v041,Spell1 To Run -90,Spell1 To Run -90,保留符号后唯一,Spell1_to_Run_90、Spell1_To_Run_-90,Spell1_To_Run_-90,2.0,2.0,0.0,抽帧/base/v041.jpg,时差不超过0.1秒
+阿克尚,base,v043,Spell1 To Run 90,Spell1 To Run 90,保留符号后唯一,Spell1_to_Run_90、Spell1_To_Run_-90,Spell1_to_Run_90,2.0,2.0,0.0,抽帧/base/v043.jpg,时差不超过0.1秒
+阿克尚,base,v065,Spell3 Counter Swing Shooting -180,Spell3 Counter Swing Shooting -180,保留符号后唯一,Spell3_Counter_Swing_Shooting_180、Spell3_Counter_Swing_Shooting_-180,Spell3_Counter_Swing_Shooting_-180,0.37,0.36667,0.00333,抽帧/base/v065.jpg,时差不超过0.1秒
+阿克尚,base,v066,Spell3 Counter Swing Shooting -90,Spell3 Counter Swing Shooting -90,保留符号后唯一,Spell3_Counter_Swing_Shooting_90、Spell3_Counter_Swing_Shooting_-90,Spell3_Counter_Swing_Shooting_-90,0.37,0.36667,0.00333,抽帧/base/v066.jpg,时差不超过0.1秒
+阿克尚,base,v068,Spell3 Counter Swing Shooting 180,Spell3 Counter Swing Shooting 180,保留符号后唯一,Spell3_Counter_Swing_Shooting_180、Spell3_Counter_Swing_Shooting_-180,Spell3_Counter_Swing_Shooting_180,0.37,0.36667,0.00333,抽帧/base/v068.jpg,时差不超过0.1秒
+阿克尚,base,v069,Spell3 Counter Swing Shooting 90,Spell3 Counter Swing Shooting 90,保留符号后唯一,Spell3_Counter_Swing_Shooting_90、Spell3_Counter_Swing_Shooting_-90,Spell3_Counter_Swing_Shooting_90,0.37,0.36667,0.00333,抽帧/base/v069.jpg,时差不超过0.1秒
+阿克尚,base,v070,Spell3 For R -180,Spell3 For R -180,保留符号后唯一,Spell3_For_R_-180、Spell3_For_R_180,Spell3_For_R_-180,3.13,3.13333,0.00333,抽帧/base/v070.jpg,时差不超过0.1秒
+阿克尚,base,v071,Spell3 For R -90,Spell3 For R -90,保留符号后唯一,Spell3_For_R_-90、Spell3_For_R_90,Spell3_For_R_-90,3.13,3.13333,0.00333,抽帧/base/v071.jpg,时差不超过0.1秒
+阿克尚,base,v073,Spell3 For R 180,Spell3 For R 180,保留符号后唯一,Spell3_For_R_-180、Spell3_For_R_180,Spell3_For_R_180,3.13,3.13333,0.00333,抽帧/base/v073.jpg,时差不超过0.1秒
+阿克尚,base,v074,Spell3 For R 90,Spell3 For R 90,保留符号后唯一,Spell3_For_R_-90、Spell3_For_R_90,Spell3_For_R_90,3.13,3.13333,0.00333,抽帧/base/v074.jpg,时差不超过0.1秒
+阿克尚,base,v084,Spell3 Swing R -180,Spell3 Swing R -180,保留符号后唯一,spell3_swing_r_180、Spell3_Swing_R_-180,Spell3_Swing_R_-180,0.03,0.03333,0.00333,抽帧/base/v084.jpg,时差不超过0.1秒
+阿克尚,base,v089,Spell3 Swing Shooting -180,Spell3 Swing Shooting -180,保留符号后唯一,Spell3_Swing_Shooting_180、Spell3_Swing_Shooting_-180,Spell3_Swing_Shooting_-180,0.37,0.36667,0.00333,抽帧/base/v089.jpg,时差不超过0.1秒
+阿克尚,base,v091,Spell3 Swing Shooting 180,Spell3 Swing Shooting 180,保留符号后唯一,Spell3_Swing_Shooting_180、Spell3_Swing_Shooting_-180,Spell3_Swing_Shooting_180,0.37,0.36667,0.00333,抽帧/base/v091.jpg,时差不超过0.1秒
+阿克尚,base,v101,Spell4 Cast Nomove -180,Spell4 Cast Nomove -180,保留符号后唯一,Spell4_Cast_Nomove_180、Spell4_Cast_Nomove_-180,Spell4_Cast_Nomove_-180,0.37,0.36667,0.00333,抽帧/base/v101.jpg,时差不超过0.1秒
+阿克尚,base,v103,Spell4 Cast Nomove 180,Spell4 Cast Nomove 180,保留符号后唯一,Spell4_Cast_Nomove_180、Spell4_Cast_Nomove_-180,Spell4_Cast_Nomove_180,0.37,0.36667,0.00333,抽帧/base/v103.jpg,时差不超过0.1秒
+阿克尚,base,v115,Spell4 Nomove -180,Spell4 Nomove -180,保留符号后唯一,Spell4_Nomove_-180、Spell4_Nomove_180,Spell4_Nomove_-180,3.13,3.13333,0.00333,抽帧/base/v115.jpg,时差不超过0.1秒
+阿克尚,base,v116,Spell4 Nomove -90,Spell4 Nomove -90,保留符号后唯一,Spell4_Nomove_90、Spell4_Nomove_-90,Spell4_Nomove_-90,3.13,3.13333,0.00333,抽帧/base/v116.jpg,时差不超过0.1秒
+阿克尚,base,v118,Spell4 Nomove 180,Spell4 Nomove 180,保留符号后唯一,Spell4_Nomove_-180、Spell4_Nomove_180,Spell4_Nomove_180,3.13,3.13333,0.00333,抽帧/base/v118.jpg,时差不超过0.1秒
+阿克尚,base,v119,Spell4 Nomove 90,Spell4 Nomove 90,保留符号后唯一,Spell4_Nomove_90、Spell4_Nomove_-90,Spell4_Nomove_90,3.13,3.13333,0.00333,抽帧/base/v119.jpg,时差不超过0.1秒
+卑尔维斯,base,v017,Attack Slow1 To Run 90,Attack Slow1 To Run 90,保留符号后唯一,Attack_Slow1_toRun_90、attack_slow1_torun-90,Attack_Slow1_toRun_90,0.67,0.66667,0.00333,抽帧/base/v017.jpg,时差不超过0.1秒
+卑尔维斯,base,v018,Attack Slow1 Torun-90,Attack Slow1 Torun-90,保留符号后唯一,Attack_Slow1_toRun_90、attack_slow1_torun-90,attack_slow1_torun-90,0.67,0.66667,0.00333,抽帧/base/v018.jpg,时差不超过0.1秒
+卑尔维斯,base,v021,Attack Slow2 To Run -90,Attack Slow2 To Run -90,保留符号后唯一,Attack_Slow2_toRun_90、Attack_Slow2_toRun_-90,Attack_Slow2_toRun_-90,0.67,0.66667,0.00333,抽帧/base/v021.jpg,时差不超过0.1秒
+卑尔维斯,base,v023,Attack Slow2 To Run 90,Attack Slow2 To Run 90,保留符号后唯一,Attack_Slow2_toRun_90、Attack_Slow2_toRun_-90,Attack_Slow2_toRun_90,0.67,0.66667,0.00333,抽帧/base/v023.jpg,时差不超过0.1秒
+卑尔维斯,base,v117,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_-180,1.47,1.46667,0.00333,抽帧/base/v117.jpg,时差不超过0.1秒
+卑尔维斯,base,v119,Spell2 180,Spell2 180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_180,1.47,1.46667,0.00333,抽帧/base/v119.jpg,时差不超过0.1秒
+卑尔维斯,base,v120,Spell2 Ult -180,Spell2 Ult -180,保留符号后唯一,spell2_ult_180、spell2_ult_-180,spell2_ult_-180,1.47,1.46667,0.00333,抽帧/base/v120.jpg,时差不超过0.1秒
+卑尔维斯,base,v122,Spell2 Ult 180,Spell2 Ult 180,保留符号后唯一,spell2_ult_180、spell2_ult_-180,spell2_ult_180,1.47,1.46667,0.00333,抽帧/base/v122.jpg,时差不超过0.1秒
+卑尔维斯,true,true.v017,Attack Slow1 To Run 90,Attack Slow1 To Run 90,保留符号后唯一,Attack_Slow1_toRun_90、attack_slow1_torun-90,Attack_Slow1_toRun_90,0.67,0.66667,0.00333,抽帧/true/v017.jpg,时差不超过0.1秒
+卑尔维斯,true,true.v018,Attack Slow1 Torun-90,Attack Slow1 Torun-90,保留符号后唯一,Attack_Slow1_toRun_90、attack_slow1_torun-90,attack_slow1_torun-90,0.67,0.66667,0.00333,抽帧/true/v018.jpg,时差不超过0.1秒
+卑尔维斯,true,true.v021,Attack Slow2 To Run -90,Attack Slow2 To Run -90,保留符号后唯一,Attack_Slow2_toRun_90、Attack_Slow2_toRun_-90,Attack_Slow2_toRun_-90,0.67,0.66667,0.00333,抽帧/true/v021.jpg,时差不超过0.1秒
+卑尔维斯,true,true.v023,Attack Slow2 To Run 90,Attack Slow2 To Run 90,保留符号后唯一,Attack_Slow2_toRun_90、Attack_Slow2_toRun_-90,Attack_Slow2_toRun_90,0.67,0.66667,0.00333,抽帧/true/v023.jpg,时差不超过0.1秒
+卑尔维斯,true,true.v117,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_-180,1.47,1.46667,0.00333,抽帧/true/v117.jpg,时差不超过0.1秒
+卑尔维斯,true,true.v119,Spell2 180,Spell2 180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_180,1.47,1.46667,0.00333,抽帧/true/v119.jpg,时差不超过0.1秒
+卑尔维斯,true,true.v120,Spell2 Ult -180,Spell2 Ult -180,保留符号后唯一,spell2_ult_180、spell2_ult_-180,spell2_ult_-180,1.47,1.46667,0.00333,抽帧/true/v120.jpg,时差不超过0.1秒
+卑尔维斯,true,true.v122,Spell2 Ult 180,Spell2 Ult 180,保留符号后唯一,spell2_ult_180、spell2_ult_-180,spell2_ult_180,1.47,1.46667,0.00333,抽帧/true/v122.jpg,时差不超过0.1秒
+布隆,base,v038,Spell3 Bash-45,Spell3 Bash-45,保留符号后唯一,Spell3_Bash45、Spell3_Bash-45,Spell3_Bash-45,1.33,1.33333,0.00333,抽帧/base/v038.jpg,时差不超过0.1秒
+布隆,base,v039,Spell3 Bash45,Spell3 Bash45,保留符号后唯一,Spell3_Bash45、Spell3_Bash-45,Spell3_Bash45,1.33,1.33333,0.00333,抽帧/base/v039.jpg,时差不超过0.1秒
+布隆,base,v040,Spell3 Idle-180,Spell3 Idle-180,保留符号后唯一,Spell3_Idle-180、Spell3_Idle180,Spell3_Idle-180,1.9,1.9,0.0,抽帧/base/v040.jpg,时差不超过0.1秒
+布隆,base,v041,Spell3 Idle-90,Spell3 Idle-90,保留符号后唯一,Spell3_Idle90、Spell3_Idle-90,Spell3_Idle-90,1.9,1.9,0.0,抽帧/base/v041.jpg,时差不超过0.1秒
+布隆,base,v043,Spell3 Idle180,Spell3 Idle180,保留符号后唯一,Spell3_Idle-180、Spell3_Idle180,Spell3_Idle180,1.9,1.9,0.0,抽帧/base/v043.jpg,时差不超过0.1秒
+布隆,base,v044,Spell3 Idle90,Spell3 Idle90,保留符号后唯一,Spell3_Idle90、Spell3_Idle-90,Spell3_Idle90,1.9,1.9,0.0,抽帧/base/v044.jpg,时差不超过0.1秒
+布隆,base,v050,Spell3 Punch-135,Spell3 Punch-135,保留符号后唯一,Spell3_Punch135、Spell3_Punch-135,Spell3_Punch-135,1.33,1.33333,0.00333,抽帧/base/v050.jpg,时差不超过0.1秒
+布隆,base,v051,Spell3 Punch-179,Spell3 Punch-179,保留符号后唯一,Spell3_Punch179、Spell3_Punch-179,Spell3_Punch-179,1.33,1.33333,0.00333,抽帧/base/v051.jpg,时差不超过0.1秒
+布隆,base,v052,Spell3 Punch-45,Spell3 Punch-45,保留符号后唯一,Spell3_Punch45、Spell3_Punch-45,Spell3_Punch-45,1.33,1.33333,0.00333,抽帧/base/v052.jpg,时差不超过0.1秒
+布隆,base,v054,Spell3 Punch0-179,Spell3 Punch0-179,保留符号后唯一,Spell3_Punch0-179、Spell3_Punch0179,Spell3_Punch0-179,1.33,1.33333,0.00333,抽帧/base/v054.jpg,时差不超过0.1秒
+布隆,base,v055,Spell3 Punch0-45,Spell3 Punch0-45,保留符号后唯一,Spell3_Punch045、Spell3_Punch0-45,Spell3_Punch0-45,1.33,1.33333,0.00333,抽帧/base/v055.jpg,时差不超过0.1秒
+布隆,base,v056,Spell3 Punch0179,Spell3 Punch0179,保留符号后唯一,Spell3_Punch0-179、Spell3_Punch0179,Spell3_Punch0179,1.33,1.33333,0.00333,抽帧/base/v056.jpg,时差不超过0.1秒
+布隆,base,v057,Spell3 Punch045,Spell3 Punch045,保留符号后唯一,Spell3_Punch045、Spell3_Punch0-45,Spell3_Punch045,1.33,1.33333,0.00333,抽帧/base/v057.jpg,时差不超过0.1秒
+布隆,base,v058,Spell3 Punch135,Spell3 Punch135,保留符号后唯一,Spell3_Punch135、Spell3_Punch-135,Spell3_Punch135,1.33,1.33333,0.00333,抽帧/base/v058.jpg,时差不超过0.1秒
+布隆,base,v059,Spell3 Punch179,Spell3 Punch179,保留符号后唯一,Spell3_Punch179、Spell3_Punch-179,Spell3_Punch179,1.33,1.33333,0.00333,抽帧/base/v059.jpg,时差不超过0.1秒
+布隆,base,v060,Spell3 Punch45,Spell3 Punch45,保留符号后唯一,Spell3_Punch45、Spell3_Punch-45,Spell3_Punch45,1.33,1.33333,0.00333,抽帧/base/v060.jpg,时差不超过0.1秒
+布隆,base,v065,Spell3 Run-179,Spell3 Run-179,保留符号后唯一,Spell3_Run179、Spell3_Run-179,Spell3_Run-179,0.9,0.9,0.0,抽帧/base/v065.jpg,时差不超过0.1秒
+布隆,base,v066,Spell3 Run-90,Spell3 Run-90,保留符号后唯一,Spell3_Run90、Spell3_Run-90,Spell3_Run-90,0.9,0.9,0.0,抽帧/base/v066.jpg,时差不超过0.1秒
+布隆,base,v068,Spell3 Run179,Spell3 Run179,保留符号后唯一,Spell3_Run179、Spell3_Run-179,Spell3_Run179,0.9,0.9,0.0,抽帧/base/v068.jpg,时差不超过0.1秒
+布隆,base,v069,Spell3 Run90,Spell3 Run90,保留符号后唯一,Spell3_Run90、Spell3_Run-90,Spell3_Run90,0.9,0.9,0.0,抽帧/base/v069.jpg,时差不超过0.1秒
+泽丽,base,v004,Attack1 Torun -90,Attack1 Torun -90,保留符号后唯一,attack1_torun_-90、attack1_torun_90,attack1_torun_-90,0.67,0.66667,0.00333,抽帧/base/v004.jpg,时差不超过0.1秒
+泽丽,base,v006,Attack1 Torun 90,Attack1 Torun 90,保留符号后唯一,attack1_torun_-90、attack1_torun_90,attack1_torun_90,0.67,0.66667,0.00333,抽帧/base/v006.jpg,时差不超过0.1秒
+泽丽,base,v007,Attack1 Ult Torun -90,Attack1 Ult Torun -90,保留符号后唯一,attack1_ult_torun_90、attack1_ult_torun_-90,attack1_ult_torun_-90,0.67,0.66667,0.00333,抽帧/base/v007.jpg,时差不超过0.1秒
+泽丽,base,v009,Attack1 Ult Torun 90,Attack1 Ult Torun 90,保留符号后唯一,attack1_ult_torun_90、attack1_ult_torun_-90,attack1_ult_torun_90,0.67,0.66667,0.00333,抽帧/base/v009.jpg,时差不超过0.1秒
+泽丽,base,v053,Spell1 Torun -90,Spell1 Torun -90,保留符号后唯一,Spell1_Torun_90、Spell1_Torun_-90,Spell1_Torun_-90,0.47,0.46667,0.00333,抽帧/base/v053.jpg,时差不超过0.1秒
+泽丽,base,v054,Spell1 Torun 90,Spell1 Torun 90,保留符号后唯一,Spell1_Torun_90、Spell1_Torun_-90,Spell1_Torun_90,0.47,0.46667,0.00333,抽帧/base/v054.jpg,时差不超过0.1秒
+泽丽,base,v057,Spell1 Ult Torun -90,Spell1 Ult Torun -90,保留符号后唯一,spell1_ult_torun_90、spell1_ult_torun_-90,spell1_ult_torun_-90,1.0,1.0,0.0,抽帧/base/v057.jpg,时差不超过0.1秒
+泽丽,base,v059,Spell1 Ult Torun 90,Spell1 Ult Torun 90,保留符号后唯一,spell1_ult_torun_90、spell1_ult_torun_-90,spell1_ult_torun_90,1.0,1.0,0.0,抽帧/base/v059.jpg,时差不超过0.1秒
+佛耶戈,base,v049,Spell1 Torun -180,Spell1 Torun -180,保留符号后唯一,Spell1_Torun_180、Spell1_Torun_-180,Spell1_Torun_-180,0.93,0.93333,0.00333,抽帧/base/v049.jpg,时差不超过0.1秒
+佛耶戈,base,v050,Spell1 Torun -90,Spell1 Torun -90,保留符号后唯一,Spell1_Torun_90、Spell1_Torun_-90,Spell1_Torun_-90,0.93,0.93333,0.00333,抽帧/base/v050.jpg,时差不超过0.1秒
+佛耶戈,base,v051,Spell1 Torun 180,Spell1 Torun 180,保留符号后唯一,Spell1_Torun_180、Spell1_Torun_-180,Spell1_Torun_180,0.93,0.93333,0.00333,抽帧/base/v051.jpg,时差不超过0.1秒
+佛耶戈,base,v052,Spell1 Torun 90,Spell1 Torun 90,保留符号后唯一,Spell1_Torun_90、Spell1_Torun_-90,Spell1_Torun_90,0.93,0.93333,0.00333,抽帧/base/v052.jpg,时差不超过0.1秒
+佛耶戈,base,v053,Spell1 Towalk -180,Spell1 Towalk -180,保留符号后唯一,Spell1_Towalk_180、Spell1_Towalk_-180,Spell1_Towalk_-180,0.93,0.93333,0.00333,抽帧/base/v053.jpg,时差不超过0.1秒
+佛耶戈,base,v054,Spell1 Towalk -90,Spell1 Towalk -90,保留符号后唯一,Spell1_Towalk_-90、Spell1_Towalk_90,Spell1_Towalk_-90,0.93,0.93333,0.00333,抽帧/base/v054.jpg,时差不超过0.1秒
+佛耶戈,base,v056,Spell1 Towalk 180,Spell1 Towalk 180,保留符号后唯一,Spell1_Towalk_180、Spell1_Towalk_-180,Spell1_Towalk_180,0.93,0.93333,0.00333,抽帧/base/v056.jpg,时差不超过0.1秒
+佛耶戈,base,v057,Spell1 Towalk 90,Spell1 Towalk 90,保留符号后唯一,Spell1_Towalk_-90、Spell1_Towalk_90,Spell1_Towalk_90,0.93,0.93333,0.00333,抽帧/base/v057.jpg,时差不超过0.1秒
+佛耶戈,base,v068,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_-180、Spell3_180,Spell3_-180,0.6,0.6,0.0,抽帧/base/v068.jpg,时差不超过0.1秒
+佛耶戈,base,v069,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_-90,0.6,0.6,0.0,抽帧/base/v069.jpg,时差不超过0.1秒
+佛耶戈,base,v071,Spell3 180,Spell3 180,保留符号后唯一,Spell3_-180、Spell3_180,Spell3_180,0.6,0.6,0.0,抽帧/base/v071.jpg,时差不超过0.1秒
+佛耶戈,base,v072,Spell3 90,Spell3 90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_90,0.6,0.6,0.0,抽帧/base/v072.jpg,时差不超过0.1秒
+赛娜,base,v006,Attack1 -90,Attack1 -90,保留符号后唯一,Attack1_-90、Attack1_90,Attack1_-90,3.3,3.3,0.0,抽帧/base/v006.jpg,时差不超过0.1秒
+赛娜,base,v008,Attack1 90,Attack1 90,保留符号后唯一,Attack1_-90、Attack1_90,Attack1_90,6.63,6.63333,0.00333,抽帧/base/v008.jpg,时差不超过0.1秒
+赛娜,base,v010,Attack2 -90,Attack2 -90,保留符号后唯一,Attack2_90、Attack2_-90,Attack2_-90,3.3,3.3,0.0,抽帧/base/v010.jpg,时差不超过0.1秒
+赛娜,base,v012,Attack2 90,Attack2 90,保留符号后唯一,Attack2_90、Attack2_-90,Attack2_90,3.3,3.3,0.0,抽帧/base/v012.jpg,时差不超过0.1秒
+赛娜,base,v014,Attack3 -90,Attack3 -90,保留符号后唯一,Attack3_90、Attack3_-90,Attack3_-90,3.3,3.3,0.0,抽帧/base/v014.jpg,时差不超过0.1秒
+赛娜,base,v016,Attack3 90,Attack3 90,保留符号后唯一,Attack3_90、Attack3_-90,Attack3_90,3.3,3.3,0.0,抽帧/base/v016.jpg,时差不超过0.1秒
+赛娜,base,v018,Attacks To Run -90,Attacks To Run -90,保留符号后唯一,Attacks_toRun_90、Attacks_toRun_-90,Attacks_toRun_-90,1.0,1.0,0.0,抽帧/base/v018.jpg,时差不超过0.1秒
+赛娜,base,v020,Attacks To Run 90,Attacks To Run 90,保留符号后唯一,Attacks_toRun_90、Attacks_toRun_-90,Attacks_toRun_90,1.0,1.0,0.0,抽帧/base/v020.jpg,时差不超过0.1秒
+赛娜,base,v024,Crit -90,Crit -90,保留符号后唯一,Crit_90、Crit_-90,Crit_-90,3.3,3.3,0.0,抽帧/base/v024.jpg,时差不超过0.1秒
+赛娜,base,v026,Crit 90,Crit 90,保留符号后唯一,Crit_90、Crit_-90,Crit_90,3.3,3.3,0.0,抽帧/base/v026.jpg,时差不超过0.1秒
+赛娜,base,v067,Spell2 To Run -180,Spell2 To Run -180,保留符号后唯一,Spell2_To_Run_-180、Spell2_To_Run_180,Spell2_To_Run_-180,1.0,1.0,0.0,抽帧/base/v067.jpg,时差不超过0.1秒
+赛娜,base,v068,Spell2 To Run -90,Spell2 To Run -90,保留符号后唯一,Spell2_To_Run_90、Spell2_To_Run_-90,Spell2_To_Run_-90,1.03,1.03333,0.00333,抽帧/base/v068.jpg,时差不超过0.1秒
+赛娜,base,v070,Spell2 To Run 180,Spell2 To Run 180,保留符号后唯一,Spell2_To_Run_-180、Spell2_To_Run_180,Spell2_To_Run_180,1.03,1.03333,0.00333,抽帧/base/v070.jpg,时差不超过0.1秒
+赛娜,base,v071,Spell2 To Run 90,Spell2 To Run 90,保留符号后唯一,Spell2_To_Run_90、Spell2_To_Run_-90,Spell2_To_Run_90,1.03,1.03333,0.00333,抽帧/base/v071.jpg,时差不超过0.1秒
+卢锡安,base,v030,Passive -180,Passive -180,保留符号后唯一,Passive_180、Passive_-180,Passive_-180,1.53,1.53333,0.00333,抽帧/base/v030.jpg,时差不超过0.1秒
+卢锡安,base,v031,Passive -90,Passive -90,保留符号后唯一,Passive_90、Passive_-90,Passive_-90,1.53,1.53333,0.00333,抽帧/base/v031.jpg,时差不超过0.1秒
+卢锡安,base,v033,Passive 180,Passive 180,保留符号后唯一,Passive_180、Passive_-180,Passive_180,1.53,1.53333,0.00333,抽帧/base/v033.jpg,时差不超过0.1秒
+卢锡安,base,v034,Passive 90,Passive 90,保留符号后唯一,Passive_90、Passive_-90,Passive_90,1.53,1.53333,0.00333,抽帧/base/v034.jpg,时差不超过0.1秒
+卢锡安,base,v052,Spell2 -180,Spell2 -180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_-180,1.2,1.2,0.0,抽帧/base/v052.jpg,时差不超过0.1秒
+卢锡安,base,v053,Spell2 -90,Spell2 -90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_-90,1.2,1.2,0.0,抽帧/base/v053.jpg,时差不超过0.1秒
+卢锡安,base,v055,Spell2 180,Spell2 180,保留符号后唯一,Spell2_180、Spell2_-180,Spell2_180,1.2,1.2,0.0,抽帧/base/v055.jpg,时差不超过0.1秒
+卢锡安,base,v056,Spell2 90,Spell2 90,保留符号后唯一,Spell2_90、Spell2_-90,Spell2_90,1.2,1.2,0.0,抽帧/base/v056.jpg,时差不超过0.1秒
+卢锡安,base,v059,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_-180,0.97,0.96667,0.00333,抽帧/base/v059.jpg,时差不超过0.1秒
+卢锡安,base,v060,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_-90,0.97,0.96667,0.00333,抽帧/base/v060.jpg,时差不超过0.1秒
+卢锡安,base,v062,Spell3 180,Spell3 180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_180,0.97,0.96667,0.00333,抽帧/base/v062.jpg,时差不超过0.1秒
+卢锡安,base,v063,Spell3 90,Spell3 90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_90,0.97,0.96667,0.00333,抽帧/base/v063.jpg,时差不超过0.1秒
+卢锡安,base,v065,Spell4 -180,Spell4 -180,保留符号后唯一,Spell4_180、Spell4_-180,Spell4_-180,0.93,0.93333,0.00333,抽帧/base/v065.jpg,时差不超过0.1秒
+卢锡安,base,v066,Spell4 -90,Spell4 -90,保留符号后唯一,Spell4_90、Spell4_-90,Spell4_-90,0.93,0.93333,0.00333,抽帧/base/v066.jpg,时差不超过0.1秒
+卢锡安,base,v068,Spell4 180,Spell4 180,保留符号后唯一,Spell4_180、Spell4_-180,Spell4_180,0.93,0.93333,0.00333,抽帧/base/v068.jpg,时差不超过0.1秒
+卢锡安,base,v069,Spell4 90,Spell4 90,保留符号后唯一,Spell4_90、Spell4_-90,Spell4_90,0.93,0.93333,0.00333,抽帧/base/v069.jpg,时差不超过0.1秒
+卢锡安,base,v070,Spell4 Arms,Spell4 90,保留符号后唯一,Spell4_90、Spell4_-90,Spell4_90,0.93,0.93333,0.00333,抽帧/base/v070.jpg,时差不超过0.1秒
+卢锡安,base,v071,Spell4 Arms Idle,Spell4 90,保留符号后唯一,Spell4_90、Spell4_-90,Spell4_90,0.93,0.93333,0.00333,抽帧/base/v071.jpg,时差不超过0.1秒
+卢锡安,base,v073,Spell4 Idle -180,Spell4 Idle -180,保留符号后唯一,Spell4_Idle_180、Spell4_Idle_-180,Spell4_Idle_-180,1.97,1.96667,0.00333,抽帧/base/v073.jpg,时差不超过0.1秒
+卢锡安,base,v074,Spell4 Idle -90,Spell4 Idle -90,保留符号后唯一,Spell4_Idle_90、Spell4_Idle_-90,Spell4_Idle_-90,1.97,1.96667,0.00333,抽帧/base/v074.jpg,时差不超过0.1秒
+卢锡安,base,v076,Spell4 Idle 180,Spell4 Idle 180,保留符号后唯一,Spell4_Idle_180、Spell4_Idle_-180,Spell4_Idle_180,2.0,2.0,0.0,抽帧/base/v076.jpg,时差不超过0.1秒
+卢锡安,base,v077,Spell4 Idle 90,Spell4 Idle 90,保留符号后唯一,Spell4_Idle_90、Spell4_Idle_-90,Spell4_Idle_90,1.97,1.96667,0.00333,抽帧/base/v077.jpg,时差不超过0.1秒
+艾克,base,v042,Spell1 To Run -90,Spell1 To Run -90,保留符号后唯一,Spell1_to_Run_90、Spell1_To_Run_-90,Spell1_To_Run_-90,1.07,1.06667,0.00333,抽帧/base/v042.jpg,时差不超过0.1秒
+艾克,base,v043,Spell1 To Run 90,Spell1 To Run 90,保留符号后唯一,Spell1_to_Run_90、Spell1_To_Run_-90,Spell1_to_Run_90,1.07,1.06667,0.00333,抽帧/base/v043.jpg,时差不超过0.1秒
+莎弥拉,base,v097,Spell2 -90,Spell2 -90,保留符号后唯一,spell2_90、spell2_-90,spell2_-90,1.03,1.03333,0.00333,抽帧/base/v097.jpg,时差不超过0.1秒
+莎弥拉,base,v102,Spell2 90,Spell2 90,保留符号后唯一,spell2_90、spell2_-90,spell2_90,1.03,1.03333,0.00333,抽帧/base/v102.jpg,时差不超过0.1秒
+锤石,base,v004,Attack1 Long P-180,Attack1 Long P-180,保留符号后唯一,Attack1_Long_P180、Attack1_Long_P-180,Attack1_Long_P-180,1.8,1.8,0.0,抽帧/base/v004.jpg,时差不超过0.1秒
+锤石,base,v005,Attack1 Long P-90,Attack1 Long P-90,保留符号后唯一,Attack1_Long_P90、Attack1_Long_P-90,Attack1_Long_P-90,1.8,1.8,0.0,抽帧/base/v005.jpg,时差不超过0.1秒
+锤石,base,v007,Attack1 Long P180,Attack1 Long P180,保留符号后唯一,Attack1_Long_P180、Attack1_Long_P-180,Attack1_Long_P180,1.8,1.8,0.0,抽帧/base/v007.jpg,时差不超过0.1秒
+锤石,base,v008,Attack1 Long P90,Attack1 Long P90,保留符号后唯一,Attack1_Long_P90、Attack1_Long_P-90,Attack1_Long_P90,1.8,1.8,0.0,抽帧/base/v008.jpg,时差不超过0.1秒
+卡莉丝塔,base,v002,Attack1 -180,Attack1 -180,保留符号后唯一,Attack1_180、Attack1_-180,Attack1_-180,2.0,2.0,0.0,抽帧/base/v002.jpg,时差不超过0.1秒
+卡莉丝塔,base,v003,Attack1 -90,Attack1 -90,保留符号后唯一,Attack1_90、Attack1_-90,Attack1_-90,2.0,2.0,0.0,抽帧/base/v003.jpg,时差不超过0.1秒
+卡莉丝塔,base,v005,Attack1 180,Attack1 180,保留符号后唯一,Attack1_180、Attack1_-180,Attack1_180,2.0,2.0,0.0,抽帧/base/v005.jpg,时差不超过0.1秒
+卡莉丝塔,base,v006,Attack1 90,Attack1 90,保留符号后唯一,Attack1_90、Attack1_-90,Attack1_90,2.0,2.0,0.0,抽帧/base/v006.jpg,时差不超过0.1秒
+卡莉丝塔,base,v008,Attack1 Dash -180,Attack1 Dash -180,保留符号后唯一,Attack1_Dash_180、Attack1_Dash_-180,Attack1_Dash_-180,0.33,0.33333,0.00333,抽帧/base/v008.jpg,时差不超过0.1秒
+卡莉丝塔,base,v009,Attack1 Dash -90,Attack1 Dash -90,保留符号后唯一,Attack1_Dash_90、Attack1_Dash_-90,Attack1_Dash_-90,0.33,0.33333,0.00333,抽帧/base/v009.jpg,时差不超过0.1秒
+卡莉丝塔,base,v011,Attack1 Dash 180,Attack1 Dash 180,保留符号后唯一,Attack1_Dash_180、Attack1_Dash_-180,Attack1_Dash_180,0.33,0.33333,0.00333,抽帧/base/v011.jpg,时差不超过0.1秒
+卡莉丝塔,base,v012,Attack1 Dash 90,Attack1 Dash 90,保留符号后唯一,Attack1_Dash_90、Attack1_Dash_-90,Attack1_Dash_90,0.33,0.33333,0.00333,抽帧/base/v012.jpg,时差不超过0.1秒
+卡莉丝塔,base,v014,Attack1 Dash2Idle -180,Attack1 Dash2Idle -180,保留符号后唯一,Attack1_Dash2Idle_180、Attack1_Dash2Idle_-180,Attack1_Dash2Idle_-180,6.13,6.13333,0.00333,抽帧/base/v014.jpg,时差不超过0.1秒
+卡莉丝塔,base,v015,Attack1 Dash2Idle -90,Attack1 Dash2Idle -90,保留符号后唯一,Attack1_Dash2Idle_90、Attack1_Dash2Idle_-90,Attack1_Dash2Idle_-90,6.2,6.2,0.0,抽帧/base/v015.jpg,时差不超过0.1秒
+卡莉丝塔,base,v017,Attack1 Dash2Idle 180,Attack1 Dash2Idle 180,保留符号后唯一,Attack1_Dash2Idle_180、Attack1_Dash2Idle_-180,Attack1_Dash2Idle_180,6.13,6.13333,0.00333,抽帧/base/v017.jpg,时差不超过0.1秒
+卡莉丝塔,base,v018,Attack1 Dash2Idle 90,Attack1 Dash2Idle 90,保留符号后唯一,Attack1_Dash2Idle_90、Attack1_Dash2Idle_-90,Attack1_Dash2Idle_90,6.27,6.26667,0.00333,抽帧/base/v018.jpg,时差不超过0.1秒
+卡莉丝塔,base,v019,Attack1 Dash2Run -180,Attack1 Dash2Run -180,保留符号后唯一,Attack1_Dash2Run_180、Attack1_Dash2Run_-180,Attack1_Dash2Run_-180,0.4,0.4,0.0,抽帧/base/v019.jpg,时差不超过0.1秒
+卡莉丝塔,base,v020,Attack1 Dash2Run -90,Attack1 Dash2Run -90,保留符号后唯一,Attack1_Dash2Run_90、Attack1_Dash2Run_-90,Attack1_Dash2Run_-90,0.4,0.4,0.0,抽帧/base/v020.jpg,时差不超过0.1秒
+卡莉丝塔,base,v022,Attack1 Dash2Run 180,Attack1 Dash2Run 180,保留符号后唯一,Attack1_Dash2Run_180、Attack1_Dash2Run_-180,Attack1_Dash2Run_180,0.4,0.4,0.0,抽帧/base/v022.jpg,时差不超过0.1秒
+卡莉丝塔,base,v023,Attack1 Dash2Run 90,Attack1 Dash2Run 90,保留符号后唯一,Attack1_Dash2Run_90、Attack1_Dash2Run_-90,Attack1_Dash2Run_90,0.4,0.4,0.0,抽帧/base/v023.jpg,时差不超过0.1秒
+卡莉丝塔,base,v063,Spell1 Dash -180,Spell1 Dash -180,保留符号后唯一,Spell1_Dash_180、Spell1_Dash_-180,Spell1_Dash_-180,0.63,0.63333,0.00333,抽帧/base/v063.jpg,时差不超过0.1秒
+卡莉丝塔,base,v064,Spell1 Dash -90,Spell1 Dash -90,保留符号后唯一,Spell1_Dash_90、Spell1_Dash_-90,Spell1_Dash_-90,0.63,0.63333,0.00333,抽帧/base/v064.jpg,时差不超过0.1秒
+卡莉丝塔,base,v066,Spell1 Dash 180,Spell1 Dash 180,保留符号后唯一,Spell1_Dash_180、Spell1_Dash_-180,Spell1_Dash_180,0.63,0.63333,0.00333,抽帧/base/v066.jpg,时差不超过0.1秒
+卡莉丝塔,base,v067,Spell1 Dash 90,Spell1 Dash 90,保留符号后唯一,Spell1_Dash_90、Spell1_Dash_-90,Spell1_Dash_90,0.63,0.63333,0.00333,抽帧/base/v067.jpg,时差不超过0.1秒
+妮蔻,base,v017,JG Run -160,JG Run -160,保留符号后唯一,JG_Run_160、JG_Run_-160,JG_Run_-160,2.7,2.7,0.0,抽帧/base/v017.jpg,时差不超过0.1秒
+妮蔻,base,v018,JG Run -180,JG Run -180,保留符号后唯一,JG_Run_180、JG_Run_-180,JG_Run_-180,2.7,2.7,0.0,抽帧/base/v018.jpg,时差不超过0.1秒
+妮蔻,base,v019,JG Run -90,JG Run -90,保留符号后唯一,JG_Run_90、JG_Run_-90,JG_Run_-90,2.7,2.7,0.0,抽帧/base/v019.jpg,时差不超过0.1秒
+妮蔻,base,v021,JG Run 160,JG Run 160,保留符号后唯一,JG_Run_160、JG_Run_-160,JG_Run_160,2.7,2.7,0.0,抽帧/base/v021.jpg,时差不超过0.1秒
+妮蔻,base,v022,JG Run 180,JG Run 180,保留符号后唯一,JG_Run_180、JG_Run_-180,JG_Run_180,2.7,2.7,0.0,抽帧/base/v022.jpg,时差不超过0.1秒
+妮蔻,base,v023,JG Run 90,JG Run 90,保留符号后唯一,JG_Run_90、JG_Run_-90,JG_Run_90,2.7,2.7,0.0,抽帧/base/v023.jpg,时差不超过0.1秒
+妮蔻,base,v045,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_-180,0.8,0.8,0.0,抽帧/base/v045.jpg,时差不超过0.1秒
+妮蔻,base,v046,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_-90,0.8,0.8,0.0,抽帧/base/v046.jpg,时差不超过0.1秒
+妮蔻,base,v048,Spell3 180,Spell3 180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_180,0.8,0.8,0.0,抽帧/base/v048.jpg,时差不超过0.1秒
+妮蔻,base,v049,Spell3 90,Spell3 90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_90,0.8,0.8,0.0,抽帧/base/v049.jpg,时差不超过0.1秒
+厄斐琉斯,base,v021,A Spell1 Attack1 -90,A Spell1 Attack1 -90,保留符号后唯一,A_Spell1_Attack1_90、A_Spell1_Attack1_-90,A_Spell1_Attack1_-90,0.28,0.275,0.005,抽帧/base/v021.jpg,时差不超过0.1秒
+厄斐琉斯,base,v024,A Spell1 Attack1 90,A Spell1 Attack1 90,保留符号后唯一,A_Spell1_Attack1_90、A_Spell1_Attack1_-90,A_Spell1_Attack1_90,0.28,0.275,0.005,抽帧/base/v024.jpg,时差不超过0.1秒
+厄斐琉斯,base,v025,A Spell1 Attack1 Fast -179,A Spell1 Attack1 Fast -179,保留符号后唯一,A_Spell1_Attack1_fast_-179、A_Spell1_Attack1_fast_179,A_Spell1_Attack1_fast_-179,0.37,0.36667,0.00333,抽帧/base/v025.jpg,时差不超过0.1秒
+厄斐琉斯,base,v026,A Spell1 Attack1 Fast -90,A Spell1 Attack1 Fast -90,保留符号后唯一,A_Spell1_Attack1_fast_-90、A_Spell1_Attack1_fast_90,A_Spell1_Attack1_fast_-90,0.37,0.36667,0.00333,抽帧/base/v026.jpg,时差不超过0.1秒
+厄斐琉斯,base,v028,A Spell1 Attack1 Fast 179,A Spell1 Attack1 Fast 179,保留符号后唯一,A_Spell1_Attack1_fast_-179、A_Spell1_Attack1_fast_179,A_Spell1_Attack1_fast_179,0.37,0.36667,0.00333,抽帧/base/v028.jpg,时差不超过0.1秒
+厄斐琉斯,base,v029,A Spell1 Attack1 Fast 90,A Spell1 Attack1 Fast 90,保留符号后唯一,A_Spell1_Attack1_fast_-90、A_Spell1_Attack1_fast_90,A_Spell1_Attack1_fast_90,0.37,0.36667,0.00333,抽帧/base/v029.jpg,时差不超过0.1秒
+厄斐琉斯,base,v030,A Spell1 Attack1 Nomove -180,A Spell1 Attack1 Nomove -180,保留符号后唯一,A_Spell1_Attack1_nomove_-180、A_Spell1_Attack1_nomove_180,A_Spell1_Attack1_nomove_-180,0.28,0.275,0.005,抽帧/base/v030.jpg,时差不超过0.1秒
+厄斐琉斯,base,v031,A Spell1 Attack1 Nomove -90,A Spell1 Attack1 Nomove -90,保留符号后唯一,A_Spell1_Attack1_nomove_-90、A_Spell1_Attack1_nomove_90,A_Spell1_Attack1_nomove_-90,0.28,0.275,0.005,抽帧/base/v031.jpg,时差不超过0.1秒
+厄斐琉斯,base,v033,A Spell1 Attack1 Nomove 180,A Spell1 Attack1 Nomove 180,保留符号后唯一,A_Spell1_Attack1_nomove_-180、A_Spell1_Attack1_nomove_180,A_Spell1_Attack1_nomove_180,0.28,0.275,0.005,抽帧/base/v033.jpg,时差不超过0.1秒
+厄斐琉斯,base,v034,A Spell1 Attack1 Nomove 90,A Spell1 Attack1 Nomove 90,保留符号后唯一,A_Spell1_Attack1_nomove_-90、A_Spell1_Attack1_nomove_90,A_Spell1_Attack1_nomove_90,0.28,0.275,0.005,抽帧/base/v034.jpg,时差不超过0.1秒
+厄斐琉斯,base,v035,A Spell1 Attack2 -90,A Spell1 Attack2 -90,保留符号后唯一,A_Spell1_Attack2_90、A_Spell1_Attack2_-90,A_Spell1_Attack2_-90,0.28,0.275,0.005,抽帧/base/v035.jpg,时差不超过0.1秒
+厄斐琉斯,base,v038,A Spell1 Attack2 90,A Spell1 Attack2 90,保留符号后唯一,A_Spell1_Attack2_90、A_Spell1_Attack2_-90,A_Spell1_Attack2_90,0.28,0.275,0.005,抽帧/base/v038.jpg,时差不超过0.1秒
+厄斐琉斯,base,v039,A Spell1 Attack2 Fast -179,A Spell1 Attack2 Fast -179,保留符号后唯一,A_Spell1_Attack2_fast_-179、A_Spell1_Attack2_fast_179,A_Spell1_Attack2_fast_-179,0.4,0.4,0.0,抽帧/base/v039.jpg,时差不超过0.1秒
+厄斐琉斯,base,v040,A Spell1 Attack2 Fast -90,A Spell1 Attack2 Fast -90,保留符号后唯一,A_Spell1_Attack2_fast_90、A_Spell1_Attack2_fast_-90,A_Spell1_Attack2_fast_-90,0.4,0.4,0.0,抽帧/base/v040.jpg,时差不超过0.1秒
+厄斐琉斯,base,v042,A Spell1 Attack2 Fast 179,A Spell1 Attack2 Fast 179,保留符号后唯一,A_Spell1_Attack2_fast_-179、A_Spell1_Attack2_fast_179,A_Spell1_Attack2_fast_179,0.4,0.4,0.0,抽帧/base/v042.jpg,时差不超过0.1秒
+厄斐琉斯,base,v043,A Spell1 Attack2 Fast 90,A Spell1 Attack2 Fast 90,保留符号后唯一,A_Spell1_Attack2_fast_90、A_Spell1_Attack2_fast_-90,A_Spell1_Attack2_fast_90,0.4,0.4,0.0,抽帧/base/v043.jpg,时差不超过0.1秒
+厄斐琉斯,base,v044,A Spell1 Attack2 Nomove -180,A Spell1 Attack2 Nomove -180,保留符号后唯一,A_Spell1_Attack2_nomove_-180、A_Spell1_Attack2_nomove_180,A_Spell1_Attack2_nomove_-180,0.28,0.275,0.005,抽帧/base/v044.jpg,时差不超过0.1秒
+厄斐琉斯,base,v045,A Spell1 Attack2 Nomove -90,A Spell1 Attack2 Nomove -90,保留符号后唯一,A_Spell1_Attack2_nomove_-90、A_Spell1_Attack2_nomove_90,A_Spell1_Attack2_nomove_-90,0.28,0.275,0.005,抽帧/base/v045.jpg,时差不超过0.1秒
+厄斐琉斯,base,v047,A Spell1 Attack2 Nomove 180,A Spell1 Attack2 Nomove 180,保留符号后唯一,A_Spell1_Attack2_nomove_-180、A_Spell1_Attack2_nomove_180,A_Spell1_Attack2_nomove_180,0.28,0.275,0.005,抽帧/base/v047.jpg,时差不超过0.1秒
+厄斐琉斯,base,v048,A Spell1 Attack2 Nomove 90,A Spell1 Attack2 Nomove 90,保留符号后唯一,A_Spell1_Attack2_nomove_-90、A_Spell1_Attack2_nomove_90,A_Spell1_Attack2_nomove_90,0.28,0.275,0.005,抽帧/base/v048.jpg,时差不超过0.1秒
+厄斐琉斯,base,v061,B Attack To Run3 -135,B Attack To Run3 -135,保留符号后唯一,B_Attack_to_Run3_135、B_Attack_to_Run3_-135,B_Attack_to_Run3_-135,1.07,1.06667,0.00333,抽帧/base/v061.jpg,时差不超过0.1秒
+厄斐琉斯,base,v062,B Attack To Run3 -180,B Attack To Run3 -180,保留符号后唯一,B_Attack_to_Run3_-180、B_Attack_to_Run3_180,B_Attack_to_Run3_-180,1.07,1.06667,0.00333,抽帧/base/v062.jpg,时差不超过0.1秒
+厄斐琉斯,base,v063,B Attack To Run3 -45,B Attack To Run3 -45,保留符号后唯一,B_Attack_to_Run3_45、B_Attack_to_Run3_-45,B_Attack_to_Run3_-45,1.07,1.06667,0.00333,抽帧/base/v063.jpg,时差不超过0.1秒
+厄斐琉斯,base,v064,B Attack To Run3 -90,B Attack To Run3 -90,保留符号后唯一,B_Attack_to_Run3_-90、B_Attack_to_Run3_90,B_Attack_to_Run3_-90,1.07,1.06667,0.00333,抽帧/base/v064.jpg,时差不超过0.1秒
+厄斐琉斯,base,v066,B Attack To Run3 135,B Attack To Run3 135,保留符号后唯一,B_Attack_to_Run3_135、B_Attack_to_Run3_-135,B_Attack_to_Run3_135,1.07,1.06667,0.00333,抽帧/base/v066.jpg,时差不超过0.1秒
+厄斐琉斯,base,v067,B Attack To Run3 180,B Attack To Run3 180,保留符号后唯一,B_Attack_to_Run3_-180、B_Attack_to_Run3_180,B_Attack_to_Run3_180,1.07,1.06667,0.00333,抽帧/base/v067.jpg,时差不超过0.1秒
+厄斐琉斯,base,v068,B Attack To Run3 45,B Attack To Run3 45,保留符号后唯一,B_Attack_to_Run3_45、B_Attack_to_Run3_-45,B_Attack_to_Run3_45,1.07,1.06667,0.00333,抽帧/base/v068.jpg,时差不超过0.1秒
+厄斐琉斯,base,v069,B Attack To Run3 90,B Attack To Run3 90,保留符号后唯一,B_Attack_to_Run3_-90、B_Attack_to_Run3_90,B_Attack_to_Run3_90,1.07,1.06667,0.00333,抽帧/base/v069.jpg,时差不超过0.1秒
+厄斐琉斯,base,v084,B Spell1 To Run -90,B Spell1 To Run -90,保留符号后唯一,B_Spell1_to_Run_90、B_Spell1_to_Run_-90,B_Spell1_to_Run_-90,0.8,0.8,0.0,抽帧/base/v084.jpg,时差不超过0.1秒
+厄斐琉斯,base,v087,B Spell1 To Run 90,B Spell1 To Run 90,保留符号后唯一,B_Spell1_to_Run_90、B_Spell1_to_Run_-90,B_Spell1_to_Run_90,0.8,0.8,0.0,抽帧/base/v087.jpg,时差不超过0.1秒
+厄斐琉斯,base,v115,D Attack To Run2 -179,D Attack To Run2 -179,保留符号后唯一,D_Attack_to_Run2_-179、D_Attack_to_Run2_179,D_Attack_to_Run2_-179,1.37,1.36667,0.00333,抽帧/base/v115.jpg,时差不超过0.1秒
+厄斐琉斯,base,v116,D Attack To Run2 -90,D Attack To Run2 -90,保留符号后唯一,D_Attack_to_Run2_-90、D_Attack_to_Run2_90,D_Attack_to_Run2_-90,1.37,1.36667,0.00333,抽帧/base/v116.jpg,时差不超过0.1秒
+厄斐琉斯,base,v118,D Attack To Run2 179,D Attack To Run2 179,保留符号后唯一,D_Attack_to_Run2_-179、D_Attack_to_Run2_179,D_Attack_to_Run2_179,1.37,1.36667,0.00333,抽帧/base/v118.jpg,时差不超过0.1秒
+厄斐琉斯,base,v119,D Attack To Run2 90,D Attack To Run2 90,保留符号后唯一,D_Attack_to_Run2_-90、D_Attack_to_Run2_90,D_Attack_to_Run2_90,1.37,1.36667,0.00333,抽帧/base/v119.jpg,时差不超过0.1秒
+厄斐琉斯,base,v164,E Spell1 To Run -180,E Spell1 To Run -180,保留符号后唯一,E_Spell1_to_Run_180、E_Spell1_to_Run_-180,E_Spell1_to_Run_-180,1.07,1.06667,0.00333,抽帧/base/v164.jpg,时差不超过0.1秒
+厄斐琉斯,base,v165,E Spell1 To Run -90,E Spell1 To Run -90,保留符号后唯一,E_Spell1_to_Run_90、E_Spell1_to_Run_-90,E_Spell1_to_Run_-90,1.07,1.06667,0.00333,抽帧/base/v165.jpg,时差不超过0.1秒
+厄斐琉斯,base,v167,E Spell1 To Run 180,E Spell1 To Run 180,保留符号后唯一,E_Spell1_to_Run_180、E_Spell1_to_Run_-180,E_Spell1_to_Run_180,1.07,1.06667,0.00333,抽帧/base/v167.jpg,时差不超过0.1秒
+厄斐琉斯,base,v168,E Spell1 To Run 90,E Spell1 To Run 90,保留符号后唯一,E_Spell1_to_Run_90、E_Spell1_to_Run_-90,E_Spell1_to_Run_90,1.07,1.06667,0.00333,抽帧/base/v168.jpg,时差不超过0.1秒
+芮尔,base,v002,Attack Biped INTO Run -180,Attack Biped INTO Run -180,保留符号后唯一,attack_Biped_INTO_Run_180、attack_Biped_INTO_Run_-180,attack_Biped_INTO_Run_-180,0.82,0.82051,0.00051,抽帧/base/v002.jpg,时差不超过0.1秒
+芮尔,base,v003,Attack Biped INTO Run -90,Attack Biped INTO Run -90,保留符号后唯一,attack_Biped_INTO_Run_90、attack_Biped_INTO_Run_-90,attack_Biped_INTO_Run_-90,0.82,0.82051,0.00051,抽帧/base/v003.jpg,时差不超过0.1秒
+芮尔,base,v005,Attack Biped INTO Run 180,Attack Biped INTO Run 180,保留符号后唯一,attack_Biped_INTO_Run_180、attack_Biped_INTO_Run_-180,attack_Biped_INTO_Run_180,0.82,0.82051,0.00051,抽帧/base/v005.jpg,时差不超过0.1秒
+芮尔,base,v006,Attack Biped INTO Run 90,Attack Biped INTO Run 90,保留符号后唯一,attack_Biped_INTO_Run_90、attack_Biped_INTO_Run_-90,attack_Biped_INTO_Run_90,0.82,0.82051,0.00051,抽帧/base/v006.jpg,时差不超过0.1秒
+芮尔,base,v011,Attack1 INTO Run -180,Attack1 INTO Run -180,保留符号后唯一,Attack1_INTO_Run_-180、Attack1_INTO_Run_180,Attack1_INTO_Run_-180,1.53,1.53333,0.00333,抽帧/base/v011.jpg,时差不超过0.1秒
+芮尔,base,v012,Attack1 INTO Run -90,Attack1 INTO Run -90,保留符号后唯一,Attack1_INTO_Run_-90、Attack1_INTO_Run_90,Attack1_INTO_Run_-90,1.93,1.93333,0.00333,抽帧/base/v012.jpg,时差不超过0.1秒
+芮尔,base,v014,Attack1 INTO Run 180,Attack1 INTO Run 180,保留符号后唯一,Attack1_INTO_Run_-180、Attack1_INTO_Run_180,Attack1_INTO_Run_180,1.53,1.53333,0.00333,抽帧/base/v014.jpg,时差不超过0.1秒
+芮尔,base,v015,Attack1 INTO Run 90,Attack1 INTO Run 90,保留符号后唯一,Attack1_INTO_Run_-90、Attack1_INTO_Run_90,Attack1_INTO_Run_90,1.93,1.93333,0.00333,抽帧/base/v015.jpg,时差不超过0.1秒
+芮尔,base,v065,Run -180,Run -180,保留符号后唯一,Run_180、Run_-180,Run_-180,1.0,1.0,0.0,抽帧/base/v065.jpg,时差不超过0.1秒
+芮尔,base,v066,Run -180 Gallop,Run -180 Gallop,保留符号后唯一,Run_-180_Gallop、Run_180_Gallop,Run_-180_Gallop,0.63,0.63333,0.00333,抽帧/base/v066.jpg,时差不超过0.1秒
+芮尔,base,v067,Run -180 Movespeed,Run 180,保留符号后唯一,Run_180、Run_-180,Run_180,1.5,1.5,0.0,抽帧/base/v067.jpg,时差不超过0.1秒
+芮尔,base,v071,Run 180,Run 180,保留符号后唯一,Run_180、Run_-180,Run_180,1.5,1.5,0.0,抽帧/base/v071.jpg,时差不超过0.1秒
+芮尔,base,v072,Run 180 Gallop,Run 180 Gallop,保留符号后唯一,Run_-180_Gallop、Run_180_Gallop,Run_180_Gallop,0.63,0.63333,0.00333,抽帧/base/v072.jpg,时差不超过0.1秒
+芮尔,base,v073,Run 180 Movespeed,Run -180,保留符号后唯一,Run_180、Run_-180,Run_-180,1.0,1.0,0.0,抽帧/base/v073.jpg,时差不超过0.1秒
+芮尔,base,v079,Run Homeguard Turn -90,Run Homeguard Turn -90,保留符号后唯一,Run_Homeguard_Turn_90、Run_Homeguard_Turn_-90,Run_Homeguard_Turn_-90,1.33,1.33333,0.00333,抽帧/base/v079.jpg,时差不超过0.1秒
+芮尔,base,v080,Run Homeguard Turn 90,Run Homeguard Turn 90,保留符号后唯一,Run_Homeguard_Turn_90、Run_Homeguard_Turn_-90,Run_Homeguard_Turn_90,1.33,1.33333,0.00333,抽帧/base/v080.jpg,时差不超过0.1秒
+芮尔,base,v087,Spell1 Biped To Walk -90,Spell1 Biped To Walk -90,保留符号后唯一,Spell1_Biped_To_Walk_90、Spell1_Biped_To_Walk_-90,Spell1_Biped_To_Walk_-90,1.27,1.26667,0.00333,抽帧/base/v087.jpg,时差不超过0.1秒
+芮尔,base,v090,Spell1 Biped To Walk 90,Spell1 Biped To Walk 90,保留符号后唯一,Spell1_Biped_To_Walk_90、Spell1_Biped_To_Walk_-90,Spell1_Biped_To_Walk_90,1.27,1.26667,0.00333,抽帧/base/v090.jpg,时差不超过0.1秒
+芮尔,base,v095,Spell1 To Walk -90,Spell1 To Walk -90,保留符号后唯一,Spell1_to_walk_-90、Spell1_To_Walk_90,Spell1_to_walk_-90,1.75,1.75,0.0,抽帧/base/v095.jpg,时差不超过0.1秒
+芮尔,base,v097,Spell1 To Walk 90,Spell1 To Walk 90,保留符号后唯一,Spell1_to_walk_-90、Spell1_To_Walk_90,Spell1_To_Walk_90,1.75,1.75,0.0,抽帧/base/v097.jpg,时差不超过0.1秒
+芮尔,base,v112,Spell3 Biped Cast -179,Spell3 Biped Cast -179,保留符号后唯一,Spell3_Biped_Cast_179、Spell3_Biped_Cast_-179,Spell3_Biped_Cast_-179,1.8,1.8,0.0,抽帧/base/v112.jpg,时差不超过0.1秒
+芮尔,base,v113,Spell3 Biped Cast -90,Spell3 Biped Cast -90,保留符号后唯一,Spell3_Biped_Cast_90、Spell3_Biped_Cast_-90,Spell3_Biped_Cast_-90,1.8,1.8,0.0,抽帧/base/v113.jpg,时差不超过0.1秒
+芮尔,base,v115,Spell3 Biped Cast 179,Spell3 Biped Cast 179,保留符号后唯一,Spell3_Biped_Cast_179、Spell3_Biped_Cast_-179,Spell3_Biped_Cast_179,1.8,1.8,0.0,抽帧/base/v115.jpg,时差不超过0.1秒
+芮尔,base,v116,Spell3 Biped Cast 90,Spell3 Biped Cast 90,保留符号后唯一,Spell3_Biped_Cast_90、Spell3_Biped_Cast_-90,Spell3_Biped_Cast_90,1.8,1.8,0.0,抽帧/base/v116.jpg,时差不超过0.1秒
+芮尔,base,v123,Spell3 Cast -90,Spell3 Cast -90,保留符号后唯一,Spell3_Cast_-90、Spell3_Cast_90,Spell3_Cast_-90,2.47,2.46667,0.00333,抽帧/base/v123.jpg,时差不超过0.1秒
+芮尔,base,v126,Spell3 Cast 90,Spell3 Cast 90,保留符号后唯一,Spell3_Cast_-90、Spell3_Cast_90,Spell3_Cast_90,2.47,2.46667,0.00333,抽帧/base/v126.jpg,时差不超过0.1秒
+芮尔,armor,armor.v002,Attack Biped INTO Run -180,Attack Biped INTO Run -180,保留符号后唯一,attack_Biped_INTO_Run_180、attack_Biped_INTO_Run_-180,attack_Biped_INTO_Run_-180,0.82,0.82051,0.00051,抽帧/armor/v002.jpg,时差不超过0.1秒
+芮尔,armor,armor.v003,Attack Biped INTO Run -90,Attack Biped INTO Run -90,保留符号后唯一,attack_Biped_INTO_Run_90、attack_Biped_INTO_Run_-90,attack_Biped_INTO_Run_-90,0.82,0.82051,0.00051,抽帧/armor/v003.jpg,时差不超过0.1秒
+芮尔,armor,armor.v005,Attack Biped INTO Run 180,Attack Biped INTO Run 180,保留符号后唯一,attack_Biped_INTO_Run_180、attack_Biped_INTO_Run_-180,attack_Biped_INTO_Run_180,0.82,0.82051,0.00051,抽帧/armor/v005.jpg,时差不超过0.1秒
+芮尔,armor,armor.v006,Attack Biped INTO Run 90,Attack Biped INTO Run 90,保留符号后唯一,attack_Biped_INTO_Run_90、attack_Biped_INTO_Run_-90,attack_Biped_INTO_Run_90,0.82,0.82051,0.00051,抽帧/armor/v006.jpg,时差不超过0.1秒
+芮尔,armor,armor.v011,Attack1 INTO Run -180,Attack1 INTO Run -180,保留符号后唯一,Attack1_INTO_Run_-180、Attack1_INTO_Run_180,Attack1_INTO_Run_-180,1.53,1.53333,0.00333,抽帧/armor/v011.jpg,时差不超过0.1秒
+芮尔,armor,armor.v012,Attack1 INTO Run -90,Attack1 INTO Run -90,保留符号后唯一,Attack1_INTO_Run_-90、Attack1_INTO_Run_90,Attack1_INTO_Run_-90,1.93,1.93333,0.00333,抽帧/armor/v012.jpg,时差不超过0.1秒
+芮尔,armor,armor.v014,Attack1 INTO Run 180,Attack1 INTO Run 180,保留符号后唯一,Attack1_INTO_Run_-180、Attack1_INTO_Run_180,Attack1_INTO_Run_180,1.53,1.53333,0.00333,抽帧/armor/v014.jpg,时差不超过0.1秒
+芮尔,armor,armor.v015,Attack1 INTO Run 90,Attack1 INTO Run 90,保留符号后唯一,Attack1_INTO_Run_-90、Attack1_INTO_Run_90,Attack1_INTO_Run_90,1.93,1.93333,0.00333,抽帧/armor/v015.jpg,时差不超过0.1秒
+芮尔,armor,armor.v065,Run -180,Run -180,保留符号后唯一,Run_180、Run_-180,Run_-180,1.0,1.0,0.0,抽帧/armor/v065.jpg,时差不超过0.1秒
+芮尔,armor,armor.v066,Run -180 Gallop,Run -180 Gallop,保留符号后唯一,Run_-180_Gallop、Run_180_Gallop,Run_-180_Gallop,0.63,0.63333,0.00333,抽帧/armor/v066.jpg,时差不超过0.1秒
+芮尔,armor,armor.v067,Run -180 Movespeed,Run 180,保留符号后唯一,Run_180、Run_-180,Run_180,1.5,1.5,0.0,抽帧/armor/v067.jpg,时差不超过0.1秒
+芮尔,armor,armor.v071,Run 180,Run 180,保留符号后唯一,Run_180、Run_-180,Run_180,1.5,1.5,0.0,抽帧/armor/v071.jpg,时差不超过0.1秒
+芮尔,armor,armor.v072,Run 180 Gallop,Run 180 Gallop,保留符号后唯一,Run_-180_Gallop、Run_180_Gallop,Run_180_Gallop,0.63,0.63333,0.00333,抽帧/armor/v072.jpg,时差不超过0.1秒
+芮尔,armor,armor.v073,Run 180 Movespeed,Run -180,保留符号后唯一,Run_180、Run_-180,Run_-180,1.0,1.0,0.0,抽帧/armor/v073.jpg,时差不超过0.1秒
+芮尔,armor,armor.v079,Run Homeguard Turn -90,Run Homeguard Turn -90,保留符号后唯一,Run_Homeguard_Turn_90、Run_Homeguard_Turn_-90,Run_Homeguard_Turn_-90,1.33,1.33333,0.00333,抽帧/armor/v079.jpg,时差不超过0.1秒
+芮尔,armor,armor.v080,Run Homeguard Turn 90,Run Homeguard Turn 90,保留符号后唯一,Run_Homeguard_Turn_90、Run_Homeguard_Turn_-90,Run_Homeguard_Turn_90,1.33,1.33333,0.00333,抽帧/armor/v080.jpg,时差不超过0.1秒
+芮尔,armor,armor.v087,Spell1 Biped To Walk -90,Spell1 Biped To Walk -90,保留符号后唯一,Spell1_Biped_To_Walk_90、Spell1_Biped_To_Walk_-90,Spell1_Biped_To_Walk_-90,1.27,1.26667,0.00333,抽帧/armor/v087.jpg,时差不超过0.1秒
+芮尔,armor,armor.v090,Spell1 Biped To Walk 90,Spell1 Biped To Walk 90,保留符号后唯一,Spell1_Biped_To_Walk_90、Spell1_Biped_To_Walk_-90,Spell1_Biped_To_Walk_90,1.27,1.26667,0.00333,抽帧/armor/v090.jpg,时差不超过0.1秒
+芮尔,armor,armor.v095,Spell1 To Walk -90,Spell1 To Walk -90,保留符号后唯一,Spell1_to_walk_-90、Spell1_To_Walk_90,Spell1_to_walk_-90,1.75,1.75,0.0,抽帧/armor/v095.jpg,时差不超过0.1秒
+芮尔,armor,armor.v097,Spell1 To Walk 90,Spell1 To Walk 90,保留符号后唯一,Spell1_to_walk_-90、Spell1_To_Walk_90,Spell1_To_Walk_90,1.75,1.75,0.0,抽帧/armor/v097.jpg,时差不超过0.1秒
+芮尔,armor,armor.v112,Spell3 Biped Cast -179,Spell3 Biped Cast -179,保留符号后唯一,Spell3_Biped_Cast_179、Spell3_Biped_Cast_-179,Spell3_Biped_Cast_-179,1.8,1.8,0.0,抽帧/armor/v112.jpg,时差不超过0.1秒
+芮尔,armor,armor.v113,Spell3 Biped Cast -90,Spell3 Biped Cast -90,保留符号后唯一,Spell3_Biped_Cast_90、Spell3_Biped_Cast_-90,Spell3_Biped_Cast_-90,1.8,1.8,0.0,抽帧/armor/v113.jpg,时差不超过0.1秒
+芮尔,armor,armor.v115,Spell3 Biped Cast 179,Spell3 Biped Cast 179,保留符号后唯一,Spell3_Biped_Cast_179、Spell3_Biped_Cast_-179,Spell3_Biped_Cast_179,1.8,1.8,0.0,抽帧/armor/v115.jpg,时差不超过0.1秒
+芮尔,armor,armor.v116,Spell3 Biped Cast 90,Spell3 Biped Cast 90,保留符号后唯一,Spell3_Biped_Cast_90、Spell3_Biped_Cast_-90,Spell3_Biped_Cast_90,1.8,1.8,0.0,抽帧/armor/v116.jpg,时差不超过0.1秒
+芮尔,armor,armor.v123,Spell3 Cast -90,Spell3 Cast -90,保留符号后唯一,Spell3_Cast_-90、Spell3_Cast_90,Spell3_Cast_-90,2.47,2.46667,0.00333,抽帧/armor/v123.jpg,时差不超过0.1秒
+芮尔,armor,armor.v126,Spell3 Cast 90,Spell3 Cast 90,保留符号后唯一,Spell3_Cast_-90、Spell3_Cast_90,Spell3_Cast_90,2.47,2.46667,0.00333,抽帧/armor/v126.jpg,时差不超过0.1秒
+永恩,base,v081,Spell1C To Walk -90,Spell1C To Walk -90,保留符号后唯一,Spell1C_ToWalk_90、Spell1C_ToWalk_-90,Spell1C_ToWalk_-90,2.26,2.26471,0.00471,抽帧/base/v081.jpg,时差不超过0.1秒
+永恩,base,v083,Spell1C To Walk 90,Spell1C To Walk 90,保留符号后唯一,Spell1C_ToWalk_90、Spell1C_ToWalk_-90,Spell1C_ToWalk_90,2.26,2.26471,0.00471,抽帧/base/v083.jpg,时差不超过0.1秒
+格温,base,v020,Into Run -90,Into Run -90,保留符号后唯一,into_run_90、into_run_-90,into_run_-90,1.2,1.2,0.0,抽帧/base/v020.jpg,时差不超过0.1秒
+格温,base,v022,Into Run 90,Into Run 90,保留符号后唯一,into_run_90、into_run_-90,into_run_90,1.2,1.2,0.0,抽帧/base/v022.jpg,时差不超过0.1秒
+格温,base,v031,Passive Attack1 -179,Passive Attack1 -179,保留符号后唯一,passive_attack1_-179、passive_attack1_179,passive_attack1_-179,0.33,0.33333,0.00333,抽帧/base/v031.jpg,时差不超过0.1秒
+格温,base,v032,Passive Attack1 -90,Passive Attack1 -90,保留符号后唯一,passive_attack1_90、passive_attack1_-90,passive_attack1_-90,0.33,0.33333,0.00333,抽帧/base/v032.jpg,时差不超过0.1秒
+格温,base,v034,Passive Attack1 179,Passive Attack1 179,保留符号后唯一,passive_attack1_-179、passive_attack1_179,passive_attack1_179,0.33,0.33333,0.00333,抽帧/base/v034.jpg,时差不超过0.1秒
+格温,base,v035,Passive Attack1 90,Passive Attack1 90,保留符号后唯一,passive_attack1_90、passive_attack1_-90,passive_attack1_90,0.33,0.33333,0.00333,抽帧/base/v035.jpg,时差不超过0.1秒
+格温,base,v044,Passiveattack To Passiverun -179,Passiveattack To Passiverun -179,保留符号后唯一,passiveattack_to_passiverun_-179、passiveattack_to_passiverun_179,passiveattack_to_passiverun_-179,0.37,0.36667,0.00333,抽帧/base/v044.jpg,时差不超过0.1秒
+格温,base,v045,Passiveattack To Passiverun -90,Passiveattack To Passiverun -90,保留符号后唯一,passiveattack_to_passiverun_90、passiveattack_to_passiverun_-90,passiveattack_to_passiverun_-90,0.37,0.36667,0.00333,抽帧/base/v045.jpg,时差不超过0.1秒
+格温,base,v046,Passiveattack To Passiverun 179,Passiveattack To Passiverun 179,保留符号后唯一,passiveattack_to_passiverun_-179、passiveattack_to_passiverun_179,passiveattack_to_passiverun_179,0.37,0.36667,0.00333,抽帧/base/v046.jpg,时差不超过0.1秒
+格温,base,v047,Passiveattack To Passiverun 90,Passiveattack To Passiverun 90,保留符号后唯一,passiveattack_to_passiverun_90、passiveattack_to_passiverun_-90,passiveattack_to_passiverun_90,0.37,0.36667,0.00333,抽帧/base/v047.jpg,时差不超过0.1秒
+格温,base,v064,Spell1 -180,Spell1 -180,保留符号后唯一,Spell1_180、Spell1_-180,Spell1_-180,1.67,1.66667,0.00333,抽帧/base/v064.jpg,时差不超过0.1秒
+格温,base,v065,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_-90,1.67,1.66667,0.00333,抽帧/base/v065.jpg,时差不超过0.1秒
+格温,base,v067,Spell1 180,Spell1 180,保留符号后唯一,Spell1_180、Spell1_-180,Spell1_180,1.67,1.66667,0.00333,抽帧/base/v067.jpg,时差不超过0.1秒
+格温,base,v068,Spell1 90,Spell1 90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_90,1.67,1.66667,0.00333,抽帧/base/v068.jpg,时差不超过0.1秒
+格温,base,v071,Spell1 C -179,Spell1 C -179,保留符号后唯一,Spell1_C_-179、Spell1_C_179,Spell1_C_-179,0.97,0.96667,0.00333,抽帧/base/v071.jpg,时差不超过0.1秒
+格温,base,v072,Spell1 C -90,Spell1 C -90,保留符号后唯一,Spell1_C_-90、Spell1_C_90,Spell1_C_-90,0.97,0.96667,0.00333,抽帧/base/v072.jpg,时差不超过0.1秒
+格温,base,v074,Spell1 C 179,Spell1 C 179,保留符号后唯一,Spell1_C_-179、Spell1_C_179,Spell1_C_179,0.97,0.96667,0.00333,抽帧/base/v074.jpg,时差不超过0.1秒
+格温,base,v075,Spell1 C 90,Spell1 C 90,保留符号后唯一,Spell1_C_-90、Spell1_C_90,Spell1_C_90,0.97,0.96667,0.00333,抽帧/base/v075.jpg,时差不超过0.1秒
+格温,base,v087,Spell4 -90,Spell4 -90,保留符号后唯一,Spell4_-90、Spell4_90,Spell4_-90,1.57,1.56667,0.00333,抽帧/base/v087.jpg,时差不超过0.1秒
+格温,base,v090,Spell4 90,Spell4 90,保留符号后唯一,Spell4_-90、Spell4_90,Spell4_90,1.57,1.56667,0.00333,抽帧/base/v090.jpg,时差不超过0.1秒
+格温,base,v095,Spell4 Unique -90,Spell4 Unique -90,保留符号后唯一,Spell4_unique_-90、Spell4_unique_90,Spell4_unique_-90,1.33,1.33333,0.00333,抽帧/base/v095.jpg,时差不超过0.1秒
+格温,base,v098,Spell4 Unique 90,Spell4 Unique 90,保留符号后唯一,Spell4_unique_-90、Spell4_unique_90,Spell4_unique_90,1.33,1.33333,0.00333,抽帧/base/v098.jpg,时差不超过0.1秒
+烈娜塔 · 戈拉斯克,base,v014,Attack1 To Run -90,Attack1 To Run -90,保留符号后唯一,Attack1_To_Run_90、Attack1_To_Run_-90,Attack1_To_Run_-90,3.2,3.2,0.0,抽帧/base/v014.jpg,时差不超过0.1秒
+烈娜塔 · 戈拉斯克,base,v017,Attack1 To Run 90,Attack1 To Run 90,保留符号后唯一,Attack1_To_Run_90、Attack1_To_Run_-90,Attack1_To_Run_90,3.2,3.2,0.0,抽帧/base/v017.jpg,时差不超过0.1秒
+烈娜塔 · 戈拉斯克,base,v082,Spell3 To Run -90,Spell3 To Run -90,保留符号后唯一,Spell3_to_Run_90、Spell3_to_Run_-90,Spell3_to_Run_-90,1.53,1.53333,0.00333,抽帧/base/v082.jpg,时差不超过0.1秒
+烈娜塔 · 戈拉斯克,base,v084,Spell3 To Run 90,Spell3 To Run 90,保留符号后唯一,Spell3_to_Run_90、Spell3_to_Run_-90,Spell3_to_Run_90,1.6,1.6,0.0,抽帧/base/v084.jpg,时差不超过0.1秒
+斯莫德,base,v047,Spell3 -180,Spell3 -180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_-180,1.0,1.0,0.0,抽帧/base/v047.jpg,时差不超过0.1秒
+斯莫德,base,v048,Spell3 -90,Spell3 -90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_-90,2.13,2.13333,0.00333,抽帧/base/v048.jpg,时差不超过0.1秒
+斯莫德,base,v050,Spell3 180,Spell3 180,保留符号后唯一,Spell3_180、Spell3_-180,Spell3_180,1.0,1.0,0.0,抽帧/base/v050.jpg,时差不超过0.1秒
+斯莫德,base,v051,Spell3 90,Spell3 90,保留符号后唯一,Spell3_90、Spell3_-90,Spell3_90,2.13,2.13333,0.00333,抽帧/base/v051.jpg,时差不超过0.1秒
+米利欧,base,v042,Spell1 -180,Spell1 -180,保留符号后唯一,Spell1_-180、Spell1_180,Spell1_-180,0.43,0.43333,0.00333,抽帧/base/v042.jpg,时差不超过0.1秒
+米利欧,base,v043,Spell1 -90,Spell1 -90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_-90,0.43,0.43333,0.00333,抽帧/base/v043.jpg,时差不超过0.1秒
+米利欧,base,v045,Spell1 180,Spell1 180,保留符号后唯一,Spell1_-180、Spell1_180,Spell1_180,0.43,0.43333,0.00333,抽帧/base/v045.jpg,时差不超过0.1秒
+米利欧,base,v046,Spell1 90,Spell1 90,保留符号后唯一,Spell1_90、Spell1_-90,Spell1_90,0.43,0.43333,0.00333,抽帧/base/v046.jpg,时差不超过0.1秒
+亚恒,base,v055,Spell2 Hit Move -180,Spell2 Hit Move -180,保留符号后唯一,spell2_hit_move_180、spell2_hit_move_-180,spell2_hit_move_-180,0.33,0.33333,0.00333,抽帧/base/v055.jpg,时差不超过0.1秒
+亚恒,base,v056,Spell2 Hit Move -90,Spell2 Hit Move -90,保留符号后唯一,spell2_hit_move_90、spell2_hit_move_-90,spell2_hit_move_-90,0.33,0.33333,0.00333,抽帧/base/v056.jpg,时差不超过0.1秒
+亚恒,base,v058,Spell2 Hit Move 180,Spell2 Hit Move 180,保留符号后唯一,spell2_hit_move_180、spell2_hit_move_-180,spell2_hit_move_180,0.33,0.33333,0.00333,抽帧/base/v058.jpg,时差不超过0.1秒
+亚恒,base,v059,Spell2 Hit Move 90,Spell2 Hit Move 90,保留符号后唯一,spell2_hit_move_90、spell2_hit_move_-90,spell2_hit_move_90,0.33,0.33333,0.00333,抽帧/base/v059.jpg,时差不超过0.1秒
+亚恒,base,v062,Spell2 Hit To Run -180,Spell2 Hit To Run -180,保留符号后唯一,Spell2_Hit_ToRun_180、Spell2_Hit_ToRun_-180,Spell2_Hit_ToRun_-180,1.1,1.1,0.0,抽帧/base/v062.jpg,时差不超过0.1秒
+亚恒,base,v063,Spell2 Hit To Run -90,Spell2 Hit To Run -90,保留符号后唯一,Spell2_Hit_ToRun_90、Spell2_Hit_ToRun_-90,Spell2_Hit_ToRun_-90,1.1,1.1,0.0,抽帧/base/v063.jpg,时差不超过0.1秒
+亚恒,base,v065,Spell2 Hit To Run 180,Spell2 Hit To Run 180,保留符号后唯一,Spell2_Hit_ToRun_180、Spell2_Hit_ToRun_-180,Spell2_Hit_ToRun_180,1.1,1.1,0.0,抽帧/base/v065.jpg,时差不超过0.1秒
+亚恒,base,v066,Spell2 Hit To Run 90,Spell2 Hit To Run 90,保留符号后唯一,Spell2_Hit_ToRun_90、Spell2_Hit_ToRun_-90,Spell2_Hit_ToRun_90,1.1,1.1,0.0,抽帧/base/v066.jpg,时差不超过0.1秒
+彗,base,v046,Joke -180,Joke -180,保留符号后唯一,Joke_180、Joke_-180,Joke_-180,5.0,5.0,0.0,抽帧/base/v046.jpg,时差不超过0.1秒
+彗,base,v047,Joke -90,Joke -90,保留符号后唯一,Joke_-90、Joke_90,Joke_-90,5.0,5.0,0.0,抽帧/base/v047.jpg,时差不超过0.1秒
+彗,base,v048,Joke 180,Joke 180,保留符号后唯一,Joke_180、Joke_-180,Joke_180,5.0,5.0,0.0,抽帧/base/v048.jpg,时差不超过0.1秒
+彗,base,v049,Joke 90,Joke 90,保留符号后唯一,Joke_-90、Joke_90,Joke_90,5.0,5.0,0.0,抽帧/base/v049.jpg,时差不超过0.1秒
+提莫,base,v014,Crit (2),Crit (2),无同名候选,,,0.28,,,抽帧/base/v014.jpg,
+沃里克,base,v038,Run · Armsback,Armsback,无同名候选,,,6.0,,,抽帧/base/v038.jpg,
+沃里克,base,v052,Spell1 · Turn,Turn,无同名候选,,,0.47,,,抽帧/base/v052.jpg,
+李青,base,v029,Run,Run Base (2),无同名候选,,,0.92,,,抽帧/base/v029.jpg,
+李青,base,v031,Run Base (2),Run Base (2),无同名候选,,,0.92,,,抽帧/base/v031.jpg,
+李青,base,v043,Run Speed,Run Base (2),无同名候选,,,0.92,,,抽帧/base/v043.jpg,
+阿卡丽,base,v084,Spell3 To Passive Run 135 -135 180 -180,Spell3 To Passive Run 135 -135 180 -180,无同名候选,,,0.4,,,抽帧/base/v084.jpg,
+希瓦娜,base,v020,Idle Combat,Idle Combat,仍有多个候选,idlecombat、idle_combat,,1.37,,,抽帧/base/v020.jpg,
+希瓦娜,base,v027,Idlecombat,Idlecombat,仍有多个候选,idlecombat、idle_combat,,4.0,,,抽帧/base/v027.jpg,
+阿克尚,base,v094,Spell3 To Idle,Spell3 To Idle,仍有多个候选,Spell3_ToIdle、Spell3_To_Idle,,2.0,,,抽帧/base/v094.jpg,
+阿克尚,base,v095,Spell3 To Idle (2),Spell3 To Idle (2),无同名候选,,,2.3,,,抽帧/base/v095.jpg,
+卑尔维斯,base,v043,Channel In Ult,Channel In Ult,无同名候选,,,1.17,,,抽帧/base/v043.jpg,
+卑尔维斯,base,v044,Channel Loop,Channel Loop,仍有多个候选,Channel_Loop、channel_loop,,1.17,,,抽帧/base/v044.jpg,
+卑尔维斯,base,v045,Channel Loop Ult,Channel Loop Ult,无同名候选,,,1.17,,,抽帧/base/v045.jpg,
+卑尔维斯,base,v046,Channel Ult,Channel Ult,无同名候选,,,2.33,,,抽帧/base/v046.jpg,
+卑尔维斯,base,v047,Channel Wndup,Channel Wndup,仍有多个候选,Channel_Wndup、channel_wndup,,1.03,,,抽帧/base/v047.jpg,
+卑尔维斯,base,v048,Channel Wndup Ult,Channel Wndup Ult,无同名候选,,,1.03,,,抽帧/base/v048.jpg,
+卑尔维斯,base,v051,Dance,Dance Start,仍有多个候选,Dance_Start、dance_start,,8.27,,,抽帧/base/v051.jpg,
+卑尔维斯,base,v052,Dance Loop,Dance Loop,仍有多个候选,Dance_Loop、dance_loop,,6.6,,,抽帧/base/v052.jpg,
+卑尔维斯,base,v053,Dance Loop Ult,Dance Loop Ult,无同名候选,,,6.6,,,抽帧/base/v053.jpg,
+卑尔维斯,base,v054,Dance Start,Dance Start,仍有多个候选,Dance_Start、dance_start,,1.67,,,抽帧/base/v054.jpg,
+卑尔维斯,base,v055,Dance Start Ult,Dance Start Ult,无同名候选,,,1.67,,,抽帧/base/v055.jpg,
+卑尔维斯,base,v056,Dance Ult,Dance Ult,无同名候选,,,8.27,,,抽帧/base/v056.jpg,
+卑尔维斯,base,v073,Joke,Joke,仍有多个候选,Joke、joke,,9.33,,,抽帧/base/v073.jpg,
+卑尔维斯,base,v074,Joke Ult,Joke Ult,无同名候选,,,9.33,,,抽帧/base/v074.jpg,
+卑尔维斯,base,v075,Knock Up,Knock Up,仍有多个候选,KnockUp、knockup,,0.97,,,抽帧/base/v075.jpg,
+卑尔维斯,base,v076,Knock Up Ult,Knock Up Ult,无同名候选,,,0.97,,,抽帧/base/v076.jpg,
+卑尔维斯,base,v077,Laugh,Laugh,仍有多个候选,Laugh、laugh,,4.43,,,抽帧/base/v077.jpg,
+卑尔维斯,base,v078,Laugh Ult,Laugh Ult,无同名候选,,,4.43,,,抽帧/base/v078.jpg,
+卑尔维斯,base,v139,Taunt,Taunt,仍有多个候选,Taunt、taunt,,4.2,,,抽帧/base/v139.jpg,
+卑尔维斯,base,v140,Taunt Ult,Taunt Ult,无同名候选,,,4.2,,,抽帧/base/v140.jpg,
+卑尔维斯,true,true.v041,Channel,Channel Loop,仍有多个候选,Channel_Loop、channel_loop,,2.33,,,抽帧/true/v041.jpg,
+卑尔维斯,true,true.v043,Channel In Ult,Channel In Ult,无同名候选,,,1.17,,,抽帧/true/v043.jpg,
+卑尔维斯,true,true.v044,Channel Loop,Channel Loop,仍有多个候选,Channel_Loop、channel_loop,,1.17,,,抽帧/true/v044.jpg,
+卑尔维斯,true,true.v045,Channel Loop Ult,Channel Loop Ult,无同名候选,,,1.17,,,抽帧/true/v045.jpg,
+卑尔维斯,true,true.v046,Channel Ult,Channel Ult,无同名候选,,,2.33,,,抽帧/true/v046.jpg,
+卑尔维斯,true,true.v047,Channel Wndup,Channel Wndup,仍有多个候选,Channel_Wndup、channel_wndup,,1.03,,,抽帧/true/v047.jpg,
+卑尔维斯,true,true.v048,Channel Wndup Ult,Channel Wndup Ult,无同名候选,,,1.03,,,抽帧/true/v048.jpg,
+卑尔维斯,true,true.v051,Dance,Dance Loop,仍有多个候选,Dance_Loop、dance_loop,,8.27,,,抽帧/true/v051.jpg,
+卑尔维斯,true,true.v052,Dance Loop,Dance Loop,仍有多个候选,Dance_Loop、dance_loop,,6.6,,,抽帧/true/v052.jpg,
+卑尔维斯,true,true.v053,Dance Loop Ult,Dance Loop Ult,无同名候选,,,6.6,,,抽帧/true/v053.jpg,
+卑尔维斯,true,true.v054,Dance Start,Dance Start,仍有多个候选,Dance_Start、dance_start,,1.67,,,抽帧/true/v054.jpg,
+卑尔维斯,true,true.v055,Dance Start Ult,Dance Start Ult,无同名候选,,,1.67,,,抽帧/true/v055.jpg,
+卑尔维斯,true,true.v056,Dance Ult,Dance Ult,无同名候选,,,8.27,,,抽帧/true/v056.jpg,
+卑尔维斯,true,true.v073,Joke,Joke,仍有多个候选,Joke、joke,,9.33,,,抽帧/true/v073.jpg,
+卑尔维斯,true,true.v074,Joke Ult,Joke Ult,无同名候选,,,9.33,,,抽帧/true/v074.jpg,
+卑尔维斯,true,true.v075,Knock Up,Knock Up,仍有多个候选,KnockUp、knockup,,0.97,,,抽帧/true/v075.jpg,
+卑尔维斯,true,true.v076,Knock Up Ult,Knock Up Ult,无同名候选,,,0.97,,,抽帧/true/v076.jpg,
+卑尔维斯,true,true.v077,Laugh,Laugh,仍有多个候选,Laugh、laugh,,4.43,,,抽帧/true/v077.jpg,
+卑尔维斯,true,true.v078,Laugh Ult,Laugh Ult,无同名候选,,,4.43,,,抽帧/true/v078.jpg,
+卑尔维斯,true,true.v139,Taunt,Taunt,仍有多个候选,Taunt、taunt,,4.2,,,抽帧/true/v139.jpg,
+卑尔维斯,true,true.v140,Taunt Ult,Taunt Ult,无同名候选,,,4.2,,,抽帧/true/v140.jpg,
+布隆,base,v013,Critical · Attack 01,Attack 01,无同名候选,,,1.87,,,抽帧/base/v013.jpg,
+烬,base,v028,Run Haste,Run Haste,仍有多个候选,RunHaste、Run_Haste,,1.33,,,抽帧/base/v028.jpg,
+烬,base,v029,Run Haste (2),Run Haste (2),无同名候选,,,1.33,,,抽帧/base/v029.jpg,
+贝蕾亚,base,v093,Spell2 Attack,Spell2 Attack,仍有多个候选,Spell2_Attack、spell2_attack,,2.0,,,抽帧/base/v093.jpg,
+贝蕾亚,base,v094,Spell2 Attack (2),Spell2 Attack (2),无同名候选,,,0.47,,,抽帧/base/v094.jpg,
+贝蕾亚,frenzy,frenzy.v093,Spell2 Attack,Spell2 Attack,仍有多个候选,Spell2_Attack、spell2_attack,,2.0,,,抽帧/frenzy/v093.jpg,
+贝蕾亚,frenzy,frenzy.v094,Spell2 Attack (2),Spell2 Attack (2),无同名候选,,,0.47,,,抽帧/frenzy/v094.jpg,
+蔚,base,v030,Run2,In,无同名候选,,,2.4,,,抽帧/base/v030.jpg,
+蔚,base,v031,Run2 · In,In,无同名候选,,,1.2,,,抽帧/base/v031.jpg,
+莎弥拉,base,v098,Spell2 (2),Spell2 (2),无同名候选,,,1.03,,,抽帧/base/v098.jpg,
+锤石,base,v057,Spell1 · Pull2,Pull2,无同名候选,,,0.97,,,抽帧/base/v057.jpg,
+锤石,base,v058,Spell1 · Pull2 2,Pull2 2,无同名候选,,,0.97,,,抽帧/base/v058.jpg,
+锤石,base,v069,Spell3 · P-180,P-180,无同名候选,,,2.13,,,抽帧/base/v069.jpg,
+安蓓萨,base,v083,Spell1a (2),Spell1a (2),无同名候选,,,1.73,,,抽帧/base/v083.jpg,
+安蓓萨,base,v086,Spell1A Out,Spell1a (2),无同名候选,,,5.47,,,抽帧/base/v086.jpg,
+安蓓萨,base,v089,Spell1b (2),Spell1b (2),无同名候选,,,1.5,,,抽帧/base/v089.jpg,
+安蓓萨,base,v092,Spell1B Out,Spell1b (2),无同名候选,,,5.23,,,抽帧/base/v092.jpg,
+安蓓萨,base,v093,Spell1B To Idle,Spell1b (2),无同名候选,,,5.23,,,抽帧/base/v093.jpg,
+洛克,base,v062,Spell3 Dash,Spell3 Dash,仍有多个候选,Spell3_Dash、spell3_dash,,0.57,,,抽帧/base/v062.jpg,
+彗,base,v024,Idle In E,Idle In E,仍有多个候选,idleine、IdleInE,,1.67,,,抽帧/base/v024.jpg,
+彗,base,v025,Idle In Q,Idle In Q,仍有多个候选,idleinq、IdleInQ,,1.7,,,抽帧/base/v025.jpg,
+彗,base,v043,Idlein W,Idlein W,仍有多个候选,idleinw、IdleinW,,1.67,,,抽帧/base/v043.jpg,
+彗,base,v080,Spell1e (2),Spell1e (2),无同名候选,,,1.87,,,抽帧/base/v080.jpg,
+彗,base,v102,Spell2q,Spell3w (2),无同名候选,,,1.27,,,抽帧/base/v102.jpg,
+彗,base,v103,Spell2Q To Run Fast,Spell2Q To Run Fast,仍有多个候选,Spell2Q_toRunFast、spell2q_torunfast,,0.23,,,抽帧/base/v103.jpg,
+彗,base,v124,Spell3w (2),Spell3w (2),无同名候选,,,1.27,,,抽帧/base/v124.jpg,
+安妮,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+薇恩,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+奈德丽,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+奈德丽,cougar,cougar.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/cougar/v001.jpg,
+阿狸,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+黛安娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+泰隆,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+莉莉娅,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+塞拉斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+奎因,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+奥莉安娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+伊莉丝,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+伊莉丝,spider,spider.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/spider/v001.jpg,
+杰斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+凯尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+凯尔,stage1,stage1.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/stage1/v001.jpg,
+凯尔,stage2,stage2.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/stage2/v001.jpg,
+凯尔,stage3,stage3.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/stage3/v001.jpg,
+乌迪尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+乌迪尔,e,e.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/e/v001.jpg,
+乌迪尔,q,q.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/q/v001.jpg,
+乌迪尔,r,r.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/r/v001.jpg,
+乌迪尔,w,w.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/w/v001.jpg,
+凯隐,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+凯隐,assassin,assassin.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/assassin/v001.jpg,
+凯隐,slayer,slayer.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/slayer/v001.jpg,
+纳尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+纳尔,mega,mega.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/mega/v001.jpg,
+奥拉夫,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+加里奥,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+崔斯特,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+赵信,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+厄加特,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+乐芙兰,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+弗拉基米尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+费德提克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+易,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+阿利斯塔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+瑞兹,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+赛恩,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+希维尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+索拉卡,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+提莫,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+崔丝塔娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+沃里克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+努努和威朗普,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+厄运小姐,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+艾希,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+泰达米尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+贾克斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+莫甘娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+基兰,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+辛吉德,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+伊芙琳,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+伊芙琳,shade,shade.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/shade/v001.jpg,
+图奇,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卡尔萨斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+科加斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+阿木木,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+拉莫斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+艾尼维亚,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+艾尼维亚,egg,egg.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/egg/v001.jpg,
+萨科,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+蒙多医生,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+蒙多医生,overdose,overdose.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/overdose/v001.jpg,
+娑娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卡萨丁,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+艾瑞莉娅,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+迦娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+普朗克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+库奇,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卡尔玛,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+塔里克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+维迦,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+特朗德尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+斯维因,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+斯维因,demon,demon.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/demon/v001.jpg,
+凯特琳,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+布里茨,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+墨菲特,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卡特琳娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+魔腾,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+茂凯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+雷克顿,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+嘉文四世,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+孙悟空,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+布兰德,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+李青,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+兰博,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卡西奥佩娅,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+斯卡纳,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+黑默丁格,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+内瑟斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+波比,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+古拉加斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+潘森,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+伊泽瑞尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+莫德凯撒,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+约里克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+阿卡丽,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+凯南,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+盖伦,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+蕾欧娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+玛尔扎哈,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+锐雯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+克格莫,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+克格莫,detonate,detonate.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/detonate/v001.jpg,
+慎,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+拉克丝,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+泽拉斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+希瓦娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+希瓦娜,dragon,dragon.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/dragon/v001.jpg,
+格雷福斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+菲兹,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+沃利贝尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+雷恩加尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+韦鲁斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+诺提勒斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+维克托,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+瑟庄妮,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+菲奥娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+吉格斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+璐璐,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+德莱文,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+赫卡里姆,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卡兹克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+德莱厄斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+丽桑卓,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+辛德拉,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+奥瑞利安·索尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+佐伊,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+婕拉,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卡莎,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+萨勒芬妮,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+扎克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+扎克,split,split.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/split/v001.jpg,
+亚索,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+维克兹,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+塔莉垭,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卡蜜尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+阿克尚,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卑尔维斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卑尔维斯,true,true.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/true/v001.jpg,
+布隆,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+烬,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+千珏,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+泽丽,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+金克丝,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+塔姆,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+贝蕾亚,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+贝蕾亚,frenzy,frenzy.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/frenzy/v001.jpg,
+佛耶戈,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+赛娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卢锡安,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+劫,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+克烈,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+克烈,foot,foot.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/foot/v001.jpg,
+艾克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+奇亚娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+蔚,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+亚托克斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+亚托克斯,worldender,worldender.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/worldender/v001.jpg,
+娜美,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+阿兹尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+悠米,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+莎弥拉,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+锤石,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+俄洛伊,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+雷克塞,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+艾翁,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+卡莉丝塔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+巴德,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+洛,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+霞,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+奥恩,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+妮蔻,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+厄斐琉斯,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+芮尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+芮尔,armor,armor.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/armor/v001.jpg,
+派克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+薇古丝,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+永恩,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+安蓓萨,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+梅尔,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+芸阿娜,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+洛克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+瑟提,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+格温,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+烈娜塔 · 戈拉斯克,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+阿萝拉,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+尼菈,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+奎桑提,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+奎桑提,allout,allout.v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/allout/v001.jpg,
+斯莫德,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+米利欧,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+亚恒,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+彗,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,
+纳亚菲利,base,v001,初始姿势,初始姿势,初始姿势,,,0.0,,,抽帧/base/v001.jpg,

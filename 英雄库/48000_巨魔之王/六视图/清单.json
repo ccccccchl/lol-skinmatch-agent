@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "48000",
+  "name": "特朗德尔",
+  "title": "巨魔之王",
+  "sourceSHA256": "09af6fda32bba9772967dc298b7b52cb35a4989588f373c1ec0c5aaf56aca0a1",
+  "visible": [
+    "Trundle_Base_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1502587,
+      "sha256": "b4ae71402404406a690d9d6e8944af9eca64a6f67b23b920244c8f5d42c191b4"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1356871,
+      "sha256": "91b8e03649bcf84980f0d0acbdd80459b0a069103a7c961df278cafcfb1d438e"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 859616,
+      "sha256": "38abc4460aec0151b919cfc05560e75efb7986c79cd491a23c83e1e68acd18ff"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 737747,
+      "sha256": "5013fbed52852d30414f0dc1614e023751b72d9bc822287a33dd0320bc2d96dc"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 692561,
+      "sha256": "86bd335d8349c77a8d304d452644c30cd602b675a37d86d836845a46caf8f469"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 618058,
+      "sha256": "a14e39bbffeee10c1c94d59eb1d322b52759f561899c1e2dad8eecc3a0614224"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 675801,
+      "sha256": "f56a2860ba3b07f19e8fd1680faeff2bc4c168ca858bbdb156faa1c8f1f0f8fd"
+    }
+  }
+}

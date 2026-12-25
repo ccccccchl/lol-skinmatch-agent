@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "22000",
+  "name": "艾希",
+  "title": "寒冰射手",
+  "sourceSHA256": "44059a58b99ab58bbc9cc28e84e3de85f48d21a9a7d4a6e45c09e3d438c4a8d0",
+  "visible": [
+    "ashe_base_2011_MD_lambert2SG1"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1013019,
+      "sha256": "2cac81774883a2bf0dceb4d13070e2e953e1cb82fc3ebc8441175661dd0bdaa7"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 904859,
+      "sha256": "ab7d3c7a5b6e966c55f4c14bc755881701caecca0f07c51569cfcadaedf6d103"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 951724,
+      "sha256": "f98c86f78e41df39788e00b7d31eb04f03fbb20378f175823b681cf5c17d6dfa"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 934852,
+      "sha256": "18c957cebca98d130b00e68aa58bae3868bf9c0521b6b44308c9765550637774"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 732682,
+      "sha256": "09721e92285daa10d62c1193a62ba6aca9612512ad6cca552efdc6e839228c6e"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 565083,
+      "sha256": "dcdf6c277dd5c43eb4257e1fa8eda809383e183c05bf4973aa32937821754804"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 632795,
+      "sha256": "9149aeb493a8f10680b8e070726c77beb078c3479f5f7d3e0e1f5c4d3985bbeb"
+    }
+  }
+}

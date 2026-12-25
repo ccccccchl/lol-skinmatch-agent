@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "43000",
+  "name": "卡尔玛",
+  "title": "天启者",
+  "sourceSHA256": "57394f381258de87bd93ef44b14127bf7af273c8f6c868f7f0778a6207ae8f9b",
+  "visible": [
+    "karma_base_body_mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1062973,
+      "sha256": "0fe0606830ddc9e54ce550d34aaaf49ffa2f3956a9584804e2f1fc618c8b16fb"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 925005,
+      "sha256": "d8b94d58d2f1fd89503a60f88e77862845eba144b2d79cd45a2bf7aacc5dc046"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 597414,
+      "sha256": "2bd99602802c7e1ecdd008b272c139be362837164ae3c8ab2e3e9604fcc05362"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 601793,
+      "sha256": "a37a50e96f79167a9b05b4dad81b35ccc41616a0d2f193d75049ee8ac8c90348"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 431785,
+      "sha256": "94f844d7a4d4ff5509385704251a8234e90f802563392f493415e3737188bb24"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 358090,
+      "sha256": "a411cb2ccfb00ba678580509558e2a7cc28cdf4bfcf255134a51898137c0bbe7"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 457302,
+      "sha256": "ab127de65872938bf7fbb5102c16af7abd6cc7cf8e8ed6b684b031a928026007"
+    }
+  }
+}

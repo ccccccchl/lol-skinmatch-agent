@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "2000",
+  "name": "奥拉夫",
+  "title": "狂战士",
+  "sourceSHA256": "3651f1b689bb99879a4fdac6c0c2c460073664e0318bc5e0bb01ed90d9bf0407",
+  "visible": [
+    "MAT_olaf"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1237918,
+      "sha256": "7c6df7d12c840e554cccfa7d7462eb3da11bcd26c7a7a447cff05c612eeac1a2"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1085779,
+      "sha256": "dd18ebe6fccc6a268bc1e396ce6c79e5a76c74523f0f6f5b724f9e964a6bc9c2"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 1444423,
+      "sha256": "98663ea0db89f815e1c04a122c401f3aa641b4853a7d2da90d30494b4ad92cea"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 1416838,
+      "sha256": "fcf50e0067d48e176d845405a0fbbb297e4e49116148b9ce5bdf125b15cbd52f"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1156702,
+      "sha256": "575b913b7596bde20a4d83b832ef48680c29b8ac4a5bb782968179e502731860"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 968105,
+      "sha256": "247e73e04aca55594eefe5290c29e1c6d7dfaf75c43d70b69f81b0ed75d0be3b"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 863567,
+      "sha256": "dec0a9f642ecfca72aa62c2b9902df6c42bfb2b9933f50c8c2041572369e6dad"
+    }
+  }
+}

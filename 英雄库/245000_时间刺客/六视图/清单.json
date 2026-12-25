@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skinId": "245000",
+  "name": "艾克",
+  "title": "时间刺客",
+  "sourceSHA256": "6da1d93a3be16dd1294d4741cbc4c942a12f008c7428874004be3779bc99d7fc",
+  "visible": [
+    "PunkGenius_Geo_Base_Mat",
+    "Weapon_BackGlass_Mat"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 640718,
+      "sha256": "caf70dd29115233bf10c5cd43035684a4715487a7ebb0afaec9424e7c370cac7"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 644511,
+      "sha256": "6c0b54eba300f21ec457676109e7b7c6f23cfb1abac2639f1daf0172e73aec49"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 697698,
+      "sha256": "2ea39c4320a0cd53232ab417fe51dea585f0fcb1150d9bf8ef17121b98ddb365"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 685421,
+      "sha256": "71b6a3026b16da0b661ae72bfb92ef30765b1bc37ba4e7cf83cc26f679833702"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 463487,
+      "sha256": "bb2d686e038205160886854fe6596a4b5582e8d1deee175250de8fa5cf99895f"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 290771,
+      "sha256": "f567edc8cd30efbcdb208046ab449e171f53f7f653ba0015da45c71dd0aa81d7"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 432847,
+      "sha256": "d772f3cc5278c4478572e85d7afddf6d4a35c5c3e77ccd709d8d228e2b4ce9c5"
+    }
+  }
+}

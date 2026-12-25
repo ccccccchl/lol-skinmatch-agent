@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "58000",
+  "name": "雷克顿",
+  "title": "荒漠屠夫",
+  "sourceSHA256": "16120504d96e9759c3a608c5b6c1db9f6f1ee35f3b580c3435f658741795de60",
+  "visible": [
+    "renekton_base_MD_02_lambert2"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1385581,
+      "sha256": "d7206457f2e30e173ae5748fae71aa53e7c45f9b98aa65d2d8cacc05c34211b0"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1288393,
+      "sha256": "fbc98fbdaf0dd59726c1f781df453a37e13a20dbad6a90223ec59e2b7ebf3ae3"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 704112,
+      "sha256": "19aaf6f9c5276a669a01d6f11945d2334b75bbeaa36f7d081a0cab7796f5f10b"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 754329,
+      "sha256": "d5c967c22537db4259aec16d47e221b608ca0145a6aab67471e26e40a8711573"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 664824,
+      "sha256": "8ce43e97eed8770645690063c1d75f70e65365611b1ce4f17db90ad5bdd490b5"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 542923,
+      "sha256": "465c1b028b4ca1b029c59a22282a2ffab00f486b029849bcf9564dc0897866eb"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 615634,
+      "sha256": "01d616322a749e84513f688df1b95eae5c340dbf2fb0f14cfd21589b44513850"
+    }
+  }
+}

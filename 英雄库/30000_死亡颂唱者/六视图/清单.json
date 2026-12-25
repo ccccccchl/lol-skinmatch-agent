@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "skinId": "30000",
+  "name": "卡尔萨斯",
+  "title": "死亡颂唱者",
+  "sourceSHA256": "b9604699ca41a59591cbdb31654010450c786a62092b2a4c1dd16f10e8400299",
+  "visible": [
+    "Karthus",
+    "Karthus_Body",
+    "Karthus_Weapon"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 755943,
+      "sha256": "7c055e302f45934c62a60378f6371af49189f126b6b7f2a41a375a4c82c06780"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 715569,
+      "sha256": "422ad773b99b1543464d5873392c54bdd892c5f8ac24d004010b0af8d8087431"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 559531,
+      "sha256": "e9cfc1484582a06d56839c822b542e39bfa1675c25e2842cf551d0ed92de011f"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 559152,
+      "sha256": "6e5fff13e324c51be1c1c33384b9a3aa5d3aad4d5eee03c46c63408daee74e38"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 485876,
+      "sha256": "82f339a703074fc86924bb341171e8a5fb2a336d6785a4fb7d33cecc4a6b25cc"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 364973,
+      "sha256": "7ef90a061dd72759e956391855867b9a39544c19a4403a33f96a7ee1b4e2613b"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 454486,
+      "sha256": "be452e1a9fd1f5caad63ade0bf649d6b6e1cade5a0928fad3f07faa598565761"
+    }
+  }
+}

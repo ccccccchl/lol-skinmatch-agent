@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skinId": "121000",
+  "name": "卡兹克",
+  "title": "虚空掠夺者",
+  "sourceSHA256": "f49d1a4d0e38fd6c4dcde03a51e9c49559ffafb70d76e3f6bf471d433ddbbf39",
+  "visible": [
+    "Khazix_base_MD_teek_base_MD_teek"
+  ],
+  "pose": "bind",
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1120785,
+      "sha256": "2ef1f74917396163b9d4a7da96a4073b3de7b4b9b52e4df43eeb95012e4d8378"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1026803,
+      "sha256": "02fd6af56248f0176123223979b98cfaa575e16e60f8df99d07ae19839d58fc5"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 958814,
+      "sha256": "1e3b50819bbde0254b137f762cbfae73a30c3a258f88c69e54a1df1194cf4eac"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 960769,
+      "sha256": "2eac9bdb55cdd539a21b06552d6df4289ff802769686f8582bf1b18ac6a9d9f6"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 1203295,
+      "sha256": "9a2f782766ca9583515b7ae0f057050c4cb466ba6829b08ee1f82db451796c70"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 1035779,
+      "sha256": "8e219d03e7ae6ea41a8518816c0bb34b99a2ccf49c7c81d71c7f11e3f2140600"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 647459,
+      "sha256": "1d7f98bd1a30cfea57774ccfcf0b60b7edefbdf905b2e5c7caf80ba0bb5dcf0d"
+    }
+  }
+}

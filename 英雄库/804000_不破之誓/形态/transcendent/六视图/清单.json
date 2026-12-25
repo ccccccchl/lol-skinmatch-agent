@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "skinId": "804000",
+  "name": "芸阿娜",
+  "title": "不破之誓",
+  "sourceSHA256": "c3f65dacf6574d49b1fb8214d30b9c9946c89a098879c4bc7b5338ef584a4fc0",
+  "visible": [
+    "Bead_1",
+    "Bead_2",
+    "Bead_3",
+    "Bead_4",
+    "Bead_5",
+    "Bead_6",
+    "Bead_7",
+    "Bead_8",
+    "Body",
+    "Pants"
+  ],
+  "pose": {
+    "animation": "Spell4_NoMove",
+    "seconds": 0.47,
+    "label": "Spell4_NoMove  ·  0.47 s",
+    "note": "静止施放 R，第 6 至 8 颗念珠骨骼缩放为零，不含回城龙首和尾部"
+  },
+  "projection": "orthographic",
+  "size": 2048,
+  "cameras": {
+    "正视图": "+Z",
+    "后视图": "-Z",
+    "左视图": "+X",
+    "右视图": "-X",
+    "俯视图": "+Y",
+    "仰视图": "-Y"
+  },
+  "formKey": "transcendent",
+  "siteLabel": "Spell4_NoMove",
+  "files": {
+    "01_正视图.png": {
+      "file": "01_正视图.png",
+      "bytes": 1236120,
+      "sha256": "bfa3530a0bbb9b1e3deb06277403ccad28cf25355614b24093cfe84a027a7259"
+    },
+    "02_后视图.png": {
+      "file": "02_后视图.png",
+      "bytes": 1172458,
+      "sha256": "01de264f11ddaf198857135361173328bb18f5e462b3d8ba1f45969e5ae3f7bb"
+    },
+    "03_左视图.png": {
+      "file": "03_左视图.png",
+      "bytes": 983020,
+      "sha256": "1852f727a572745b4c26af81049c11d140a2a17a64a708b46e79c84f00b23186"
+    },
+    "04_右视图.png": {
+      "file": "04_右视图.png",
+      "bytes": 965825,
+      "sha256": "0e43c01c664b33f36986ed9e5a855d3f088f6f0dbffcfc770d2376667c6c9bfd"
+    },
+    "05_俯视图.png": {
+      "file": "05_俯视图.png",
+      "bytes": 790399,
+      "sha256": "5dd3426c62e85a9378cf57b2844f235bb92f6b15fb860cc93735b5116da00c14"
+    },
+    "06_仰视图.png": {
+      "file": "06_仰视图.png",
+      "bytes": 695870,
+      "sha256": "56968455fd042dcbd599c065adf1badd9108a6a9544d12191c0c5b00dbc91d36"
+    },
+    "六视图总览.png": {
+      "file": "六视图总览.png",
+      "bytes": 597633,
+      "sha256": "5f87c5b8fb6b8c9c39b082831f2d5a6d38c8422e647a3ce33e6d37242522a424"
+    }
+  }
+}
